@@ -1,0 +1,17 @@
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>OrbitRx • 01</title>
+<style>body{background:#07192c;color:#edf6ff;font:18px/2 Tahoma;margin:7vh auto;padding:20px;max-width:620px}small,output{color:#65e8c4}main{background:#122c45;padding:6%;border-radius:20px}input{width:100%;accent-color:#65e8c4}h1{font-size:26px}b{color:#ffcf80}p{font-size:16px}</style>
+<small dir="ltr">OrbitRx　/　01</small><h1>آیا دارو در فضا بیشتر افت کرده؟</h1>
+<p>داده‌ها فرضی‌اند. دو نمونه در آغاز ۱۰۰٪ مادهٔ مؤثره داشتند. مقدار باقی‌مانده را بعد از یک سال تغییر بده.</p><main>
+<label>فضا　<output id="a"></output><input dir="ltr" type="range" min="0" max="100" value="90" id="flight"></label>
+<label>زمین　<output id="b"></output><input dir="ltr" type="range" min="0" max="100" value="94" id="earth"></label>
+<b id="result" aria-live="polite"></b></main>
+<p>آزمایش کن. مقدار زمین را روی ۹۰ بگذار. افت نمونهٔ فضایی چقدر است؟ اختلاف افت دو نمونه چطور؟</p>
+<p>این مقایسه به‌تنهایی علت تفاوت یا قابل‌مصرف بودن دارو را مشخص نمی‌کند.</p>
+<script>
+const el=id=>document.getElementById(id), num=x=>x.toLocaleString('fa-IR');
+function update(){
+const f=+el('flight').value,e=+el('earth').value,d=e-f;
+el('a').value=num(f)+'٪';el('b').value=num(e)+'٪';
+el('result').textContent=d?'افت در فضا '+num(Math.abs(d))+' واحد درصد '+(d>0?'بیشتر':'کمتر')+' از زمین است.':'افت هر دو نمونه برابر است.'}
+document.oninput=update;update()
+</script></html>
