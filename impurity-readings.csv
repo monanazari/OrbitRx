@@ -1,0 +1,1537 @@
+product,month,arm,sample,peak,name,reported_pct,api_pct,sheet,cell,api_cell,excluded
+Acetaminophen,2,JSC,A1A,1,P-Aminophenol,ND,95.3,3,E2,D5,0
+Acetaminophen,2,JSC,A1B,1,P-Aminophenol,ND,100.4,3,F2,E5,0
+Acetaminophen,2,Travel,A2A,1,P-Aminophenol,ND,97.08,3,G2,F5,0
+Acetaminophen,2,Travel,A2B,1,P-Aminophenol,ND,97.73,3,H2,G5,0
+Acetaminophen,2,0.5 Gy,A3A,1,P-Aminophenol,ND,100.18,3,I2,H5,0
+Acetaminophen,2,0.5 Gy,A3B,1,P-Aminophenol,ND,96.51,3,J2,I5,0
+Acetaminophen,2,1 Gy,A4A,1,P-Aminophenol,ND,95.76,3,K2,J5,0
+Acetaminophen,2,1 Gy,A4B,1,P-Aminophenol,ND,103.67,3,L2,K5,0
+Acetaminophen,2,JSC,A1A,3,ND,ND,95.3,3,E4,D5,0
+Acetaminophen,2,JSC,A1B,3,ND,ND,100.4,3,F4,E5,0
+Acetaminophen,2,Travel,A2A,3,ND,ND,97.08,3,G4,F5,0
+Acetaminophen,2,Travel,A2B,3,ND,ND,97.73,3,H4,G5,0
+Acetaminophen,2,0.5 Gy,A3A,3,ND,ND,100.18,3,I4,H5,0
+Acetaminophen,2,0.5 Gy,A3B,3,ND,ND,96.51,3,J4,I5,0
+Acetaminophen,2,1 Gy,A4A,3,ND,ND,95.76,3,K4,J5,0
+Acetaminophen,2,1 Gy,A4B,3,ND,ND,103.67,3,L4,K5,0
+Acetaminophen,2,JSC,A1A,4,Unk3,0.01,95.3,3,E5,D5,0
+Acetaminophen,2,JSC,A1B,4,Unk3,0.01,100.4,3,F5,E5,0
+Acetaminophen,2,Travel,A2A,4,Unk3,0.01,97.08,3,G5,F5,0
+Acetaminophen,2,Travel,A2B,4,Unk3,0.01,97.73,3,H5,G5,0
+Acetaminophen,2,0.5 Gy,A3A,4,Unk3,0.01,100.18,3,I5,H5,0
+Acetaminophen,2,0.5 Gy,A3B,4,Unk3,0.01,96.51,3,J5,I5,0
+Acetaminophen,2,1 Gy,A4A,4,Unk3,0.01,95.76,3,K5,J5,0
+Acetaminophen,2,1 Gy,A4B,4,Unk3,0.01,103.67,3,L5,K5,0
+Acetaminophen,2,JSC,A1A,5,Unk4,0.01,95.3,3,E6,D5,0
+Acetaminophen,2,JSC,A1B,5,Unk4,0.01,100.4,3,F6,E5,0
+Acetaminophen,2,Travel,A2A,5,Unk4,0.01,97.08,3,G6,F5,0
+Acetaminophen,2,Travel,A2B,5,Unk4,0.01,97.73,3,H6,G5,0
+Acetaminophen,2,0.5 Gy,A3A,5,Unk4,0.01,100.18,3,I6,H5,0
+Acetaminophen,2,0.5 Gy,A3B,5,Unk4,0.01,96.51,3,J6,I5,0
+Acetaminophen,2,1 Gy,A4A,5,Unk4,0.01,95.76,3,K6,J5,0
+Acetaminophen,2,1 Gy,A4B,5,Unk4,0.01,103.67,3,L6,K5,0
+Acetaminophen,2,JSC,A1A,6,Unk5,0.11,95.3,3,E7,D5,0
+Acetaminophen,2,JSC,A1B,6,Unk5,0.12,100.4,3,F7,E5,0
+Acetaminophen,2,Travel,A2A,6,Unk5,0.15,97.08,3,G7,F5,0
+Acetaminophen,2,Travel,A2B,6,Unk5,0.11,97.73,3,H7,G5,0
+Acetaminophen,2,0.5 Gy,A3A,6,Unk5,0.11,100.18,3,I7,H5,0
+Acetaminophen,2,0.5 Gy,A3B,6,Unk5,0.12,96.51,3,J7,I5,0
+Acetaminophen,2,1 Gy,A4A,6,Unk5,0.1,95.76,3,K7,J5,0
+Acetaminophen,2,1 Gy,A4B,6,Unk5,0.13,103.67,3,L7,K5,0
+Acetaminophen,2,JSC,A1A,7,Unk6,0.03,95.3,3,E8,D5,0
+Acetaminophen,2,JSC,A1B,7,Unk6,0.03,100.4,3,F8,E5,0
+Acetaminophen,2,Travel,A2A,7,Unk6,0.04,97.08,3,G8,F5,0
+Acetaminophen,2,Travel,A2B,7,Unk6,0.03,97.73,3,H8,G5,0
+Acetaminophen,2,0.5 Gy,A3A,7,Unk6,0.03,100.18,3,I8,H5,0
+Acetaminophen,2,0.5 Gy,A3B,7,Unk6,0.03,96.51,3,J8,I5,0
+Acetaminophen,2,1 Gy,A4A,7,Unk6,0.03,95.76,3,K8,J5,0
+Acetaminophen,2,1 Gy,A4B,7,Unk6,0.04,103.67,3,L8,K5,0
+Acetaminophen,2,JSC,A1A,8,Unk7,ND,95.3,3,E9,D5,0
+Acetaminophen,2,JSC,A1B,8,Unk7,0.01,100.4,3,F9,E5,0
+Acetaminophen,2,Travel,A2A,8,Unk7,ND,97.08,3,G9,F5,0
+Acetaminophen,2,Travel,A2B,8,Unk7,ND,97.73,3,H9,G5,0
+Acetaminophen,2,0.5 Gy,A3A,8,Unk7,ND,100.18,3,I9,H5,0
+Acetaminophen,2,0.5 Gy,A3B,8,Unk7,0.01,96.51,3,J9,I5,0
+Acetaminophen,2,1 Gy,A4A,8,Unk7,ND,95.76,3,K9,J5,0
+Acetaminophen,2,1 Gy,A4B,8,Unk7,0.01,103.67,3,L9,K5,0
+Acetaminophen,2,JSC,A1A,9,Unk8,0.02,95.3,3,E10,D5,0
+Acetaminophen,2,JSC,A1B,9,Unk8,0.02,100.4,3,F10,E5,0
+Acetaminophen,2,Travel,A2A,9,Unk8,0.02,97.08,3,G10,F5,0
+Acetaminophen,2,Travel,A2B,9,Unk8,0.02,97.73,3,H10,G5,0
+Acetaminophen,2,0.5 Gy,A3A,9,Unk8,0.02,100.18,3,I10,H5,0
+Acetaminophen,2,0.5 Gy,A3B,9,Unk8,0.03,96.51,3,J10,I5,0
+Acetaminophen,2,1 Gy,A4A,9,Unk8,0.02,95.76,3,K10,J5,0
+Acetaminophen,2,1 Gy,A4B,9,Unk8,0.03,103.67,3,L10,K5,0
+Acetaminophen,2,JSC,A1A,10,ND,ND,95.3,3,E11,D5,0
+Acetaminophen,2,JSC,A1B,10,ND,ND,100.4,3,F11,E5,0
+Acetaminophen,2,Travel,A2A,10,ND,ND,97.08,3,G11,F5,0
+Acetaminophen,2,Travel,A2B,10,ND,ND,97.73,3,H11,G5,0
+Acetaminophen,2,0.5 Gy,A3A,10,ND,ND,100.18,3,I11,H5,0
+Acetaminophen,2,0.5 Gy,A3B,10,ND,ND,96.51,3,J11,I5,0
+Acetaminophen,2,1 Gy,A4A,10,ND,ND,95.76,3,K11,J5,0
+Acetaminophen,2,1 Gy,A4B,10,ND,ND,103.67,3,L11,K5,0
+Acetaminophen,2,JSC,A1A,11,Unk9,0.15,95.3,3,E12,D5,0
+Acetaminophen,2,JSC,A1B,11,Unk9,0.15,100.4,3,F12,E5,0
+Acetaminophen,2,Travel,A2A,11,Unk9,0.15,97.08,3,G12,F5,0
+Acetaminophen,2,Travel,A2B,11,Unk9,0.15,97.73,3,H12,G5,0
+Acetaminophen,2,0.5 Gy,A3A,11,Unk9,0.14,100.18,3,I12,H5,0
+Acetaminophen,2,0.5 Gy,A3B,11,Unk9,0.15,96.51,3,J12,I5,0
+Acetaminophen,2,1 Gy,A4A,11,Unk9,0.15,95.76,3,K12,J5,0
+Acetaminophen,2,1 Gy,A4B,11,Unk9,0.13,103.67,3,L12,K5,0
+Acetaminophen,2,JSC,A1A,12,Unk10,0.02,95.3,3,E13,D5,0
+Acetaminophen,2,JSC,A1B,12,Unk10,0.02,100.4,3,F13,E5,0
+Acetaminophen,2,Travel,A2A,12,Unk10,0.02,97.08,3,G13,F5,0
+Acetaminophen,2,Travel,A2B,12,Unk10,0.02,97.73,3,H13,G5,0
+Acetaminophen,2,0.5 Gy,A3A,12,Unk10,0.02,100.18,3,I13,H5,0
+Acetaminophen,2,0.5 Gy,A3B,12,Unk10,0.02,96.51,3,J13,I5,0
+Acetaminophen,2,1 Gy,A4A,12,Unk10,0.02,95.76,3,K13,J5,0
+Acetaminophen,2,1 Gy,A4B,12,Unk10,0.02,103.67,3,L13,K5,0
+Acetaminophen,2,JSC,A1A,13,Unk11,0.07,95.3,3,E14,D5,0
+Acetaminophen,2,JSC,A1B,13,Unk11,0.07,100.4,3,F14,E5,0
+Acetaminophen,2,Travel,A2A,13,Unk11,0.07,97.08,3,G14,F5,0
+Acetaminophen,2,Travel,A2B,13,Unk11,0.07,97.73,3,H14,G5,0
+Acetaminophen,2,0.5 Gy,A3A,13,Unk11,0.07,100.18,3,I14,H5,0
+Acetaminophen,2,0.5 Gy,A3B,13,Unk11,0.07,96.51,3,J14,I5,0
+Acetaminophen,2,1 Gy,A4A,13,Unk11,0.07,95.76,3,K14,J5,0
+Acetaminophen,2,1 Gy,A4B,13,Unk11,0.07,103.67,3,L14,K5,0
+Acetaminophen,2,JSC,A1A,14,Unk12,0.02,95.3,3,E15,D5,0
+Acetaminophen,2,JSC,A1B,14,Unk12,0.02,100.4,3,F15,E5,0
+Acetaminophen,2,Travel,A2A,14,Unk12,0.02,97.08,3,G15,F5,0
+Acetaminophen,2,Travel,A2B,14,Unk12,0.02,97.73,3,H15,G5,0
+Acetaminophen,2,0.5 Gy,A3A,14,Unk12,0.02,100.18,3,I15,H5,0
+Acetaminophen,2,0.5 Gy,A3B,14,Unk12,0.02,96.51,3,J15,I5,0
+Acetaminophen,2,1 Gy,A4A,14,Unk12,0.02,95.76,3,K15,J5,0
+Acetaminophen,2,1 Gy,A4B,14,Unk12,0.02,103.67,3,L15,K5,0
+Acetaminophen,2,JSC,A1A,15,Unk13,0.01,95.3,3,E16,D5,0
+Acetaminophen,2,JSC,A1B,15,Unk13,0.01,100.4,3,F16,E5,0
+Acetaminophen,2,Travel,A2A,15,Unk13,0.01,97.08,3,G16,F5,0
+Acetaminophen,2,Travel,A2B,15,Unk13,ND,97.73,3,H16,G5,0
+Acetaminophen,2,0.5 Gy,A3A,15,Unk13,0.01,100.18,3,I16,H5,0
+Acetaminophen,2,0.5 Gy,A3B,15,Unk13,ND,96.51,3,J16,I5,0
+Acetaminophen,2,1 Gy,A4A,15,Unk13,ND,95.76,3,K16,J5,0
+Acetaminophen,2,1 Gy,A4B,15,Unk13,0.01,103.67,3,L16,K5,0
+Acetaminophen,2,JSC,A1A,16,Unk14,0.01,95.3,3,E17,D5,0
+Acetaminophen,2,JSC,A1B,16,Unk14,ND,100.4,3,F17,E5,0
+Acetaminophen,2,Travel,A2A,16,Unk14,0.01,97.08,3,G17,F5,0
+Acetaminophen,2,Travel,A2B,16,Unk14,0.01,97.73,3,H17,G5,0
+Acetaminophen,2,0.5 Gy,A3A,16,Unk14,0.01,100.18,3,I17,H5,0
+Acetaminophen,2,0.5 Gy,A3B,16,Unk14,0.01,96.51,3,J17,I5,0
+Acetaminophen,2,1 Gy,A4A,16,Unk14,0.01,95.76,3,K17,J5,0
+Acetaminophen,2,1 Gy,A4B,16,Unk14,0.01,103.67,3,L17,K5,0
+Acetaminophen,2,JSC,A1A,17,ND,ND,95.3,3,E18,D5,0
+Acetaminophen,2,JSC,A1B,17,ND,ND,100.4,3,F18,E5,0
+Acetaminophen,2,Travel,A2A,17,ND,ND,97.08,3,G18,F5,0
+Acetaminophen,2,Travel,A2B,17,ND,ND,97.73,3,H18,G5,0
+Acetaminophen,2,0.5 Gy,A3A,17,ND,ND,100.18,3,I18,H5,0
+Acetaminophen,2,0.5 Gy,A3B,17,ND,ND,96.51,3,J18,I5,0
+Acetaminophen,2,1 Gy,A4A,17,ND,ND,95.76,3,K18,J5,0
+Acetaminophen,2,1 Gy,A4B,17,ND,ND,103.67,3,L18,K5,0
+Acetaminophen,18,JSC,A1A,1,P-Aminophenol,ND,103.22,3,E21,D6,0
+Acetaminophen,18,JSC,A1B,1,P-Aminophenol,ND,101.85,3,F21,E6,0
+Acetaminophen,18,Travel,A2A,1,P-Aminophenol,ND,102.18,3,G21,F6,0
+Acetaminophen,18,Travel,A2B,1,P-Aminophenol,ND,102.81,3,H21,G6,0
+Acetaminophen,18,0.5 Gy,A3A,1,P-Aminophenol,ND,102.45,3,I21,H6,0
+Acetaminophen,18,0.5 Gy,A3B,1,P-Aminophenol,ND,99.86,3,J21,I6,0
+Acetaminophen,18,1 Gy,A4A,1,P-Aminophenol,ND,102.4,3,K21,J6,0
+Acetaminophen,18,1 Gy,A4B,1,P-Aminophenol,ND,99.32,3,L21,K6,0
+Acetaminophen,18,JSC,A1A,3,ND,ND,103.22,3,E23,D6,0
+Acetaminophen,18,JSC,A1B,3,ND,ND,101.85,3,F23,E6,0
+Acetaminophen,18,Travel,A2A,3,ND,ND,102.18,3,G23,F6,0
+Acetaminophen,18,Travel,A2B,3,ND,ND,102.81,3,H23,G6,0
+Acetaminophen,18,0.5 Gy,A3A,3,ND,ND,102.45,3,I23,H6,0
+Acetaminophen,18,0.5 Gy,A3B,3,ND,ND,99.86,3,J23,I6,0
+Acetaminophen,18,1 Gy,A4A,3,ND,ND,102.4,3,K23,J6,0
+Acetaminophen,18,1 Gy,A4B,3,ND,ND,99.32,3,L23,K6,0
+Acetaminophen,18,JSC,A1A,4,ND,ND,103.22,3,E24,D6,0
+Acetaminophen,18,JSC,A1B,4,ND,ND,101.85,3,F24,E6,0
+Acetaminophen,18,Travel,A2A,4,ND,ND,102.18,3,G24,F6,0
+Acetaminophen,18,Travel,A2B,4,ND,ND,102.81,3,H24,G6,0
+Acetaminophen,18,0.5 Gy,A3A,4,ND,ND,102.45,3,I24,H6,0
+Acetaminophen,18,0.5 Gy,A3B,4,ND,ND,99.86,3,J24,I6,0
+Acetaminophen,18,1 Gy,A4A,4,ND,ND,102.4,3,K24,J6,0
+Acetaminophen,18,1 Gy,A4B,4,ND,ND,99.32,3,L24,K6,0
+Acetaminophen,18,JSC,A1A,5,ND,ND,103.22,3,E25,D6,0
+Acetaminophen,18,JSC,A1B,5,ND,ND,101.85,3,F25,E6,0
+Acetaminophen,18,Travel,A2A,5,ND,ND,102.18,3,G25,F6,0
+Acetaminophen,18,Travel,A2B,5,ND,ND,102.81,3,H25,G6,0
+Acetaminophen,18,0.5 Gy,A3A,5,ND,ND,102.45,3,I25,H6,0
+Acetaminophen,18,0.5 Gy,A3B,5,ND,ND,99.86,3,J25,I6,0
+Acetaminophen,18,1 Gy,A4A,5,ND,ND,102.4,3,K25,J6,0
+Acetaminophen,18,1 Gy,A4B,5,ND,ND,99.32,3,L25,K6,0
+Acetaminophen,18,JSC,A1A,6,Unk2,0.02,103.22,3,E26,D6,0
+Acetaminophen,18,JSC,A1B,6,Unk2,0.02,101.85,3,F26,E6,0
+Acetaminophen,18,Travel,A2A,6,Unk2,0.02,102.18,3,G26,F6,0
+Acetaminophen,18,Travel,A2B,6,Unk2,0.02,102.81,3,H26,G6,0
+Acetaminophen,18,0.5 Gy,A3A,6,Unk2,0.02,102.45,3,I26,H6,0
+Acetaminophen,18,0.5 Gy,A3B,6,Unk2,0.02,99.86,3,J26,I6,0
+Acetaminophen,18,1 Gy,A4A,6,Unk2,0.02,102.4,3,K26,J6,0
+Acetaminophen,18,1 Gy,A4B,6,Unk2,0.02,99.32,3,L26,K6,0
+Acetaminophen,18,JSC,A1A,7,Unk3,0.02,103.22,3,E27,D6,0
+Acetaminophen,18,JSC,A1B,7,Unk3,0.03,101.85,3,F27,E6,0
+Acetaminophen,18,Travel,A2A,7,Unk3,0.03,102.18,3,G27,F6,0
+Acetaminophen,18,Travel,A2B,7,Unk3,0.025,102.81,3,H27,G6,0
+Acetaminophen,18,0.5 Gy,A3A,7,Unk3,0.02,102.45,3,I27,H6,0
+Acetaminophen,18,0.5 Gy,A3B,7,Unk3,0.02,99.86,3,J27,I6,0
+Acetaminophen,18,1 Gy,A4A,7,Unk3,0.02,102.4,3,K27,J6,0
+Acetaminophen,18,1 Gy,A4B,7,Unk3,0.02,99.32,3,L27,K6,0
+Acetaminophen,18,JSC,A1A,8,Unk4,ND,103.22,3,E28,D6,0
+Acetaminophen,18,JSC,A1B,8,Unk4,ND,101.85,3,F28,E6,0
+Acetaminophen,18,Travel,A2A,8,Unk4,ND,102.18,3,G28,F6,0
+Acetaminophen,18,Travel,A2B,8,Unk4,ND,102.81,3,H28,G6,0
+Acetaminophen,18,0.5 Gy,A3A,8,Unk4,ND,102.45,3,I28,H6,0
+Acetaminophen,18,0.5 Gy,A3B,8,Unk4,0.01,99.86,3,J28,I6,0
+Acetaminophen,18,1 Gy,A4A,8,Unk4,ND,102.4,3,K28,J6,0
+Acetaminophen,18,1 Gy,A4B,8,Unk4,0.01,99.32,3,L28,K6,0
+Acetaminophen,18,JSC,A1A,9,ND,ND,103.22,3,E29,D6,0
+Acetaminophen,18,JSC,A1B,9,ND,ND,101.85,3,F29,E6,0
+Acetaminophen,18,Travel,A2A,9,ND,ND,102.18,3,G29,F6,0
+Acetaminophen,18,Travel,A2B,9,ND,ND,102.81,3,H29,G6,0
+Acetaminophen,18,0.5 Gy,A3A,9,ND,ND,102.45,3,I29,H6,0
+Acetaminophen,18,0.5 Gy,A3B,9,ND,ND,99.86,3,J29,I6,0
+Acetaminophen,18,1 Gy,A4A,9,ND,ND,102.4,3,K29,J6,0
+Acetaminophen,18,1 Gy,A4B,9,ND,ND,99.32,3,L29,K6,0
+Acetaminophen,18,JSC,A1A,10,Unk5,0.163,103.22,3,E30,D6,0
+Acetaminophen,18,JSC,A1B,10,Unk5,0.16,101.85,3,F30,E6,0
+Acetaminophen,18,Travel,A2A,10,Unk5,0.166,102.18,3,G30,F6,0
+Acetaminophen,18,Travel,A2B,10,Unk5,0.163,102.81,3,H30,G6,0
+Acetaminophen,18,0.5 Gy,A3A,10,Unk5,0.166,102.45,3,I30,H6,0
+Acetaminophen,18,0.5 Gy,A3B,10,Unk5,0.163,99.86,3,J30,I6,0
+Acetaminophen,18,1 Gy,A4A,10,Unk5,0.16,102.4,3,K30,J6,0
+Acetaminophen,18,1 Gy,A4B,10,Unk5,0.163,99.32,3,L30,K6,0
+Acetaminophen,18,JSC,A1A,11,ND,ND,103.22,3,E31,D6,0
+Acetaminophen,18,JSC,A1B,11,ND,ND,101.85,3,F31,E6,0
+Acetaminophen,18,Travel,A2A,11,ND,ND,102.18,3,G31,F6,0
+Acetaminophen,18,Travel,A2B,11,ND,ND,102.81,3,H31,G6,0
+Acetaminophen,18,0.5 Gy,A3A,11,ND,ND,102.45,3,I31,H6,0
+Acetaminophen,18,0.5 Gy,A3B,11,ND,ND,99.86,3,J31,I6,0
+Acetaminophen,18,1 Gy,A4A,11,ND,ND,102.4,3,K31,J6,0
+Acetaminophen,18,1 Gy,A4B,11,ND,ND,99.32,3,L31,K6,0
+Acetaminophen,18,JSC,A1A,12,ND,ND,103.22,3,E32,D6,0
+Acetaminophen,18,JSC,A1B,12,ND,ND,101.85,3,F32,E6,0
+Acetaminophen,18,Travel,A2A,12,ND,ND,102.18,3,G32,F6,0
+Acetaminophen,18,Travel,A2B,12,ND,ND,102.81,3,H32,G6,0
+Acetaminophen,18,0.5 Gy,A3A,12,ND,ND,102.45,3,I32,H6,0
+Acetaminophen,18,0.5 Gy,A3B,12,ND,ND,99.86,3,J32,I6,0
+Acetaminophen,18,1 Gy,A4A,12,ND,ND,102.4,3,K32,J6,0
+Acetaminophen,18,1 Gy,A4B,12,ND,ND,99.32,3,L32,K6,0
+Acetaminophen,18,JSC,A1A,13,Unk6,0.02,103.22,3,E33,D6,0
+Acetaminophen,18,JSC,A1B,13,Unk6,0.02,101.85,3,F33,E6,0
+Acetaminophen,18,Travel,A2A,13,Unk6,0.02,102.18,3,G33,F6,0
+Acetaminophen,18,Travel,A2B,13,Unk6,0.02,102.81,3,H33,G6,0
+Acetaminophen,18,0.5 Gy,A3A,13,Unk6,0.023,102.45,3,I33,H6,0
+Acetaminophen,18,0.5 Gy,A3B,13,Unk6,0.023,99.86,3,J33,I6,0
+Acetaminophen,18,1 Gy,A4A,13,Unk6,0.02,102.4,3,K33,J6,0
+Acetaminophen,18,1 Gy,A4B,13,Unk6,0.02,99.32,3,L33,K6,0
+Acetaminophen,18,JSC,A1A,14,ND,ND,103.22,3,E34,D6,0
+Acetaminophen,18,JSC,A1B,14,ND,ND,101.85,3,F34,E6,0
+Acetaminophen,18,Travel,A2A,14,ND,ND,102.18,3,G34,F6,0
+Acetaminophen,18,Travel,A2B,14,ND,ND,102.81,3,H34,G6,0
+Acetaminophen,18,0.5 Gy,A3A,14,ND,ND,102.45,3,I34,H6,0
+Acetaminophen,18,0.5 Gy,A3B,14,ND,ND,99.86,3,J34,I6,0
+Acetaminophen,18,1 Gy,A4A,14,ND,ND,102.4,3,K34,J6,0
+Acetaminophen,18,1 Gy,A4B,14,ND,ND,99.32,3,L34,K6,0
+Acetaminophen,18,JSC,A1A,15,ND,ND,103.22,3,E35,D6,0
+Acetaminophen,18,JSC,A1B,15,ND,ND,101.85,3,F35,E6,0
+Acetaminophen,18,Travel,A2A,15,ND,ND,102.18,3,G35,F6,0
+Acetaminophen,18,Travel,A2B,15,ND,ND,102.81,3,H35,G6,0
+Acetaminophen,18,0.5 Gy,A3A,15,ND,ND,102.45,3,I35,H6,0
+Acetaminophen,18,0.5 Gy,A3B,15,ND,ND,99.86,3,J35,I6,0
+Acetaminophen,18,1 Gy,A4A,15,ND,ND,102.4,3,K35,J6,0
+Acetaminophen,18,1 Gy,A4B,15,ND,ND,99.32,3,L35,K6,0
+Acetaminophen,18,JSC,A1A,16,ND,ND,103.22,3,E36,D6,0
+Acetaminophen,18,JSC,A1B,16,ND,ND,101.85,3,F36,E6,0
+Acetaminophen,18,Travel,A2A,16,ND,ND,102.18,3,G36,F6,0
+Acetaminophen,18,Travel,A2B,16,ND,ND,102.81,3,H36,G6,0
+Acetaminophen,18,0.5 Gy,A3A,16,ND,ND,102.45,3,I36,H6,0
+Acetaminophen,18,0.5 Gy,A3B,16,ND,ND,99.86,3,J36,I6,0
+Acetaminophen,18,1 Gy,A4A,16,ND,ND,102.4,3,K36,J6,0
+Acetaminophen,18,1 Gy,A4B,16,ND,ND,99.32,3,L36,K6,0
+Acetaminophen,18,JSC,A1A,17,ND,ND,103.22,3,E37,D6,0
+Acetaminophen,18,JSC,A1B,17,ND,ND,101.85,3,F37,E6,0
+Acetaminophen,18,Travel,A2A,17,ND,ND,102.18,3,G37,F6,0
+Acetaminophen,18,Travel,A2B,17,ND,ND,102.81,3,H37,G6,0
+Acetaminophen,18,0.5 Gy,A3A,17,ND,ND,102.45,3,I37,H6,0
+Acetaminophen,18,0.5 Gy,A3B,17,ND,ND,99.86,3,J37,I6,0
+Acetaminophen,18,1 Gy,A4A,17,ND,ND,102.4,3,K37,J6,0
+Acetaminophen,18,1 Gy,A4B,17,ND,ND,99.32,3,L37,K6,0
+Acetaminophen,34,JSC,A1A,1,P-Aminophenol,ND,94.72,3,E40,D7,0
+Acetaminophen,34,JSC,A1B,1,P-Aminophenol,ND,96.17,3,F40,E7,0
+Acetaminophen,34,Travel,A2A,1,P-Aminophenol,ND,92.97,3,G40,F7,0
+Acetaminophen,34,Travel,A2B,1,P-Aminophenol,ND,93.24,3,H40,G7,0
+Acetaminophen,34,0.5 Gy,A3A,1,P-Aminophenol,ND,94.36,3,I40,H7,0
+Acetaminophen,34,0.5 Gy,A3B,1,P-Aminophenol,ND,94.49,3,J40,I7,0
+Acetaminophen,34,1 Gy,A4A,1,P-Aminophenol,ND,94.94,3,K40,J7,0
+Acetaminophen,34,1 Gy,A4B,1,P-Aminophenol,ND,94.28,3,L40,K7,0
+Acetaminophen,34,JSC,A1A,3,Unk2,0.033,94.72,3,E42,D7,0
+Acetaminophen,34,JSC,A1B,3,Unk2,0.04,96.17,3,F42,E7,0
+Acetaminophen,34,Travel,A2A,3,Unk2,0.03,92.97,3,G42,F7,0
+Acetaminophen,34,Travel,A2B,3,Unk2,0.03,93.24,3,H42,G7,0
+Acetaminophen,34,0.5 Gy,A3A,3,Unk2,0.03,94.36,3,I42,H7,0
+Acetaminophen,34,0.5 Gy,A3B,3,Unk2,ND,94.49,3,J42,I7,0
+Acetaminophen,34,1 Gy,A4A,3,Unk2,0.05,94.94,3,K42,J7,0
+Acetaminophen,34,1 Gy,A4B,3,Unk2,0.03,94.28,3,L42,K7,0
+Acetaminophen,34,JSC,A1A,4,Unk3,0.027,94.72,3,E43,D7,0
+Acetaminophen,34,JSC,A1B,4,Unk3,0.023,96.17,3,F43,E7,0
+Acetaminophen,34,Travel,A2A,4,Unk3,0.023,92.97,3,G43,F7,0
+Acetaminophen,34,Travel,A2B,4,Unk3,0.023,93.24,3,H43,G7,0
+Acetaminophen,34,0.5 Gy,A3A,4,Unk3,0.023,94.36,3,I43,H7,0
+Acetaminophen,34,0.5 Gy,A3B,4,Unk3,ND,94.49,3,J43,I7,0
+Acetaminophen,34,1 Gy,A4A,4,Unk3,0.023,94.94,3,K43,J7,0
+Acetaminophen,34,1 Gy,A4B,4,Unk3,0.027,94.28,3,L43,K7,0
+Acetaminophen,34,JSC,A1A,5,ND,ND,94.72,3,E44,D7,0
+Acetaminophen,34,JSC,A1B,5,ND,ND,96.17,3,F44,E7,0
+Acetaminophen,34,Travel,A2A,5,ND,ND,92.97,3,G44,F7,0
+Acetaminophen,34,Travel,A2B,5,ND,ND,93.24,3,H44,G7,0
+Acetaminophen,34,0.5 Gy,A3A,5,ND,ND,94.36,3,I44,H7,0
+Acetaminophen,34,0.5 Gy,A3B,5,ND,ND,94.49,3,J44,I7,0
+Acetaminophen,34,1 Gy,A4A,5,ND,ND,94.94,3,K44,J7,0
+Acetaminophen,34,1 Gy,A4B,5,ND,ND,94.28,3,L44,K7,0
+Acetaminophen,34,JSC,A1A,6,Unk4,0.1,94.72,3,E45,D7,0
+Acetaminophen,34,JSC,A1B,6,Unk4,0.1,96.17,3,F45,E7,0
+Acetaminophen,34,Travel,A2A,6,Unk4,0.1,92.97,3,G45,F7,0
+Acetaminophen,34,Travel,A2B,6,Unk4,0.1,93.24,3,H45,G7,0
+Acetaminophen,34,0.5 Gy,A3A,6,Unk4,0.1,94.36,3,I45,H7,0
+Acetaminophen,34,0.5 Gy,A3B,6,Unk4,0.09,94.49,3,J45,I7,0
+Acetaminophen,34,1 Gy,A4A,6,Unk4,0.1,94.94,3,K45,J7,0
+Acetaminophen,34,1 Gy,A4B,6,Unk4,0.1,94.28,3,L45,K7,0
+Acetaminophen,34,JSC,A1A,7,Unk5,0.05,94.72,3,E46,D7,0
+Acetaminophen,34,JSC,A1B,7,Unk5,0.05,96.17,3,F46,E7,0
+Acetaminophen,34,Travel,A2A,7,Unk5,0.05,92.97,3,G46,F7,0
+Acetaminophen,34,Travel,A2B,7,Unk5,0.05,93.24,3,H46,G7,0
+Acetaminophen,34,0.5 Gy,A3A,7,Unk5,0.05,94.36,3,I46,H7,0
+Acetaminophen,34,0.5 Gy,A3B,7,Unk5,0.05,94.49,3,J46,I7,0
+Acetaminophen,34,1 Gy,A4A,7,Unk5,0.053,94.94,3,K46,J7,0
+Acetaminophen,34,1 Gy,A4B,7,Unk5,0.05,94.28,3,L46,K7,0
+Acetaminophen,34,JSC,A1A,8,ND,ND,94.72,3,E47,D7,0
+Acetaminophen,34,JSC,A1B,8,ND,ND,96.17,3,F47,E7,0
+Acetaminophen,34,Travel,A2A,8,ND,ND,92.97,3,G47,F7,0
+Acetaminophen,34,Travel,A2B,8,ND,ND,93.24,3,H47,G7,0
+Acetaminophen,34,0.5 Gy,A3A,8,ND,ND,94.36,3,I47,H7,0
+Acetaminophen,34,0.5 Gy,A3B,8,ND,ND,94.49,3,J47,I7,0
+Acetaminophen,34,1 Gy,A4A,8,ND,ND,94.94,3,K47,J7,0
+Acetaminophen,34,1 Gy,A4B,8,ND,ND,94.28,3,L47,K7,0
+Acetaminophen,34,JSC,A1A,9,Unk6,0.123,94.72,3,E48,D7,0
+Acetaminophen,34,JSC,A1B,9,Unk6,0.12,96.17,3,F48,E7,0
+Acetaminophen,34,Travel,A2A,9,Unk6,0.12,92.97,3,G48,F7,0
+Acetaminophen,34,Travel,A2B,9,Unk6,0.12,93.24,3,H48,G7,0
+Acetaminophen,34,0.5 Gy,A3A,9,Unk6,0.13,94.36,3,I48,H7,0
+Acetaminophen,34,0.5 Gy,A3B,9,Unk6,0.13,94.49,3,J48,I7,0
+Acetaminophen,34,1 Gy,A4A,9,Unk6,0.12,94.94,3,K48,J7,0
+Acetaminophen,34,1 Gy,A4B,9,Unk6,0.123,94.28,3,L48,K7,0
+Acetaminophen,34,JSC,A1A,10,ND,ND,94.72,3,E49,D7,0
+Acetaminophen,34,JSC,A1B,10,ND,ND,96.17,3,F49,E7,0
+Acetaminophen,34,Travel,A2A,10,ND,ND,92.97,3,G49,F7,0
+Acetaminophen,34,Travel,A2B,10,ND,ND,93.24,3,H49,G7,0
+Acetaminophen,34,0.5 Gy,A3A,10,ND,ND,94.36,3,I49,H7,0
+Acetaminophen,34,0.5 Gy,A3B,10,ND,ND,94.49,3,J49,I7,0
+Acetaminophen,34,1 Gy,A4A,10,ND,ND,94.94,3,K49,J7,0
+Acetaminophen,34,1 Gy,A4B,10,ND,ND,94.28,3,L49,K7,0
+Acetaminophen,34,JSC,A1A,11,ND,ND,94.72,3,E50,D7,0
+Acetaminophen,34,JSC,A1B,11,ND,ND,96.17,3,F50,E7,0
+Acetaminophen,34,Travel,A2A,11,ND,ND,92.97,3,G50,F7,0
+Acetaminophen,34,Travel,A2B,11,ND,ND,93.24,3,H50,G7,0
+Acetaminophen,34,0.5 Gy,A3A,11,ND,ND,94.36,3,I50,H7,0
+Acetaminophen,34,0.5 Gy,A3B,11,ND,ND,94.49,3,J50,I7,0
+Acetaminophen,34,1 Gy,A4A,11,ND,ND,94.94,3,K50,J7,0
+Acetaminophen,34,1 Gy,A4B,11,ND,ND,94.28,3,L50,K7,0
+Acetaminophen,34,JSC,A1A,12,ND,ND,94.72,3,E51,D7,0
+Acetaminophen,34,JSC,A1B,12,ND,ND,96.17,3,F51,E7,0
+Acetaminophen,34,Travel,A2A,12,ND,ND,92.97,3,G51,F7,0
+Acetaminophen,34,Travel,A2B,12,ND,ND,93.24,3,H51,G7,0
+Acetaminophen,34,0.5 Gy,A3A,12,ND,ND,94.36,3,I51,H7,0
+Acetaminophen,34,0.5 Gy,A3B,12,ND,ND,94.49,3,J51,I7,0
+Acetaminophen,34,1 Gy,A4A,12,ND,ND,94.94,3,K51,J7,0
+Acetaminophen,34,1 Gy,A4B,12,ND,ND,94.28,3,L51,K7,0
+Acetaminophen,34,JSC,A1A,13,Unk7,0.013,94.72,3,E52,D7,0
+Acetaminophen,34,JSC,A1B,13,Unk7,0.027,96.17,3,F52,E7,0
+Acetaminophen,34,Travel,A2A,13,Unk7,0.027,92.97,3,G52,F7,0
+Acetaminophen,34,Travel,A2B,13,Unk7,0.027,93.24,3,H52,G7,0
+Acetaminophen,34,0.5 Gy,A3A,13,Unk7,0.03,94.36,3,I52,H7,0
+Acetaminophen,34,0.5 Gy,A3B,13,Unk7,0.037,94.49,3,J52,I7,0
+Acetaminophen,34,1 Gy,A4A,13,Unk7,0.027,94.94,3,K52,J7,0
+Acetaminophen,34,1 Gy,A4B,13,Unk7,0.027,94.28,3,L52,K7,0
+Acetaminophen,34,JSC,A1A,14,Unk8,0.03,94.72,3,E53,D7,0
+Acetaminophen,34,JSC,A1B,14,Unk8,0.017,96.17,3,F53,E7,0
+Acetaminophen,34,Travel,A2A,14,Unk8,0.027,92.97,3,G53,F7,0
+Acetaminophen,34,Travel,A2B,14,Unk8,0.027,93.24,3,H53,G7,0
+Acetaminophen,34,0.5 Gy,A3A,14,Unk8,0.027,94.36,3,I53,H7,0
+Acetaminophen,34,0.5 Gy,A3B,14,Unk8,0.03,94.49,3,J53,I7,0
+Acetaminophen,34,1 Gy,A4A,14,Unk8,0.027,94.94,3,K53,J7,0
+Acetaminophen,34,1 Gy,A4B,14,Unk8,0.027,94.28,3,L53,K7,0
+Acetaminophen,34,JSC,A1A,15,Unk9,0.01,94.72,3,E54,D7,0
+Acetaminophen,34,JSC,A1B,15,Unk9,0.01,96.17,3,F54,E7,0
+Acetaminophen,34,Travel,A2A,15,Unk9,0.01,92.97,3,G54,F7,0
+Acetaminophen,34,Travel,A2B,15,Unk9,0.02,93.24,3,H54,G7,0
+Acetaminophen,34,0.5 Gy,A3A,15,Unk9,0.02,94.36,3,I54,H7,0
+Acetaminophen,34,0.5 Gy,A3B,15,Unk9,ND,94.49,3,J54,I7,0
+Acetaminophen,34,1 Gy,A4A,15,Unk9,0.01,94.94,3,K54,J7,0
+Acetaminophen,34,1 Gy,A4B,15,Unk9,0.01,94.28,3,L54,K7,0
+Acetaminophen,34,JSC,A1A,16,ND,ND,94.72,3,E55,D7,0
+Acetaminophen,34,JSC,A1B,16,ND,ND,96.17,3,F55,E7,0
+Acetaminophen,34,Travel,A2A,16,ND,ND,92.97,3,G55,F7,0
+Acetaminophen,34,Travel,A2B,16,ND,ND,93.24,3,H55,G7,0
+Acetaminophen,34,0.5 Gy,A3A,16,ND,ND,94.36,3,I55,H7,0
+Acetaminophen,34,0.5 Gy,A3B,16,ND,ND,94.49,3,J55,I7,0
+Acetaminophen,34,1 Gy,A4A,16,ND,ND,94.94,3,K55,J7,0
+Acetaminophen,34,1 Gy,A4B,16,ND,ND,94.28,3,L55,K7,0
+Acetaminophen,34,JSC,A1A,17,1Unk0,0.03,94.72,3,E56,D7,0
+Acetaminophen,34,JSC,A1B,17,1Unk0,0.03,96.17,3,F56,E7,0
+Acetaminophen,34,Travel,A2A,17,1Unk0,0.03,92.97,3,G56,F7,0
+Acetaminophen,34,Travel,A2B,17,1Unk0,0.03,93.24,3,H56,G7,0
+Acetaminophen,34,0.5 Gy,A3A,17,1Unk0,0.033,94.36,3,I56,H7,0
+Acetaminophen,34,0.5 Gy,A3B,17,1Unk0,0.03,94.49,3,J56,I7,0
+Acetaminophen,34,1 Gy,A4A,17,1Unk0,0.03,94.94,3,K56,J7,0
+Acetaminophen,34,1 Gy,A4B,17,1Unk0,0.03,94.28,3,L56,K7,0
+Ibuprofen,2,JSC,C1A,1,Unknown1,ND,103.85,4,E2,D10,0
+Ibuprofen,2,JSC,C1B,1,Unknown1,ND,106.6,4,F2,E10,0
+Ibuprofen,2,Travel,C2A,1,Unknown1,ND,109.32,4,G2,F10,0
+Ibuprofen,2,Travel,C2B,1,Unknown1,0.86,103.84,4,H2,G10,0
+Ibuprofen,2,0.5 Gy,C3A,1,Unknown1,ND,106.6,4,I2,H10,0
+Ibuprofen,2,0.5 Gy,C3B,1,Unknown1,ND,109.31,4,J2,I10,0
+Ibuprofen,2,1 Gy,C4A,1,Unknown1,ND,104.38,4,K2,J10,0
+Ibuprofen,2,1 Gy,C4B,1,Unknown1,ND,106.43,4,L2,K10,0
+Ibuprofen,2,JSC,C1A,2,Related J,1.55,103.85,4,E3,D10,0
+Ibuprofen,2,JSC,C1B,2,Related J,1.54,106.6,4,F3,E10,0
+Ibuprofen,2,Travel,C2A,2,Related J,1.57,109.32,4,G3,F10,0
+Ibuprofen,2,Travel,C2B,2,Related J,1.51,103.84,4,H3,G10,0
+Ibuprofen,2,0.5 Gy,C3A,2,Related J,1.57,106.6,4,I3,H10,0
+Ibuprofen,2,0.5 Gy,C3B,2,Related J,1.57,109.31,4,J3,I10,0
+Ibuprofen,2,1 Gy,C4A,2,Related J,1.55,104.38,4,K3,J10,0
+Ibuprofen,2,1 Gy,C4B,2,Related J,1.57,106.43,4,L3,K10,0
+Ibuprofen,2,JSC,C1A,3,ND,ND,103.85,4,E4,D10,0
+Ibuprofen,2,JSC,C1B,3,ND,ND,106.6,4,F4,E10,0
+Ibuprofen,2,Travel,C2A,3,ND,ND,109.32,4,G4,F10,0
+Ibuprofen,2,Travel,C2B,3,ND,ND,103.84,4,H4,G10,0
+Ibuprofen,2,0.5 Gy,C3A,3,ND,ND,106.6,4,I4,H10,0
+Ibuprofen,2,0.5 Gy,C3B,3,ND,ND,109.31,4,J4,I10,0
+Ibuprofen,2,1 Gy,C4A,3,ND,ND,104.38,4,K4,J10,0
+Ibuprofen,2,1 Gy,C4B,3,ND,ND,106.43,4,L4,K10,0
+Ibuprofen,2,JSC,C1A,4,ND,ND,103.85,4,E5,D10,0
+Ibuprofen,2,JSC,C1B,4,ND,ND,106.6,4,F5,E10,0
+Ibuprofen,2,Travel,C2A,4,ND,ND,109.32,4,G5,F10,0
+Ibuprofen,2,Travel,C2B,4,ND,ND,103.84,4,H5,G10,0
+Ibuprofen,2,0.5 Gy,C3A,4,ND,ND,106.6,4,I5,H10,0
+Ibuprofen,2,0.5 Gy,C3B,4,ND,ND,109.31,4,J5,I10,0
+Ibuprofen,2,1 Gy,C4A,4,ND,ND,104.38,4,K5,J10,0
+Ibuprofen,2,1 Gy,C4B,4,ND,ND,106.43,4,L5,K10,0
+Ibuprofen,2,JSC,C1A,5,Unknown3,0.17,103.85,4,E6,D10,0
+Ibuprofen,2,JSC,C1B,5,Unknown3,0.13,106.6,4,F6,E10,0
+Ibuprofen,2,Travel,C2A,5,Unknown3,0.16,109.32,4,G6,F10,0
+Ibuprofen,2,Travel,C2B,5,Unknown3,0.12,103.84,4,H6,G10,0
+Ibuprofen,2,0.5 Gy,C3A,5,Unknown3,0.15,106.6,4,I6,H10,0
+Ibuprofen,2,0.5 Gy,C3B,5,Unknown3,0.23,109.31,4,J6,I10,0
+Ibuprofen,2,1 Gy,C4A,5,Unknown3,0.14,104.38,4,K6,J10,0
+Ibuprofen,2,1 Gy,C4B,5,Unknown3,0.17,106.43,4,L6,K10,0
+Ibuprofen,2,JSC,C1A,7,Related C,0.22,103.85,4,E8,D10,0
+Ibuprofen,2,JSC,C1B,7,Related C,0.27,106.6,4,F8,E10,0
+Ibuprofen,2,Travel,C2A,7,Related C,0.25,109.32,4,G8,F10,0
+Ibuprofen,2,Travel,C2B,7,Related C,0.27,103.84,4,H8,G10,0
+Ibuprofen,2,0.5 Gy,C3A,7,Related C,0.26,106.6,4,I8,H10,0
+Ibuprofen,2,0.5 Gy,C3B,7,Related C,0.27,109.31,4,J8,I10,0
+Ibuprofen,2,1 Gy,C4A,7,Related C,0.26,104.38,4,K8,J10,0
+Ibuprofen,2,1 Gy,C4B,7,Related C,0.25,106.43,4,L8,K10,0
+Ibuprofen,18,JSC,C1A,1,ND,ND,98.24,4,E10,D11,0
+Ibuprofen,18,JSC,C1B,1,ND,ND,102.94,4,F10,E11,0
+Ibuprofen,18,Travel,C2A,1,ND,ND,97.21,4,G10,F11,0
+Ibuprofen,18,Travel,C2B,1,ND,ND,101.37,4,H10,G11,0
+Ibuprofen,18,0.5 Gy,C3A,1,ND,ND,96.98,4,I10,H11,0
+Ibuprofen,18,0.5 Gy,C3B,1,ND,ND,96.96,4,J10,I11,0
+Ibuprofen,18,1 Gy,C4A,1,ND,ND,95.15,4,K10,J11,0
+Ibuprofen,18,1 Gy,C4B,1,ND,ND,95.37,4,L10,K11,0
+Ibuprofen,18,JSC,C1A,2,Related J,1.79,98.24,4,E11,D11,0
+Ibuprofen,18,JSC,C1B,2,Related J,1.77,102.94,4,F11,E11,0
+Ibuprofen,18,Travel,C2A,2,Related J,1.82,97.21,4,G11,F11,0
+Ibuprofen,18,Travel,C2B,2,Related J,1.78,101.37,4,H11,G11,0
+Ibuprofen,18,0.5 Gy,C3A,2,Related J,1.71,96.98,4,I11,H11,0
+Ibuprofen,18,0.5 Gy,C3B,2,Related J,1.77,96.96,4,J11,I11,0
+Ibuprofen,18,1 Gy,C4A,2,Related J,1.81,95.15,4,K11,J11,0
+Ibuprofen,18,1 Gy,C4B,2,Related J,1.76,95.37,4,L11,K11,0
+Ibuprofen,18,JSC,C1A,3,ND,ND,98.24,4,E12,D11,0
+Ibuprofen,18,JSC,C1B,3,ND,ND,102.94,4,F12,E11,0
+Ibuprofen,18,Travel,C2A,3,ND,ND,97.21,4,G12,F11,0
+Ibuprofen,18,Travel,C2B,3,ND,ND,101.37,4,H12,G11,0
+Ibuprofen,18,0.5 Gy,C3A,3,ND,ND,96.98,4,I12,H11,0
+Ibuprofen,18,0.5 Gy,C3B,3,ND,ND,96.96,4,J12,I11,0
+Ibuprofen,18,1 Gy,C4A,3,ND,ND,95.15,4,K12,J11,0
+Ibuprofen,18,1 Gy,C4B,3,ND,ND,95.37,4,L12,K11,0
+Ibuprofen,18,JSC,C1A,4,Unknown,0.12,98.24,4,E13,D11,0
+Ibuprofen,18,JSC,C1B,4,Unknown,0.115,102.94,4,F13,E11,0
+Ibuprofen,18,Travel,C2A,4,Unknown,0.125,97.21,4,G13,F11,0
+Ibuprofen,18,Travel,C2B,4,Unknown,0.12,101.37,4,H13,G11,0
+Ibuprofen,18,0.5 Gy,C3A,4,Unknown,0.11,96.98,4,I13,H11,0
+Ibuprofen,18,0.5 Gy,C3B,4,Unknown,0.11,96.96,4,J13,I11,0
+Ibuprofen,18,1 Gy,C4A,4,Unknown,0.12,95.15,4,K13,J11,0
+Ibuprofen,18,1 Gy,C4B,4,Unknown,0.12,95.37,4,L13,K11,0
+Ibuprofen,18,JSC,C1A,5,Unknown3,ND,98.24,4,E14,D11,0
+Ibuprofen,18,JSC,C1B,5,Unknown3,ND,102.94,4,F14,E11,0
+Ibuprofen,18,Travel,C2A,5,Unknown3,ND,97.21,4,G14,F11,0
+Ibuprofen,18,Travel,C2B,5,Unknown3,ND,101.37,4,H14,G11,0
+Ibuprofen,18,0.5 Gy,C3A,5,Unknown3,ND,96.98,4,I14,H11,0
+Ibuprofen,18,0.5 Gy,C3B,5,Unknown3,ND,96.96,4,J14,I11,0
+Ibuprofen,18,1 Gy,C4A,5,Unknown3,ND,95.15,4,K14,J11,0
+Ibuprofen,18,1 Gy,C4B,5,Unknown3,ND,95.37,4,L14,K11,0
+Ibuprofen,18,JSC,C1A,7,Related C,0.29,98.24,4,E16,D11,0
+Ibuprofen,18,JSC,C1B,7,Related C,0.34,102.94,4,F16,E11,0
+Ibuprofen,18,Travel,C2A,7,Related C,0.35,97.21,4,G16,F11,0
+Ibuprofen,18,Travel,C2B,7,Related C,0.35,101.37,4,H16,G11,0
+Ibuprofen,18,0.5 Gy,C3A,7,Related C,0.33,96.98,4,I16,H11,0
+Ibuprofen,18,0.5 Gy,C3B,7,Related C,0.33,96.96,4,J16,I11,0
+Ibuprofen,18,1 Gy,C4A,7,Related C,0.34,95.15,4,K16,J11,0
+Ibuprofen,18,1 Gy,C4B,7,Related C,0.33,95.37,4,L16,K11,0
+Ibuprofen,34,JSC,C1A,1,,ND,97.01,4,E18,D12,0
+Ibuprofen,34,JSC,C1B,1,,ND,96.81,4,F18,E12,0
+Ibuprofen,34,Travel,C2A,1,,ND,97.22,4,G18,F12,0
+Ibuprofen,34,Travel,C2B,1,,ND,97.55,4,H18,G12,0
+Ibuprofen,34,0.5 Gy,C3A,1,,ND,97.67,4,I18,H12,0
+Ibuprofen,34,0.5 Gy,C3B,1,,ND,97.54,4,J18,I12,0
+Ibuprofen,34,1 Gy,C4A,1,,ND,97.85,4,K18,J12,0
+Ibuprofen,34,1 Gy,C4B,1,,ND,97.84,4,L18,K12,0
+Ibuprofen,34,JSC,C1A,2,Related J,0.12,97.01,4,E19,D12,0
+Ibuprofen,34,JSC,C1B,2,Related J,0.12,96.81,4,F19,E12,0
+Ibuprofen,34,Travel,C2A,2,Related J,0.12,97.22,4,G19,F12,0
+Ibuprofen,34,Travel,C2B,2,Related J,0.12,97.55,4,H19,G12,0
+Ibuprofen,34,0.5 Gy,C3A,2,Related J,0.13,97.67,4,I19,H12,0
+Ibuprofen,34,0.5 Gy,C3B,2,Related J,0.13,97.54,4,J19,I12,0
+Ibuprofen,34,1 Gy,C4A,2,Related J,0.11,97.85,4,K19,J12,0
+Ibuprofen,34,1 Gy,C4B,2,Related J,0.12,97.84,4,L19,K12,0
+Ibuprofen,34,JSC,C1A,3,Unknown2,0.47,97.01,4,E20,D12,0
+Ibuprofen,34,JSC,C1B,3,Unknown2,0.45,96.81,4,F20,E12,0
+Ibuprofen,34,Travel,C2A,3,Unknown2,0.42,97.22,4,G20,F12,0
+Ibuprofen,34,Travel,C2B,3,Unknown2,0.47,97.55,4,H20,G12,0
+Ibuprofen,34,0.5 Gy,C3A,3,Unknown2,0.51,97.67,4,I20,H12,0
+Ibuprofen,34,0.5 Gy,C3B,3,Unknown2,0.46,97.54,4,J20,I12,0
+Ibuprofen,34,1 Gy,C4A,3,Unknown2,0.39,97.85,4,K20,J12,0
+Ibuprofen,34,1 Gy,C4B,3,Unknown2,0.49,97.84,4,L20,K12,0
+Ibuprofen,34,JSC,C1A,4,Unknown1,0.12,97.01,4,E21,D12,0
+Ibuprofen,34,JSC,C1B,4,Unknown1,0.115,96.81,4,F21,E12,0
+Ibuprofen,34,Travel,C2A,4,Unknown1,0.125,97.22,4,G21,F12,0
+Ibuprofen,34,Travel,C2B,4,Unknown1,0.12,97.55,4,H21,G12,0
+Ibuprofen,34,0.5 Gy,C3A,4,Unknown1,0.11,97.67,4,I21,H12,0
+Ibuprofen,34,0.5 Gy,C3B,4,Unknown1,0.11,97.54,4,J21,I12,0
+Ibuprofen,34,1 Gy,C4A,4,Unknown1,0.12,97.85,4,K21,J12,0
+Ibuprofen,34,1 Gy,C4B,4,Unknown1,0.12,97.84,4,L21,K12,0
+Ibuprofen,34,JSC,C1A,5,Unknown3,1.91,97.01,4,E22,D12,0
+Ibuprofen,34,JSC,C1B,5,Unknown3,1.9,96.81,4,F22,E12,0
+Ibuprofen,34,Travel,C2A,5,Unknown3,1.87,97.22,4,G22,F12,0
+Ibuprofen,34,Travel,C2B,5,Unknown3,1.9,97.55,4,H22,G12,0
+Ibuprofen,34,0.5 Gy,C3A,5,Unknown3,1.98,97.67,4,I22,H12,0
+Ibuprofen,34,0.5 Gy,C3B,5,Unknown3,1.89,97.54,4,J22,I12,0
+Ibuprofen,34,1 Gy,C4A,5,Unknown3,1.82,97.85,4,K22,J12,0
+Ibuprofen,34,1 Gy,C4B,5,Unknown3,1.97,97.84,4,L22,K12,0
+Ibuprofen,34,JSC,C1A,7,Related C,0.31,97.01,4,E24,D12,0
+Ibuprofen,34,JSC,C1B,7,Related C,0.35,96.81,4,F24,E12,0
+Ibuprofen,34,Travel,C2A,7,Related C,0.38,97.22,4,G24,F12,0
+Ibuprofen,34,Travel,C2B,7,Related C,0.38,97.55,4,H24,G12,0
+Ibuprofen,34,0.5 Gy,C3A,7,Related C,0.39,97.67,4,I24,H12,0
+Ibuprofen,34,0.5 Gy,C3B,7,Related C,0.39,97.54,4,J24,I12,0
+Ibuprofen,34,1 Gy,C4A,7,Related C,0.36,97.85,4,K24,J12,0
+Ibuprofen,34,1 Gy,C4B,7,Related C,0.33,97.84,4,L24,K12,0
+Amoxicillin,2,JSC,B1A,1,Related I,0.53,100.16,5,E2,D20,0
+Amoxicillin,2,JSC,B1B,1,Related I,0.48,97.44,5,F2,E20,0
+Amoxicillin,2,Travel,B2A,1,Related I,0.49,100.96,5,G2,F20,0
+Amoxicillin,2,Travel,B2B,1,Related I,0.49,100.04,5,H2,G20,0
+Amoxicillin,2,0.5 Gy,B3A,1,Related I,0.46,101.57,5,I2,H20,0
+Amoxicillin,2,0.5 Gy,B3B,1,Related I,0.47,99.31,5,J2,I20,0
+Amoxicillin,2,1 Gy,B4A,1,Related I,0.42,98.74,5,K2,J20,0
+Amoxicillin,2,1 Gy,B4B,1,Related I,0.45,102.42,5,L2,K20,0
+Amoxicillin,2,JSC,B1A,2,2,0.05,100.16,5,E3,D20,0
+Amoxicillin,2,JSC,B1B,2,2,0.05,97.44,5,F3,E20,0
+Amoxicillin,2,Travel,B2A,2,2,0.05,100.96,5,G3,F20,0
+Amoxicillin,2,Travel,B2B,2,2,0.05,100.04,5,H3,G20,0
+Amoxicillin,2,0.5 Gy,B3A,2,2,0.05,101.57,5,I3,H20,0
+Amoxicillin,2,0.5 Gy,B3B,2,2,0.05,99.31,5,J3,I20,0
+Amoxicillin,2,1 Gy,B4A,2,2,0.05,98.74,5,K3,J20,0
+Amoxicillin,2,1 Gy,B4B,2,2,0.05,102.42,5,L3,K20,0
+Amoxicillin,2,JSC,B1A,3,3,0.11,100.16,5,E4,D20,0
+Amoxicillin,2,JSC,B1B,3,3,0.11,97.44,5,F4,E20,0
+Amoxicillin,2,Travel,B2A,3,3,0.11,100.96,5,G4,F20,0
+Amoxicillin,2,Travel,B2B,3,3,0.12,100.04,5,H4,G20,0
+Amoxicillin,2,0.5 Gy,B3A,3,3,0.13,101.57,5,I4,H20,0
+Amoxicillin,2,0.5 Gy,B3B,3,3,0.13,99.31,5,J4,I20,0
+Amoxicillin,2,1 Gy,B4A,3,3,0.16,98.74,5,K4,J20,0
+Amoxicillin,2,1 Gy,B4B,3,3,0.13,102.42,5,L4,K20,0
+Amoxicillin,2,JSC,B1A,4,4,0.05,100.16,5,E5,D20,0
+Amoxicillin,2,JSC,B1B,4,4,0.05,97.44,5,F5,E20,0
+Amoxicillin,2,Travel,B2A,4,4,0.05,100.96,5,G5,F20,0
+Amoxicillin,2,Travel,B2B,4,4,0.05,100.04,5,H5,G20,0
+Amoxicillin,2,0.5 Gy,B3A,4,4,0.05,101.57,5,I5,H20,0
+Amoxicillin,2,0.5 Gy,B3B,4,4,0.05,99.31,5,J5,I20,0
+Amoxicillin,2,1 Gy,B4A,4,4,ND,98.74,5,K5,J20,0
+Amoxicillin,2,1 Gy,B4B,4,4,0.04,102.42,5,L5,K20,0
+Amoxicillin,2,JSC,B1A,5,Related D,0.22,100.16,5,E6,D20,0
+Amoxicillin,2,JSC,B1B,5,Related D,0.23,97.44,5,F6,E20,0
+Amoxicillin,2,Travel,B2A,5,Related D,0.22,100.96,5,G6,F20,0
+Amoxicillin,2,Travel,B2B,5,Related D,0.23,100.04,5,H6,G20,0
+Amoxicillin,2,0.5 Gy,B3A,5,Related D,0.26,101.57,5,I6,H20,0
+Amoxicillin,2,0.5 Gy,B3B,5,Related D,0.24,99.31,5,J6,I20,0
+Amoxicillin,2,1 Gy,B4A,5,Related D,0.34,98.74,5,K6,J20,0
+Amoxicillin,2,1 Gy,B4B,5,Related D,0.26,102.42,5,L6,K20,0
+Amoxicillin,2,JSC,B1A,6,Related A,0.44,100.16,5,E7,D20,0
+Amoxicillin,2,JSC,B1B,6,Related A,0.45,97.44,5,F7,E20,0
+Amoxicillin,2,Travel,B2A,6,Related A,0.44,100.96,5,G7,F20,0
+Amoxicillin,2,Travel,B2B,6,Related A,0.45,100.04,5,H7,G20,0
+Amoxicillin,2,0.5 Gy,B3A,6,Related A,0.49,101.57,5,I7,H20,0
+Amoxicillin,2,0.5 Gy,B3B,6,Related A,0.47,99.31,5,J7,I20,0
+Amoxicillin,2,1 Gy,B4A,6,Related A,0.61,98.74,5,K7,J20,0
+Amoxicillin,2,1 Gy,B4B,6,Related A,0.48,102.42,5,L7,K20,0
+Amoxicillin,2,JSC,B1A,7,Related B,ND,100.16,5,E8,D20,0
+Amoxicillin,2,JSC,B1B,7,Related B,ND,97.44,5,F8,E20,0
+Amoxicillin,2,Travel,B2A,7,Related B,ND,100.96,5,G8,F20,0
+Amoxicillin,2,Travel,B2B,7,Related B,ND,100.04,5,H8,G20,0
+Amoxicillin,2,0.5 Gy,B3A,7,Related B,ND,101.57,5,I8,H20,0
+Amoxicillin,2,0.5 Gy,B3B,7,Related B,ND,99.31,5,J8,I20,0
+Amoxicillin,2,1 Gy,B4A,7,Related B,ND,98.74,5,K8,J20,0
+Amoxicillin,2,1 Gy,B4B,7,Related B,ND,102.42,5,L8,K20,0
+Amoxicillin,2,JSC,B1A,9,9,0.04,100.16,5,E10,D20,0
+Amoxicillin,2,JSC,B1B,9,9,0.04,97.44,5,F10,E20,0
+Amoxicillin,2,Travel,B2A,9,9,0.04,100.96,5,G10,F20,0
+Amoxicillin,2,Travel,B2B,9,9,0.04,100.04,5,H10,G20,0
+Amoxicillin,2,0.5 Gy,B3A,9,9,0.04,101.57,5,I10,H20,0
+Amoxicillin,2,0.5 Gy,B3B,9,9,0.04,99.31,5,J10,I20,0
+Amoxicillin,2,1 Gy,B4A,9,9,0.05,98.74,5,K10,J20,0
+Amoxicillin,2,1 Gy,B4B,9,9,0.07,102.42,5,L10,K20,0
+Amoxicillin,2,JSC,B1A,10,10,0.04,100.16,5,E11,D20,0
+Amoxicillin,2,JSC,B1B,10,10,0.04,97.44,5,F11,E20,0
+Amoxicillin,2,Travel,B2A,10,10,0.04,100.96,5,G11,F20,0
+Amoxicillin,2,Travel,B2B,10,10,0.04,100.04,5,H11,G20,0
+Amoxicillin,2,0.5 Gy,B3A,10,10,0.04,101.57,5,I11,H20,0
+Amoxicillin,2,0.5 Gy,B3B,10,10,0.04,99.31,5,J11,I20,0
+Amoxicillin,2,1 Gy,B4A,10,10,ND,98.74,5,K11,J20,0
+Amoxicillin,2,1 Gy,B4B,10,10,ND,102.42,5,L11,K20,0
+Amoxicillin,2,JSC,B1A,11,11,0.36,100.16,5,E12,D20,0
+Amoxicillin,2,JSC,B1B,11,11,0.36,97.44,5,F12,E20,0
+Amoxicillin,2,Travel,B2A,11,11,0.36,100.96,5,G12,F20,0
+Amoxicillin,2,Travel,B2B,11,11,0.36,100.04,5,H12,G20,0
+Amoxicillin,2,0.5 Gy,B3A,11,11,0.34,101.57,5,I12,H20,0
+Amoxicillin,2,0.5 Gy,B3B,11,11,0.36,99.31,5,J12,I20,0
+Amoxicillin,2,1 Gy,B4A,11,11,0.31,98.74,5,K12,J20,0
+Amoxicillin,2,1 Gy,B4B,11,11,0.33,102.42,5,L12,K20,0
+Amoxicillin,2,JSC,B1A,12,12,0.05,100.16,5,E13,D20,0
+Amoxicillin,2,JSC,B1B,12,12,0.05,97.44,5,F13,E20,0
+Amoxicillin,2,Travel,B2A,12,12,0.04,100.96,5,G13,F20,0
+Amoxicillin,2,Travel,B2B,12,12,0.04,100.04,5,H13,G20,0
+Amoxicillin,2,0.5 Gy,B3A,12,12,0.05,101.57,5,I13,H20,0
+Amoxicillin,2,0.5 Gy,B3B,12,12,0.05,99.31,5,J13,I20,0
+Amoxicillin,2,1 Gy,B4A,12,12,0.05,98.74,5,K13,J20,0
+Amoxicillin,2,1 Gy,B4B,12,12,0.04,102.42,5,L13,K20,0
+Amoxicillin,2,JSC,B1A,13,13,0.41,100.16,5,E14,D20,0
+Amoxicillin,2,JSC,B1B,13,13,0.42,97.44,5,F14,E20,0
+Amoxicillin,2,Travel,B2A,13,13,0.4,100.96,5,G14,F20,0
+Amoxicillin,2,Travel,B2B,13,13,0.4,100.04,5,H14,G20,0
+Amoxicillin,2,0.5 Gy,B3A,13,13,0.44,101.57,5,I14,H20,0
+Amoxicillin,2,0.5 Gy,B3B,13,13,0.42,99.31,5,J14,I20,0
+Amoxicillin,2,1 Gy,B4A,13,13,0.54,98.74,5,K14,J20,0
+Amoxicillin,2,1 Gy,B4B,13,13,0.43,102.42,5,L14,K20,0
+Amoxicillin,2,JSC,B1A,14,14,0.05,100.16,5,E15,D20,0
+Amoxicillin,2,JSC,B1B,14,14,0.05,97.44,5,F15,E20,0
+Amoxicillin,2,Travel,B2A,14,14,0.05,100.96,5,G15,F20,0
+Amoxicillin,2,Travel,B2B,14,14,0.05,100.04,5,H15,G20,0
+Amoxicillin,2,0.5 Gy,B3A,14,14,0.05,101.57,5,I15,H20,0
+Amoxicillin,2,0.5 Gy,B3B,14,14,0.05,99.31,5,J15,I20,0
+Amoxicillin,2,1 Gy,B4A,14,14,ND,98.74,5,K15,J20,0
+Amoxicillin,2,1 Gy,B4B,14,14,0.04,102.42,5,L15,K20,0
+Amoxicillin,2,JSC,B1A,15,15,0.03,100.16,5,E16,D20,0
+Amoxicillin,2,JSC,B1B,15,15,0.03,97.44,5,F16,E20,0
+Amoxicillin,2,Travel,B2A,15,15,0.03,100.96,5,G16,F20,0
+Amoxicillin,2,Travel,B2B,15,15,0.03,100.04,5,H16,G20,0
+Amoxicillin,2,0.5 Gy,B3A,15,15,0.04,101.57,5,I16,H20,0
+Amoxicillin,2,0.5 Gy,B3B,15,15,0.04,99.31,5,J16,I20,0
+Amoxicillin,2,1 Gy,B4A,15,15,0.05,98.74,5,K16,J20,0
+Amoxicillin,2,1 Gy,B4B,15,15,ND,102.42,5,L16,K20,0
+Amoxicillin,2,JSC,B1A,16,Related E,0.48,100.16,5,E17,D20,0
+Amoxicillin,2,JSC,B1B,16,Related E,0.49,97.44,5,F17,E20,0
+Amoxicillin,2,Travel,B2A,16,Related E,0.48,100.96,5,G17,F20,0
+Amoxicillin,2,Travel,B2B,16,Related E,0.48,100.04,5,H17,G20,0
+Amoxicillin,2,0.5 Gy,B3A,16,Related E,0.51,101.57,5,I17,H20,0
+Amoxicillin,2,0.5 Gy,B3B,16,Related E,0.49,99.31,5,J17,I20,0
+Amoxicillin,2,1 Gy,B4A,16,Related E,0.6,98.74,5,K17,J20,0
+Amoxicillin,2,1 Gy,B4B,16,Related E,0.49,102.42,5,L17,K20,0
+Amoxicillin,2,JSC,B1A,17,Related G,0.11,100.16,5,E18,D20,0
+Amoxicillin,2,JSC,B1B,17,Related G,0.12,97.44,5,F18,E20,0
+Amoxicillin,2,Travel,B2A,17,Related G,0.12,100.96,5,G18,F20,0
+Amoxicillin,2,Travel,B2B,17,Related G,0.11,100.04,5,H18,G20,0
+Amoxicillin,2,0.5 Gy,B3A,17,Related G,0.13,101.57,5,I18,H20,0
+Amoxicillin,2,0.5 Gy,B3B,17,Related G,0.13,99.31,5,J18,I20,0
+Amoxicillin,2,1 Gy,B4A,17,Related G,0.17,98.74,5,K18,J20,0
+Amoxicillin,2,1 Gy,B4B,17,Related G,0.13,102.42,5,L18,K20,0
+Amoxicillin,2,JSC,B1A,18,18,0.06,100.16,5,E19,D20,0
+Amoxicillin,2,JSC,B1B,18,18,0.06,97.44,5,F19,E20,0
+Amoxicillin,2,Travel,B2A,18,18,0.06,100.96,5,G19,F20,0
+Amoxicillin,2,Travel,B2B,18,18,0.06,100.04,5,H19,G20,0
+Amoxicillin,2,0.5 Gy,B3A,18,18,0.06,101.57,5,I19,H20,0
+Amoxicillin,2,0.5 Gy,B3B,18,18,0.06,99.31,5,J19,I20,0
+Amoxicillin,2,1 Gy,B4A,18,18,0.07,98.74,5,K19,J20,0
+Amoxicillin,2,1 Gy,B4B,18,18,0.06,102.42,5,L19,K20,0
+Amoxicillin,2,JSC,B1A,19,Related C,0.04,100.16,5,E20,D20,0
+Amoxicillin,2,JSC,B1B,19,Related C,0.04,97.44,5,F20,E20,0
+Amoxicillin,2,Travel,B2A,19,Related C,0.04,100.96,5,G20,F20,0
+Amoxicillin,2,Travel,B2B,19,Related C,0.04,100.04,5,H20,G20,0
+Amoxicillin,2,0.5 Gy,B3A,19,Related C,0.05,101.57,5,I20,H20,0
+Amoxicillin,2,0.5 Gy,B3B,19,Related C,0.05,99.31,5,J20,I20,0
+Amoxicillin,2,1 Gy,B4A,19,Related C,0.08,98.74,5,K20,J20,0
+Amoxicillin,2,1 Gy,B4B,19,Related C,0.05,102.42,5,L20,K20,0
+Amoxicillin,2,JSC,B1A,20,20,0.06,100.16,5,E21,D20,0
+Amoxicillin,2,JSC,B1B,20,20,0.07,97.44,5,F21,E20,0
+Amoxicillin,2,Travel,B2A,20,20,0.06,100.96,5,G21,F20,0
+Amoxicillin,2,Travel,B2B,20,20,0.06,100.04,5,H21,G20,0
+Amoxicillin,2,0.5 Gy,B3A,20,20,0.08,101.57,5,I21,H20,0
+Amoxicillin,2,0.5 Gy,B3B,20,20,0.08,99.31,5,J21,I20,0
+Amoxicillin,2,1 Gy,B4A,20,20,0.11,98.74,5,K21,J20,0
+Amoxicillin,2,1 Gy,B4B,20,20,0.08,102.42,5,L21,K20,0
+Amoxicillin,2,JSC,B1A,21,21,0.06,100.16,5,E22,D20,0
+Amoxicillin,2,JSC,B1B,21,21,ND,97.44,5,F22,E20,0
+Amoxicillin,2,Travel,B2A,21,21,ND,100.96,5,G22,F20,0
+Amoxicillin,2,Travel,B2B,21,21,ND,100.04,5,H22,G20,0
+Amoxicillin,2,0.5 Gy,B3A,21,21,ND,101.57,5,I22,H20,0
+Amoxicillin,2,0.5 Gy,B3B,21,21,ND,99.31,5,J22,I20,0
+Amoxicillin,2,1 Gy,B4A,21,21,ND,98.74,5,K22,J20,0
+Amoxicillin,2,1 Gy,B4B,21,21,ND,102.42,5,L22,K20,0
+Amoxicillin,2,JSC,B1A,22,22,0.04,100.16,5,E23,D20,0
+Amoxicillin,2,JSC,B1B,22,22,0.04,97.44,5,F23,E20,0
+Amoxicillin,2,Travel,B2A,22,22,0.04,100.96,5,G23,F20,0
+Amoxicillin,2,Travel,B2B,22,22,0.04,100.04,5,H23,G20,0
+Amoxicillin,2,0.5 Gy,B3A,22,22,0.04,101.57,5,I23,H20,0
+Amoxicillin,2,0.5 Gy,B3B,22,22,0.04,99.31,5,J23,I20,0
+Amoxicillin,2,1 Gy,B4A,22,22,ND,98.74,5,K23,J20,0
+Amoxicillin,2,1 Gy,B4B,22,22,0.04,102.42,5,L23,K20,0
+Amoxicillin,2,JSC,B1A,23,Related H,0.69,100.16,5,E24,D20,0
+Amoxicillin,2,JSC,B1B,23,Related H,0.71,97.44,5,F24,E20,0
+Amoxicillin,2,Travel,B2A,23,Related H,0.7,100.96,5,G24,F20,0
+Amoxicillin,2,Travel,B2B,23,Related H,0.69,100.04,5,H24,G20,0
+Amoxicillin,2,0.5 Gy,B3A,23,Related H,0.76,101.57,5,I24,H20,0
+Amoxicillin,2,0.5 Gy,B3B,23,Related H,0.72,99.31,5,J24,I20,0
+Amoxicillin,2,1 Gy,B4A,23,Related H,0.98,98.74,5,K24,J20,0
+Amoxicillin,2,1 Gy,B4B,23,Related H,0.72,102.42,5,L24,K20,0
+Amoxicillin,2,JSC,B1A,24,24,0.13,100.16,5,E25,D20,0
+Amoxicillin,2,JSC,B1B,24,24,0.14,97.44,5,F25,E20,0
+Amoxicillin,2,Travel,B2A,24,24,0.13,100.96,5,G25,F20,0
+Amoxicillin,2,Travel,B2B,24,24,0.12,100.04,5,H25,G20,0
+Amoxicillin,2,0.5 Gy,B3A,24,24,0.14,101.57,5,I25,H20,0
+Amoxicillin,2,0.5 Gy,B3B,24,24,0.13,99.31,5,J25,I20,0
+Amoxicillin,2,1 Gy,B4A,24,24,0.19,98.74,5,K25,J20,0
+Amoxicillin,2,1 Gy,B4B,24,24,0.14,102.42,5,L25,K20,0
+Amoxicillin,2,JSC,B1A,25,25,0.11,100.16,5,E26,D20,0
+Amoxicillin,2,JSC,B1B,25,25,0.12,97.44,5,F26,E20,0
+Amoxicillin,2,Travel,B2A,25,25,0.11,100.96,5,G26,F20,0
+Amoxicillin,2,Travel,B2B,25,25,0.1,100.04,5,H26,G20,0
+Amoxicillin,2,0.5 Gy,B3A,25,25,0.12,101.57,5,I26,H20,0
+Amoxicillin,2,0.5 Gy,B3B,25,25,0.12,99.31,5,J26,I20,0
+Amoxicillin,2,1 Gy,B4A,25,25,0.17,98.74,5,K26,J20,0
+Amoxicillin,2,1 Gy,B4B,25,25,0.12,102.42,5,L26,K20,0
+Amoxicillin,2,JSC,B1A,26,26,0.03,100.16,5,E27,D20,0
+Amoxicillin,2,JSC,B1B,26,26,0.04,97.44,5,F27,E20,0
+Amoxicillin,2,Travel,B2A,26,26,0.03,100.96,5,G27,F20,0
+Amoxicillin,2,Travel,B2B,26,26,ND,100.04,5,H27,G20,0
+Amoxicillin,2,0.5 Gy,B3A,26,26,ND,101.57,5,I27,H20,0
+Amoxicillin,2,0.5 Gy,B3B,26,26,ND,99.31,5,J27,I20,0
+Amoxicillin,2,1 Gy,B4A,26,26,ND,98.74,5,K27,J20,0
+Amoxicillin,2,1 Gy,B4B,26,26,ND,102.42,5,L27,K20,0
+Amoxicillin,2,JSC,B1A,27,27,0.06,100.16,5,E28,D20,0
+Amoxicillin,2,JSC,B1B,27,27,0.06,97.44,5,F28,E20,0
+Amoxicillin,2,Travel,B2A,27,27,0.05,100.96,5,G28,F20,0
+Amoxicillin,2,Travel,B2B,27,27,0.04,100.04,5,H28,G20,0
+Amoxicillin,2,0.5 Gy,B3A,27,27,0.05,101.57,5,I28,H20,0
+Amoxicillin,2,0.5 Gy,B3B,27,27,0.05,99.31,5,J28,I20,0
+Amoxicillin,2,1 Gy,B4A,27,27,0.07,98.74,5,K28,J20,0
+Amoxicillin,2,1 Gy,B4B,27,27,0.05,102.42,5,L28,K20,0
+Amoxicillin,2,JSC,B1A,28,Dimer,0.07,100.16,5,E29,D20,0
+Amoxicillin,2,JSC,B1B,28,Dimer,0.08,97.44,5,F29,E20,0
+Amoxicillin,2,Travel,B2A,28,Dimer,0.06,100.96,5,G29,F20,0
+Amoxicillin,2,Travel,B2B,28,Dimer,0.08,100.04,5,H29,G20,0
+Amoxicillin,2,0.5 Gy,B3A,28,Dimer,0.09,101.57,5,I29,H20,0
+Amoxicillin,2,0.5 Gy,B3B,28,Dimer,0.08,99.31,5,J29,I20,0
+Amoxicillin,2,1 Gy,B4A,28,Dimer,0.12,98.74,5,K29,J20,0
+Amoxicillin,2,1 Gy,B4B,28,Dimer,0.09,102.42,5,L29,K20,0
+Amoxicillin,2,JSC,B1A,29,29,0.03,100.16,5,E30,D20,0
+Amoxicillin,2,JSC,B1B,29,29,0.04,97.44,5,F30,E20,0
+Amoxicillin,2,Travel,B2A,29,29,ND,100.96,5,G30,F20,0
+Amoxicillin,2,Travel,B2B,29,29,0.04,100.04,5,H30,G20,0
+Amoxicillin,2,0.5 Gy,B3A,29,29,0.04,101.57,5,I30,H20,0
+Amoxicillin,2,0.5 Gy,B3B,29,29,0.04,99.31,5,J30,I20,0
+Amoxicillin,2,1 Gy,B4A,29,29,0.06,98.74,5,K30,J20,0
+Amoxicillin,2,1 Gy,B4B,29,29,ND,102.42,5,L30,K20,0
+Amoxicillin,2,JSC,B1A,30,30,0.07,100.16,5,E31,D20,0
+Amoxicillin,2,JSC,B1B,30,30,0.07,97.44,5,F31,E20,0
+Amoxicillin,2,Travel,B2A,30,30,ND,100.96,5,G31,F20,0
+Amoxicillin,2,Travel,B2B,30,30,0.05,100.04,5,H31,G20,0
+Amoxicillin,2,0.5 Gy,B3A,30,30,0.04,101.57,5,I31,H20,0
+Amoxicillin,2,0.5 Gy,B3B,30,30,0.04,99.31,5,J31,I20,0
+Amoxicillin,2,1 Gy,B4A,30,30,ND,98.74,5,K31,J20,0
+Amoxicillin,2,1 Gy,B4B,30,30,0.04,102.42,5,L31,K20,0
+Amoxicillin,2,JSC,B1A,31,31,0.04,100.16,5,E32,D20,0
+Amoxicillin,2,JSC,B1B,31,31,0.04,97.44,5,F32,E20,0
+Amoxicillin,2,Travel,B2A,31,31,0.03,100.96,5,G32,F20,0
+Amoxicillin,2,Travel,B2B,31,31,0.04,100.04,5,H32,G20,0
+Amoxicillin,2,0.5 Gy,B3A,31,31,0.05,101.57,5,I32,H20,0
+Amoxicillin,2,0.5 Gy,B3B,31,31,0.04,99.31,5,J32,I20,0
+Amoxicillin,2,1 Gy,B4A,31,31,0.06,98.74,5,K32,J20,0
+Amoxicillin,2,1 Gy,B4B,31,31,0.05,102.42,5,L32,K20,0
+Amoxicillin,18,JSC,B1A,1,Related I,0.46,102.08,5,E34,D21,0
+Amoxicillin,18,JSC,B1B,1,Related I,0.47,98.58,5,F34,E21,0
+Amoxicillin,18,Travel,B2A,1,Related I,0.46,101.51,5,G34,F21,0
+Amoxicillin,18,Travel,B2B,1,Related I,0.46,100.02,5,H34,G21,0
+Amoxicillin,18,0.5 Gy,B3A,1,Related I,0.46,99.68,5,I34,H21,0
+Amoxicillin,18,0.5 Gy,B3B,1,Related I,0.47,97.11,5,J34,I21,0
+Amoxicillin,18,1 Gy,B4A,1,Related I,0.51,98.97,5,K34,J21,0
+Amoxicillin,18,1 Gy,B4B,1,Related I,0.51,93.72,5,L34,K21,0
+Amoxicillin,18,JSC,B1A,2,Not reported,NA,102.08,5,E35,D21,0
+Amoxicillin,18,JSC,B1B,2,Not reported,NA,98.58,5,F35,E21,0
+Amoxicillin,18,Travel,B2A,2,Not reported,NA,101.51,5,G35,F21,0
+Amoxicillin,18,Travel,B2B,2,Not reported,NA,100.02,5,H35,G21,0
+Amoxicillin,18,0.5 Gy,B3A,2,Not reported,NA,99.68,5,I35,H21,0
+Amoxicillin,18,0.5 Gy,B3B,2,Not reported,NA,97.11,5,J35,I21,0
+Amoxicillin,18,1 Gy,B4A,2,Not reported,NA,98.97,5,K35,J21,0
+Amoxicillin,18,1 Gy,B4B,2,Not reported,NA,93.72,5,L35,K21,0
+Amoxicillin,18,JSC,B1A,3,Not reported,NA,102.08,5,E36,D21,0
+Amoxicillin,18,JSC,B1B,3,Not reported,NA,98.58,5,F36,E21,0
+Amoxicillin,18,Travel,B2A,3,Not reported,NA,101.51,5,G36,F21,0
+Amoxicillin,18,Travel,B2B,3,Not reported,NA,100.02,5,H36,G21,0
+Amoxicillin,18,0.5 Gy,B3A,3,Not reported,NA,99.68,5,I36,H21,0
+Amoxicillin,18,0.5 Gy,B3B,3,Not reported,NA,97.11,5,J36,I21,0
+Amoxicillin,18,1 Gy,B4A,3,Not reported,NA,98.97,5,K36,J21,0
+Amoxicillin,18,1 Gy,B4B,3,Not reported,NA,93.72,5,L36,K21,0
+Amoxicillin,18,JSC,B1A,4,Not reported,NA,102.08,5,E37,D21,0
+Amoxicillin,18,JSC,B1B,4,Not reported,NA,98.58,5,F37,E21,0
+Amoxicillin,18,Travel,B2A,4,Not reported,NA,101.51,5,G37,F21,0
+Amoxicillin,18,Travel,B2B,4,Not reported,NA,100.02,5,H37,G21,0
+Amoxicillin,18,0.5 Gy,B3A,4,Not reported,NA,99.68,5,I37,H21,0
+Amoxicillin,18,0.5 Gy,B3B,4,Not reported,NA,97.11,5,J37,I21,0
+Amoxicillin,18,1 Gy,B4A,4,Not reported,NA,98.97,5,K37,J21,0
+Amoxicillin,18,1 Gy,B4B,4,Not reported,NA,93.72,5,L37,K21,0
+Amoxicillin,18,JSC,B1A,5,Related D,0.32,102.08,5,E38,D21,0
+Amoxicillin,18,JSC,B1B,5,Related D,0.33,98.58,5,F38,E21,0
+Amoxicillin,18,Travel,B2A,5,Related D,0.29,101.51,5,G38,F21,0
+Amoxicillin,18,Travel,B2B,5,Related D,0.29,100.02,5,H38,G21,0
+Amoxicillin,18,0.5 Gy,B3A,5,Related D,0.28,99.68,5,I38,H21,0
+Amoxicillin,18,0.5 Gy,B3B,5,Related D,0.28,97.11,5,J38,I21,0
+Amoxicillin,18,1 Gy,B4A,5,Related D,ND,98.97,5,K38,J21,0
+Amoxicillin,18,1 Gy,B4B,5,Related D,ND,93.72,5,L38,K21,0
+Amoxicillin,18,JSC,B1A,6,Related A,0.42,102.08,5,E39,D21,0
+Amoxicillin,18,JSC,B1B,6,Related A,0.43,98.58,5,F39,E21,0
+Amoxicillin,18,Travel,B2A,6,Related A,0.42,101.51,5,G39,F21,0
+Amoxicillin,18,Travel,B2B,6,Related A,0.42,100.02,5,H39,G21,0
+Amoxicillin,18,0.5 Gy,B3A,6,Related A,0.41,99.68,5,I39,H21,0
+Amoxicillin,18,0.5 Gy,B3B,6,Related A,0.43,97.11,5,J39,I21,0
+Amoxicillin,18,1 Gy,B4A,6,Related A,0.38,98.97,5,K39,J21,0
+Amoxicillin,18,1 Gy,B4B,6,Related A,0.43,93.72,5,L39,K21,0
+Amoxicillin,18,JSC,B1A,7,Related B,ND,102.08,5,E40,D21,0
+Amoxicillin,18,JSC,B1B,7,Related B,ND,98.58,5,F40,E21,0
+Amoxicillin,18,Travel,B2A,7,Related B,ND,101.51,5,G40,F21,0
+Amoxicillin,18,Travel,B2B,7,Related B,ND,100.02,5,H40,G21,0
+Amoxicillin,18,0.5 Gy,B3A,7,Related B,ND,99.68,5,I40,H21,0
+Amoxicillin,18,0.5 Gy,B3B,7,Related B,ND,97.11,5,J40,I21,0
+Amoxicillin,18,1 Gy,B4A,7,Related B,ND,98.97,5,K40,J21,0
+Amoxicillin,18,1 Gy,B4B,7,Related B,ND,93.72,5,L40,K21,0
+Amoxicillin,18,JSC,B1A,9,Not reported,NA,102.08,5,E42,D21,0
+Amoxicillin,18,JSC,B1B,9,Not reported,NA,98.58,5,F42,E21,0
+Amoxicillin,18,Travel,B2A,9,Not reported,NA,101.51,5,G42,F21,0
+Amoxicillin,18,Travel,B2B,9,Not reported,NA,100.02,5,H42,G21,0
+Amoxicillin,18,0.5 Gy,B3A,9,Not reported,NA,99.68,5,I42,H21,0
+Amoxicillin,18,0.5 Gy,B3B,9,Not reported,NA,97.11,5,J42,I21,0
+Amoxicillin,18,1 Gy,B4A,9,Not reported,NA,98.97,5,K42,J21,0
+Amoxicillin,18,1 Gy,B4B,9,Not reported,NA,93.72,5,L42,K21,0
+Amoxicillin,18,JSC,B1A,10,Not reported,NA,102.08,5,E43,D21,0
+Amoxicillin,18,JSC,B1B,10,Not reported,NA,98.58,5,F43,E21,0
+Amoxicillin,18,Travel,B2A,10,Not reported,NA,101.51,5,G43,F21,0
+Amoxicillin,18,Travel,B2B,10,Not reported,NA,100.02,5,H43,G21,0
+Amoxicillin,18,0.5 Gy,B3A,10,Not reported,NA,99.68,5,I43,H21,0
+Amoxicillin,18,0.5 Gy,B3B,10,Not reported,NA,97.11,5,J43,I21,0
+Amoxicillin,18,1 Gy,B4A,10,Not reported,NA,98.97,5,K43,J21,0
+Amoxicillin,18,1 Gy,B4B,10,Not reported,NA,93.72,5,L43,K21,0
+Amoxicillin,18,JSC,B1A,11,Not reported,NA,102.08,5,E44,D21,0
+Amoxicillin,18,JSC,B1B,11,Not reported,NA,98.58,5,F44,E21,0
+Amoxicillin,18,Travel,B2A,11,Not reported,NA,101.51,5,G44,F21,0
+Amoxicillin,18,Travel,B2B,11,Not reported,NA,100.02,5,H44,G21,0
+Amoxicillin,18,0.5 Gy,B3A,11,Not reported,NA,99.68,5,I44,H21,0
+Amoxicillin,18,0.5 Gy,B3B,11,Not reported,NA,97.11,5,J44,I21,0
+Amoxicillin,18,1 Gy,B4A,11,Not reported,NA,98.97,5,K44,J21,0
+Amoxicillin,18,1 Gy,B4B,11,Not reported,NA,93.72,5,L44,K21,0
+Amoxicillin,18,JSC,B1A,12,Not reported,NA,102.08,5,E45,D21,0
+Amoxicillin,18,JSC,B1B,12,Not reported,NA,98.58,5,F45,E21,0
+Amoxicillin,18,Travel,B2A,12,Not reported,NA,101.51,5,G45,F21,0
+Amoxicillin,18,Travel,B2B,12,Not reported,NA,100.02,5,H45,G21,0
+Amoxicillin,18,0.5 Gy,B3A,12,Not reported,NA,99.68,5,I45,H21,0
+Amoxicillin,18,0.5 Gy,B3B,12,Not reported,NA,97.11,5,J45,I21,0
+Amoxicillin,18,1 Gy,B4A,12,Not reported,NA,98.97,5,K45,J21,0
+Amoxicillin,18,1 Gy,B4B,12,Not reported,NA,93.72,5,L45,K21,0
+Amoxicillin,18,JSC,B1A,13,Not reported,NA,102.08,5,E46,D21,0
+Amoxicillin,18,JSC,B1B,13,Not reported,NA,98.58,5,F46,E21,0
+Amoxicillin,18,Travel,B2A,13,Not reported,NA,101.51,5,G46,F21,0
+Amoxicillin,18,Travel,B2B,13,Not reported,NA,100.02,5,H46,G21,0
+Amoxicillin,18,0.5 Gy,B3A,13,Not reported,NA,99.68,5,I46,H21,0
+Amoxicillin,18,0.5 Gy,B3B,13,Not reported,NA,97.11,5,J46,I21,0
+Amoxicillin,18,1 Gy,B4A,13,Not reported,NA,98.97,5,K46,J21,0
+Amoxicillin,18,1 Gy,B4B,13,Not reported,NA,93.72,5,L46,K21,0
+Amoxicillin,18,JSC,B1A,14,Not reported,NA,102.08,5,E47,D21,0
+Amoxicillin,18,JSC,B1B,14,Not reported,NA,98.58,5,F47,E21,0
+Amoxicillin,18,Travel,B2A,14,Not reported,NA,101.51,5,G47,F21,0
+Amoxicillin,18,Travel,B2B,14,Not reported,NA,100.02,5,H47,G21,0
+Amoxicillin,18,0.5 Gy,B3A,14,Not reported,NA,99.68,5,I47,H21,0
+Amoxicillin,18,0.5 Gy,B3B,14,Not reported,NA,97.11,5,J47,I21,0
+Amoxicillin,18,1 Gy,B4A,14,Not reported,NA,98.97,5,K47,J21,0
+Amoxicillin,18,1 Gy,B4B,14,Not reported,NA,93.72,5,L47,K21,0
+Amoxicillin,18,JSC,B1A,15,Not reported,NA,102.08,5,E48,D21,0
+Amoxicillin,18,JSC,B1B,15,Not reported,NA,98.58,5,F48,E21,0
+Amoxicillin,18,Travel,B2A,15,Not reported,NA,101.51,5,G48,F21,0
+Amoxicillin,18,Travel,B2B,15,Not reported,NA,100.02,5,H48,G21,0
+Amoxicillin,18,0.5 Gy,B3A,15,Not reported,NA,99.68,5,I48,H21,0
+Amoxicillin,18,0.5 Gy,B3B,15,Not reported,NA,97.11,5,J48,I21,0
+Amoxicillin,18,1 Gy,B4A,15,Not reported,NA,98.97,5,K48,J21,0
+Amoxicillin,18,1 Gy,B4B,15,Not reported,NA,93.72,5,L48,K21,0
+Amoxicillin,18,JSC,B1A,16,Related E,0.59,102.08,5,E49,D21,0
+Amoxicillin,18,JSC,B1B,16,Related E,0.61,98.58,5,F49,E21,0
+Amoxicillin,18,Travel,B2A,16,Related E,0.6,101.51,5,G49,F21,0
+Amoxicillin,18,Travel,B2B,16,Related E,0.59,100.02,5,H49,G21,0
+Amoxicillin,18,0.5 Gy,B3A,16,Related E,0.59,99.68,5,I49,H21,0
+Amoxicillin,18,0.5 Gy,B3B,16,Related E,0.59,97.11,5,J49,I21,0
+Amoxicillin,18,1 Gy,B4A,16,Related E,0.72,98.97,5,K49,J21,0
+Amoxicillin,18,1 Gy,B4B,16,Related E,0.72,93.72,5,L49,K21,0
+Amoxicillin,18,JSC,B1A,17,Related G,ND,102.08,5,E50,D21,0
+Amoxicillin,18,JSC,B1B,17,Related G,ND,98.58,5,F50,E21,0
+Amoxicillin,18,Travel,B2A,17,Related G,ND,101.51,5,G50,F21,0
+Amoxicillin,18,Travel,B2B,17,Related G,ND,100.02,5,H50,G21,0
+Amoxicillin,18,0.5 Gy,B3A,17,Related G,ND,99.68,5,I50,H21,0
+Amoxicillin,18,0.5 Gy,B3B,17,Related G,ND,97.11,5,J50,I21,0
+Amoxicillin,18,1 Gy,B4A,17,Related G,ND,98.97,5,K50,J21,0
+Amoxicillin,18,1 Gy,B4B,17,Related G,ND,93.72,5,L50,K21,0
+Amoxicillin,18,JSC,B1A,18,Not reported,NA,102.08,5,E51,D21,0
+Amoxicillin,18,JSC,B1B,18,Not reported,NA,98.58,5,F51,E21,0
+Amoxicillin,18,Travel,B2A,18,Not reported,NA,101.51,5,G51,F21,0
+Amoxicillin,18,Travel,B2B,18,Not reported,NA,100.02,5,H51,G21,0
+Amoxicillin,18,0.5 Gy,B3A,18,Not reported,NA,99.68,5,I51,H21,0
+Amoxicillin,18,0.5 Gy,B3B,18,Not reported,NA,97.11,5,J51,I21,0
+Amoxicillin,18,1 Gy,B4A,18,Not reported,NA,98.97,5,K51,J21,0
+Amoxicillin,18,1 Gy,B4B,18,Not reported,NA,93.72,5,L51,K21,0
+Amoxicillin,18,JSC,B1A,19,Related C,ND,102.08,5,E52,D21,0
+Amoxicillin,18,JSC,B1B,19,Related C,ND,98.58,5,F52,E21,0
+Amoxicillin,18,Travel,B2A,19,Related C,ND,101.51,5,G52,F21,0
+Amoxicillin,18,Travel,B2B,19,Related C,ND,100.02,5,H52,G21,0
+Amoxicillin,18,0.5 Gy,B3A,19,Related C,ND,99.68,5,I52,H21,0
+Amoxicillin,18,0.5 Gy,B3B,19,Related C,ND,97.11,5,J52,I21,0
+Amoxicillin,18,1 Gy,B4A,19,Related C,ND,98.97,5,K52,J21,0
+Amoxicillin,18,1 Gy,B4B,19,Related C,ND,93.72,5,L52,K21,0
+Amoxicillin,18,JSC,B1A,20,Not reported,NA,102.08,5,E53,D21,0
+Amoxicillin,18,JSC,B1B,20,Not reported,NA,98.58,5,F53,E21,0
+Amoxicillin,18,Travel,B2A,20,Not reported,NA,101.51,5,G53,F21,0
+Amoxicillin,18,Travel,B2B,20,Not reported,NA,100.02,5,H53,G21,0
+Amoxicillin,18,0.5 Gy,B3A,20,Not reported,NA,99.68,5,I53,H21,0
+Amoxicillin,18,0.5 Gy,B3B,20,Not reported,NA,97.11,5,J53,I21,0
+Amoxicillin,18,1 Gy,B4A,20,Not reported,NA,98.97,5,K53,J21,0
+Amoxicillin,18,1 Gy,B4B,20,Not reported,NA,93.72,5,L53,K21,0
+Amoxicillin,18,JSC,B1A,21,Not reported,NA,102.08,5,E54,D21,0
+Amoxicillin,18,JSC,B1B,21,Not reported,NA,98.58,5,F54,E21,0
+Amoxicillin,18,Travel,B2A,21,Not reported,NA,101.51,5,G54,F21,0
+Amoxicillin,18,Travel,B2B,21,Not reported,NA,100.02,5,H54,G21,0
+Amoxicillin,18,0.5 Gy,B3A,21,Not reported,NA,99.68,5,I54,H21,0
+Amoxicillin,18,0.5 Gy,B3B,21,Not reported,NA,97.11,5,J54,I21,0
+Amoxicillin,18,1 Gy,B4A,21,Not reported,NA,98.97,5,K54,J21,0
+Amoxicillin,18,1 Gy,B4B,21,Not reported,NA,93.72,5,L54,K21,0
+Amoxicillin,18,JSC,B1A,22,Not reported,NA,102.08,5,E55,D21,0
+Amoxicillin,18,JSC,B1B,22,Not reported,NA,98.58,5,F55,E21,0
+Amoxicillin,18,Travel,B2A,22,Not reported,NA,101.51,5,G55,F21,0
+Amoxicillin,18,Travel,B2B,22,Not reported,NA,100.02,5,H55,G21,0
+Amoxicillin,18,0.5 Gy,B3A,22,Not reported,NA,99.68,5,I55,H21,0
+Amoxicillin,18,0.5 Gy,B3B,22,Not reported,NA,97.11,5,J55,I21,0
+Amoxicillin,18,1 Gy,B4A,22,Not reported,NA,98.97,5,K55,J21,0
+Amoxicillin,18,1 Gy,B4B,22,Not reported,NA,93.72,5,L55,K21,0
+Amoxicillin,18,JSC,B1A,23,Related H,0.59,102.08,5,E56,D21,0
+Amoxicillin,18,JSC,B1B,23,Related H,0.62,98.58,5,F56,E21,0
+Amoxicillin,18,Travel,B2A,23,Related H,0.61,101.51,5,G56,F21,0
+Amoxicillin,18,Travel,B2B,23,Related H,0.61,100.02,5,H56,G21,0
+Amoxicillin,18,0.5 Gy,B3A,23,Related H,0.63,99.68,5,I56,H21,0
+Amoxicillin,18,0.5 Gy,B3B,23,Related H,0.62,97.11,5,J56,I21,0
+Amoxicillin,18,1 Gy,B4A,23,Related H,0.69,98.97,5,K56,J21,0
+Amoxicillin,18,1 Gy,B4B,23,Related H,0.68,93.72,5,L56,K21,0
+Amoxicillin,18,JSC,B1A,24,Not reported,NA,102.08,5,E57,D21,0
+Amoxicillin,18,JSC,B1B,24,Not reported,NA,98.58,5,F57,E21,0
+Amoxicillin,18,Travel,B2A,24,Not reported,NA,101.51,5,G57,F21,0
+Amoxicillin,18,Travel,B2B,24,Not reported,NA,100.02,5,H57,G21,0
+Amoxicillin,18,0.5 Gy,B3A,24,Not reported,NA,99.68,5,I57,H21,0
+Amoxicillin,18,0.5 Gy,B3B,24,Not reported,NA,97.11,5,J57,I21,0
+Amoxicillin,18,1 Gy,B4A,24,Not reported,NA,98.97,5,K57,J21,0
+Amoxicillin,18,1 Gy,B4B,24,Not reported,NA,93.72,5,L57,K21,0
+Amoxicillin,18,JSC,B1A,25,Not reported,NA,102.08,5,E58,D21,0
+Amoxicillin,18,JSC,B1B,25,Not reported,NA,98.58,5,F58,E21,0
+Amoxicillin,18,Travel,B2A,25,Not reported,NA,101.51,5,G58,F21,0
+Amoxicillin,18,Travel,B2B,25,Not reported,NA,100.02,5,H58,G21,0
+Amoxicillin,18,0.5 Gy,B3A,25,Not reported,NA,99.68,5,I58,H21,0
+Amoxicillin,18,0.5 Gy,B3B,25,Not reported,NA,97.11,5,J58,I21,0
+Amoxicillin,18,1 Gy,B4A,25,Not reported,NA,98.97,5,K58,J21,0
+Amoxicillin,18,1 Gy,B4B,25,Not reported,NA,93.72,5,L58,K21,0
+Amoxicillin,18,JSC,B1A,26,Not reported,NA,102.08,5,E59,D21,0
+Amoxicillin,18,JSC,B1B,26,Not reported,NA,98.58,5,F59,E21,0
+Amoxicillin,18,Travel,B2A,26,Not reported,NA,101.51,5,G59,F21,0
+Amoxicillin,18,Travel,B2B,26,Not reported,NA,100.02,5,H59,G21,0
+Amoxicillin,18,0.5 Gy,B3A,26,Not reported,NA,99.68,5,I59,H21,0
+Amoxicillin,18,0.5 Gy,B3B,26,Not reported,NA,97.11,5,J59,I21,0
+Amoxicillin,18,1 Gy,B4A,26,Not reported,NA,98.97,5,K59,J21,0
+Amoxicillin,18,1 Gy,B4B,26,Not reported,NA,93.72,5,L59,K21,0
+Amoxicillin,18,JSC,B1A,27,Not reported,NA,102.08,5,E60,D21,0
+Amoxicillin,18,JSC,B1B,27,Not reported,NA,98.58,5,F60,E21,0
+Amoxicillin,18,Travel,B2A,27,Not reported,NA,101.51,5,G60,F21,0
+Amoxicillin,18,Travel,B2B,27,Not reported,NA,100.02,5,H60,G21,0
+Amoxicillin,18,0.5 Gy,B3A,27,Not reported,NA,99.68,5,I60,H21,0
+Amoxicillin,18,0.5 Gy,B3B,27,Not reported,NA,97.11,5,J60,I21,0
+Amoxicillin,18,1 Gy,B4A,27,Not reported,NA,98.97,5,K60,J21,0
+Amoxicillin,18,1 Gy,B4B,27,Not reported,NA,93.72,5,L60,K21,0
+Amoxicillin,18,JSC,B1A,28,Dimer,ND,102.08,5,E61,D21,0
+Amoxicillin,18,JSC,B1B,28,Dimer,ND,98.58,5,F61,E21,0
+Amoxicillin,18,Travel,B2A,28,Dimer,ND,101.51,5,G61,F21,0
+Amoxicillin,18,Travel,B2B,28,Dimer,ND,100.02,5,H61,G21,0
+Amoxicillin,18,0.5 Gy,B3A,28,Dimer,ND,99.68,5,I61,H21,0
+Amoxicillin,18,0.5 Gy,B3B,28,Dimer,ND,97.11,5,J61,I21,0
+Amoxicillin,18,1 Gy,B4A,28,Dimer,ND,98.97,5,K61,J21,0
+Amoxicillin,18,1 Gy,B4B,28,Dimer,ND,93.72,5,L61,K21,0
+Amoxicillin,18,JSC,B1A,29,Not reported,NA,102.08,5,E62,D21,0
+Amoxicillin,18,JSC,B1B,29,Not reported,NA,98.58,5,F62,E21,0
+Amoxicillin,18,Travel,B2A,29,Not reported,NA,101.51,5,G62,F21,0
+Amoxicillin,18,Travel,B2B,29,Not reported,NA,100.02,5,H62,G21,0
+Amoxicillin,18,0.5 Gy,B3A,29,Not reported,NA,99.68,5,I62,H21,0
+Amoxicillin,18,0.5 Gy,B3B,29,Not reported,NA,97.11,5,J62,I21,0
+Amoxicillin,18,1 Gy,B4A,29,Not reported,NA,98.97,5,K62,J21,0
+Amoxicillin,18,1 Gy,B4B,29,Not reported,NA,93.72,5,L62,K21,0
+Amoxicillin,18,JSC,B1A,30,Not reported,NA,102.08,5,E63,D21,0
+Amoxicillin,18,JSC,B1B,30,Not reported,NA,98.58,5,F63,E21,0
+Amoxicillin,18,Travel,B2A,30,Not reported,NA,101.51,5,G63,F21,0
+Amoxicillin,18,Travel,B2B,30,Not reported,NA,100.02,5,H63,G21,0
+Amoxicillin,18,0.5 Gy,B3A,30,Not reported,NA,99.68,5,I63,H21,0
+Amoxicillin,18,0.5 Gy,B3B,30,Not reported,NA,97.11,5,J63,I21,0
+Amoxicillin,18,1 Gy,B4A,30,Not reported,NA,98.97,5,K63,J21,0
+Amoxicillin,18,1 Gy,B4B,30,Not reported,NA,93.72,5,L63,K21,0
+Amoxicillin,18,JSC,B1A,31,Not reported,NA,102.08,5,E64,D21,0
+Amoxicillin,18,JSC,B1B,31,Not reported,NA,98.58,5,F64,E21,0
+Amoxicillin,18,Travel,B2A,31,Not reported,NA,101.51,5,G64,F21,0
+Amoxicillin,18,Travel,B2B,31,Not reported,NA,100.02,5,H64,G21,0
+Amoxicillin,18,0.5 Gy,B3A,31,Not reported,NA,99.68,5,I64,H21,0
+Amoxicillin,18,0.5 Gy,B3B,31,Not reported,NA,97.11,5,J64,I21,0
+Amoxicillin,18,1 Gy,B4A,31,Not reported,NA,98.97,5,K64,J21,0
+Amoxicillin,18,1 Gy,B4B,31,Not reported,NA,93.72,5,L64,K21,0
+Amoxicillin,34,JSC,B1A,1,Related I,0.48,96.42,5,E66,D22,0
+Amoxicillin,34,JSC,B1B,1,Related I,0.53,93.83,5,F66,E22,0
+Amoxicillin,34,Travel,B2A,1,Related I,0.5,94.64,5,G66,F22,0
+Amoxicillin,34,Travel,B2B,1,Related I,0.51,94.25,5,H66,G22,0
+Amoxicillin,34,0.5 Gy,B3A,1,Related I,0.54,89.97,5,I66,H22,0
+Amoxicillin,34,0.5 Gy,B3B,1,Related I,0.5,95.26,5,J66,I22,0
+Amoxicillin,34,1 Gy,B4A,1,Related I,0.52,95.23,5,K66,J22,0
+Amoxicillin,34,1 Gy,B4B,1,Related I,0.53,95.03,5,L66,K22,0
+Amoxicillin,34,JSC,B1A,2,Not reported,NA,96.42,5,E67,D22,0
+Amoxicillin,34,JSC,B1B,2,Not reported,NA,93.83,5,F67,E22,0
+Amoxicillin,34,Travel,B2A,2,Not reported,NA,94.64,5,G67,F22,0
+Amoxicillin,34,Travel,B2B,2,Not reported,NA,94.25,5,H67,G22,0
+Amoxicillin,34,0.5 Gy,B3A,2,Not reported,NA,89.97,5,I67,H22,0
+Amoxicillin,34,0.5 Gy,B3B,2,Not reported,NA,95.26,5,J67,I22,0
+Amoxicillin,34,1 Gy,B4A,2,Not reported,NA,95.23,5,K67,J22,0
+Amoxicillin,34,1 Gy,B4B,2,Not reported,NA,95.03,5,L67,K22,0
+Amoxicillin,34,JSC,B1A,3,Not reported,NA,96.42,5,E68,D22,0
+Amoxicillin,34,JSC,B1B,3,Not reported,NA,93.83,5,F68,E22,0
+Amoxicillin,34,Travel,B2A,3,Not reported,NA,94.64,5,G68,F22,0
+Amoxicillin,34,Travel,B2B,3,Not reported,NA,94.25,5,H68,G22,0
+Amoxicillin,34,0.5 Gy,B3A,3,Not reported,NA,89.97,5,I68,H22,0
+Amoxicillin,34,0.5 Gy,B3B,3,Not reported,NA,95.26,5,J68,I22,0
+Amoxicillin,34,1 Gy,B4A,3,Not reported,NA,95.23,5,K68,J22,0
+Amoxicillin,34,1 Gy,B4B,3,Not reported,NA,95.03,5,L68,K22,0
+Amoxicillin,34,JSC,B1A,4,Not reported,NA,96.42,5,E69,D22,0
+Amoxicillin,34,JSC,B1B,4,Not reported,NA,93.83,5,F69,E22,0
+Amoxicillin,34,Travel,B2A,4,Not reported,NA,94.64,5,G69,F22,0
+Amoxicillin,34,Travel,B2B,4,Not reported,NA,94.25,5,H69,G22,0
+Amoxicillin,34,0.5 Gy,B3A,4,Not reported,NA,89.97,5,I69,H22,0
+Amoxicillin,34,0.5 Gy,B3B,4,Not reported,NA,95.26,5,J69,I22,0
+Amoxicillin,34,1 Gy,B4A,4,Not reported,NA,95.23,5,K69,J22,0
+Amoxicillin,34,1 Gy,B4B,4,Not reported,NA,95.03,5,L69,K22,0
+Amoxicillin,34,JSC,B1A,5,Related D,0.38,96.42,5,E70,D22,0
+Amoxicillin,34,JSC,B1B,5,Related D,0.33,93.83,5,F70,E22,0
+Amoxicillin,34,Travel,B2A,5,Related D,0.37,94.64,5,G70,F22,0
+Amoxicillin,34,Travel,B2B,5,Related D,0.37,94.25,5,H70,G22,0
+Amoxicillin,34,0.5 Gy,B3A,5,Related D,0.32,89.97,5,I70,H22,0
+Amoxicillin,34,0.5 Gy,B3B,5,Related D,0.38,95.26,5,J70,I22,0
+Amoxicillin,34,1 Gy,B4A,5,Related D,0.36,95.23,5,K70,J22,0
+Amoxicillin,34,1 Gy,B4B,5,Related D,0.36,95.03,5,L70,K22,0
+Amoxicillin,34,JSC,B1A,6,Related A,0.48,96.42,5,E71,D22,0
+Amoxicillin,34,JSC,B1B,6,Related A,0.46,93.83,5,F71,E22,0
+Amoxicillin,34,Travel,B2A,6,Related A,0.47,94.64,5,G71,F22,0
+Amoxicillin,34,Travel,B2B,6,Related A,0.44,94.25,5,H71,G22,0
+Amoxicillin,34,0.5 Gy,B3A,6,Related A,0.47,89.97,5,I71,H22,0
+Amoxicillin,34,0.5 Gy,B3B,6,Related A,0.48,95.26,5,J71,I22,0
+Amoxicillin,34,1 Gy,B4A,6,Related A,0.5,95.23,5,K71,J22,0
+Amoxicillin,34,1 Gy,B4B,6,Related A,0.5,95.03,5,L71,K22,0
+Amoxicillin,34,JSC,B1A,7,Related B,ND,96.42,5,E72,D22,0
+Amoxicillin,34,JSC,B1B,7,Related B,ND,93.83,5,F72,E22,0
+Amoxicillin,34,Travel,B2A,7,Related B,ND,94.64,5,G72,F22,0
+Amoxicillin,34,Travel,B2B,7,Related B,ND,94.25,5,H72,G22,0
+Amoxicillin,34,0.5 Gy,B3A,7,Related B,ND,89.97,5,I72,H22,0
+Amoxicillin,34,0.5 Gy,B3B,7,Related B,ND,95.26,5,J72,I22,0
+Amoxicillin,34,1 Gy,B4A,7,Related B,ND,95.23,5,K72,J22,0
+Amoxicillin,34,1 Gy,B4B,7,Related B,ND,95.03,5,L72,K22,0
+Amoxicillin,34,JSC,B1A,9,Not reported,NA,96.42,5,E74,D22,0
+Amoxicillin,34,JSC,B1B,9,Not reported,NA,93.83,5,F74,E22,0
+Amoxicillin,34,Travel,B2A,9,Not reported,NA,94.64,5,G74,F22,0
+Amoxicillin,34,Travel,B2B,9,Not reported,NA,94.25,5,H74,G22,0
+Amoxicillin,34,0.5 Gy,B3A,9,Not reported,NA,89.97,5,I74,H22,0
+Amoxicillin,34,0.5 Gy,B3B,9,Not reported,NA,95.26,5,J74,I22,0
+Amoxicillin,34,1 Gy,B4A,9,Not reported,NA,95.23,5,K74,J22,0
+Amoxicillin,34,1 Gy,B4B,9,Not reported,NA,95.03,5,L74,K22,0
+Amoxicillin,34,JSC,B1A,10,Not reported,NA,96.42,5,E75,D22,0
+Amoxicillin,34,JSC,B1B,10,Not reported,NA,93.83,5,F75,E22,0
+Amoxicillin,34,Travel,B2A,10,Not reported,NA,94.64,5,G75,F22,0
+Amoxicillin,34,Travel,B2B,10,Not reported,NA,94.25,5,H75,G22,0
+Amoxicillin,34,0.5 Gy,B3A,10,Not reported,NA,89.97,5,I75,H22,0
+Amoxicillin,34,0.5 Gy,B3B,10,Not reported,NA,95.26,5,J75,I22,0
+Amoxicillin,34,1 Gy,B4A,10,Not reported,NA,95.23,5,K75,J22,0
+Amoxicillin,34,1 Gy,B4B,10,Not reported,NA,95.03,5,L75,K22,0
+Amoxicillin,34,JSC,B1A,11,Not reported,NA,96.42,5,E76,D22,0
+Amoxicillin,34,JSC,B1B,11,Not reported,NA,93.83,5,F76,E22,0
+Amoxicillin,34,Travel,B2A,11,Not reported,NA,94.64,5,G76,F22,0
+Amoxicillin,34,Travel,B2B,11,Not reported,NA,94.25,5,H76,G22,0
+Amoxicillin,34,0.5 Gy,B3A,11,Not reported,NA,89.97,5,I76,H22,0
+Amoxicillin,34,0.5 Gy,B3B,11,Not reported,NA,95.26,5,J76,I22,0
+Amoxicillin,34,1 Gy,B4A,11,Not reported,NA,95.23,5,K76,J22,0
+Amoxicillin,34,1 Gy,B4B,11,Not reported,NA,95.03,5,L76,K22,0
+Amoxicillin,34,JSC,B1A,12,Not reported,NA,96.42,5,E77,D22,0
+Amoxicillin,34,JSC,B1B,12,Not reported,NA,93.83,5,F77,E22,0
+Amoxicillin,34,Travel,B2A,12,Not reported,NA,94.64,5,G77,F22,0
+Amoxicillin,34,Travel,B2B,12,Not reported,NA,94.25,5,H77,G22,0
+Amoxicillin,34,0.5 Gy,B3A,12,Not reported,NA,89.97,5,I77,H22,0
+Amoxicillin,34,0.5 Gy,B3B,12,Not reported,NA,95.26,5,J77,I22,0
+Amoxicillin,34,1 Gy,B4A,12,Not reported,NA,95.23,5,K77,J22,0
+Amoxicillin,34,1 Gy,B4B,12,Not reported,NA,95.03,5,L77,K22,0
+Amoxicillin,34,JSC,B1A,13,Not reported,NA,96.42,5,E78,D22,0
+Amoxicillin,34,JSC,B1B,13,Not reported,NA,93.83,5,F78,E22,0
+Amoxicillin,34,Travel,B2A,13,Not reported,NA,94.64,5,G78,F22,0
+Amoxicillin,34,Travel,B2B,13,Not reported,NA,94.25,5,H78,G22,0
+Amoxicillin,34,0.5 Gy,B3A,13,Not reported,NA,89.97,5,I78,H22,0
+Amoxicillin,34,0.5 Gy,B3B,13,Not reported,NA,95.26,5,J78,I22,0
+Amoxicillin,34,1 Gy,B4A,13,Not reported,NA,95.23,5,K78,J22,0
+Amoxicillin,34,1 Gy,B4B,13,Not reported,NA,95.03,5,L78,K22,0
+Amoxicillin,34,JSC,B1A,14,Not reported,NA,96.42,5,E79,D22,0
+Amoxicillin,34,JSC,B1B,14,Not reported,NA,93.83,5,F79,E22,0
+Amoxicillin,34,Travel,B2A,14,Not reported,NA,94.64,5,G79,F22,0
+Amoxicillin,34,Travel,B2B,14,Not reported,NA,94.25,5,H79,G22,0
+Amoxicillin,34,0.5 Gy,B3A,14,Not reported,NA,89.97,5,I79,H22,0
+Amoxicillin,34,0.5 Gy,B3B,14,Not reported,NA,95.26,5,J79,I22,0
+Amoxicillin,34,1 Gy,B4A,14,Not reported,NA,95.23,5,K79,J22,0
+Amoxicillin,34,1 Gy,B4B,14,Not reported,NA,95.03,5,L79,K22,0
+Amoxicillin,34,JSC,B1A,15,Not reported,NA,96.42,5,E80,D22,0
+Amoxicillin,34,JSC,B1B,15,Not reported,NA,93.83,5,F80,E22,0
+Amoxicillin,34,Travel,B2A,15,Not reported,NA,94.64,5,G80,F22,0
+Amoxicillin,34,Travel,B2B,15,Not reported,NA,94.25,5,H80,G22,0
+Amoxicillin,34,0.5 Gy,B3A,15,Not reported,NA,89.97,5,I80,H22,0
+Amoxicillin,34,0.5 Gy,B3B,15,Not reported,NA,95.26,5,J80,I22,0
+Amoxicillin,34,1 Gy,B4A,15,Not reported,NA,95.23,5,K80,J22,0
+Amoxicillin,34,1 Gy,B4B,15,Not reported,NA,95.03,5,L80,K22,0
+Amoxicillin,34,JSC,B1A,16,Related E,1.07,96.42,5,E81,D22,0
+Amoxicillin,34,JSC,B1B,16,Related E,1.04,93.83,5,F81,E22,0
+Amoxicillin,34,Travel,B2A,16,Related E,1.08,94.64,5,G81,F22,0
+Amoxicillin,34,Travel,B2B,16,Related E,1.05,94.25,5,H81,G22,0
+Amoxicillin,34,0.5 Gy,B3A,16,Related E,0.98,89.97,5,I81,H22,0
+Amoxicillin,34,0.5 Gy,B3B,16,Related E,1.07,95.26,5,J81,I22,0
+Amoxicillin,34,1 Gy,B4A,16,Related E,1.03,95.23,5,K81,J22,0
+Amoxicillin,34,1 Gy,B4B,16,Related E,1.02,95.03,5,L81,K22,0
+Amoxicillin,34,JSC,B1A,17,Related G,0.19,96.42,5,E82,D22,0
+Amoxicillin,34,JSC,B1B,17,Related G,0.18,93.83,5,F82,E22,0
+Amoxicillin,34,Travel,B2A,17,Related G,0.19,94.64,5,G82,F22,0
+Amoxicillin,34,Travel,B2B,17,Related G,0.19,94.25,5,H82,G22,0
+Amoxicillin,34,0.5 Gy,B3A,17,Related G,0.17,89.97,5,I82,H22,0
+Amoxicillin,34,0.5 Gy,B3B,17,Related G,0.2,95.26,5,J82,I22,0
+Amoxicillin,34,1 Gy,B4A,17,Related G,0.2,95.23,5,K82,J22,0
+Amoxicillin,34,1 Gy,B4B,17,Related G,0.2,95.03,5,L82,K22,0
+Amoxicillin,34,JSC,B1A,18,Not reported,NA,96.42,5,E83,D22,0
+Amoxicillin,34,JSC,B1B,18,Not reported,NA,93.83,5,F83,E22,0
+Amoxicillin,34,Travel,B2A,18,Not reported,NA,94.64,5,G83,F22,0
+Amoxicillin,34,Travel,B2B,18,Not reported,NA,94.25,5,H83,G22,0
+Amoxicillin,34,0.5 Gy,B3A,18,Not reported,NA,89.97,5,I83,H22,0
+Amoxicillin,34,0.5 Gy,B3B,18,Not reported,NA,95.26,5,J83,I22,0
+Amoxicillin,34,1 Gy,B4A,18,Not reported,NA,95.23,5,K83,J22,0
+Amoxicillin,34,1 Gy,B4B,18,Not reported,NA,95.03,5,L83,K22,0
+Amoxicillin,34,JSC,B1A,19,Related C,ND,96.42,5,E84,D22,0
+Amoxicillin,34,JSC,B1B,19,Related C,ND,93.83,5,F84,E22,0
+Amoxicillin,34,Travel,B2A,19,Related C,ND,94.64,5,G84,F22,0
+Amoxicillin,34,Travel,B2B,19,Related C,ND,94.25,5,H84,G22,0
+Amoxicillin,34,0.5 Gy,B3A,19,Related C,ND,89.97,5,I84,H22,0
+Amoxicillin,34,0.5 Gy,B3B,19,Related C,ND,95.26,5,J84,I22,0
+Amoxicillin,34,1 Gy,B4A,19,Related C,ND,95.23,5,K84,J22,0
+Amoxicillin,34,1 Gy,B4B,19,Related C,ND,95.03,5,L84,K22,0
+Amoxicillin,34,JSC,B1A,20,Not reported,NA,96.42,5,E85,D22,0
+Amoxicillin,34,JSC,B1B,20,Not reported,NA,93.83,5,F85,E22,0
+Amoxicillin,34,Travel,B2A,20,Not reported,NA,94.64,5,G85,F22,0
+Amoxicillin,34,Travel,B2B,20,Not reported,NA,94.25,5,H85,G22,0
+Amoxicillin,34,0.5 Gy,B3A,20,Not reported,NA,89.97,5,I85,H22,0
+Amoxicillin,34,0.5 Gy,B3B,20,Not reported,NA,95.26,5,J85,I22,0
+Amoxicillin,34,1 Gy,B4A,20,Not reported,NA,95.23,5,K85,J22,0
+Amoxicillin,34,1 Gy,B4B,20,Not reported,NA,95.03,5,L85,K22,0
+Amoxicillin,34,JSC,B1A,21,Not reported,NA,96.42,5,E86,D22,0
+Amoxicillin,34,JSC,B1B,21,Not reported,NA,93.83,5,F86,E22,0
+Amoxicillin,34,Travel,B2A,21,Not reported,NA,94.64,5,G86,F22,0
+Amoxicillin,34,Travel,B2B,21,Not reported,NA,94.25,5,H86,G22,0
+Amoxicillin,34,0.5 Gy,B3A,21,Not reported,NA,89.97,5,I86,H22,0
+Amoxicillin,34,0.5 Gy,B3B,21,Not reported,NA,95.26,5,J86,I22,0
+Amoxicillin,34,1 Gy,B4A,21,Not reported,NA,95.23,5,K86,J22,0
+Amoxicillin,34,1 Gy,B4B,21,Not reported,NA,95.03,5,L86,K22,0
+Amoxicillin,34,JSC,B1A,22,Not reported,NA,96.42,5,E87,D22,0
+Amoxicillin,34,JSC,B1B,22,Not reported,NA,93.83,5,F87,E22,0
+Amoxicillin,34,Travel,B2A,22,Not reported,NA,94.64,5,G87,F22,0
+Amoxicillin,34,Travel,B2B,22,Not reported,NA,94.25,5,H87,G22,0
+Amoxicillin,34,0.5 Gy,B3A,22,Not reported,NA,89.97,5,I87,H22,0
+Amoxicillin,34,0.5 Gy,B3B,22,Not reported,NA,95.26,5,J87,I22,0
+Amoxicillin,34,1 Gy,B4A,22,Not reported,NA,95.23,5,K87,J22,0
+Amoxicillin,34,1 Gy,B4B,22,Not reported,NA,95.03,5,L87,K22,0
+Amoxicillin,34,JSC,B1A,23,Related H,0.65,96.42,5,E88,D22,0
+Amoxicillin,34,JSC,B1B,23,Related H,0.59,93.83,5,F88,E22,0
+Amoxicillin,34,Travel,B2A,23,Related H,0.63,94.64,5,G88,F22,0
+Amoxicillin,34,Travel,B2B,23,Related H,0.6,94.25,5,H88,G22,0
+Amoxicillin,34,0.5 Gy,B3A,23,Related H,0.55,89.97,5,I88,H22,0
+Amoxicillin,34,0.5 Gy,B3B,23,Related H,0.64,95.26,5,J88,I22,0
+Amoxicillin,34,1 Gy,B4A,23,Related H,0.59,95.23,5,K88,J22,0
+Amoxicillin,34,1 Gy,B4B,23,Related H,0.58,95.03,5,L88,K22,0
+Amoxicillin,34,JSC,B1A,24,Not reported,NA,96.42,5,E89,D22,0
+Amoxicillin,34,JSC,B1B,24,Not reported,NA,93.83,5,F89,E22,0
+Amoxicillin,34,Travel,B2A,24,Not reported,NA,94.64,5,G89,F22,0
+Amoxicillin,34,Travel,B2B,24,Not reported,NA,94.25,5,H89,G22,0
+Amoxicillin,34,0.5 Gy,B3A,24,Not reported,NA,89.97,5,I89,H22,0
+Amoxicillin,34,0.5 Gy,B3B,24,Not reported,NA,95.26,5,J89,I22,0
+Amoxicillin,34,1 Gy,B4A,24,Not reported,NA,95.23,5,K89,J22,0
+Amoxicillin,34,1 Gy,B4B,24,Not reported,NA,95.03,5,L89,K22,0
+Amoxicillin,34,JSC,B1A,25,Not reported,NA,96.42,5,E90,D22,0
+Amoxicillin,34,JSC,B1B,25,Not reported,NA,93.83,5,F90,E22,0
+Amoxicillin,34,Travel,B2A,25,Not reported,NA,94.64,5,G90,F22,0
+Amoxicillin,34,Travel,B2B,25,Not reported,NA,94.25,5,H90,G22,0
+Amoxicillin,34,0.5 Gy,B3A,25,Not reported,NA,89.97,5,I90,H22,0
+Amoxicillin,34,0.5 Gy,B3B,25,Not reported,NA,95.26,5,J90,I22,0
+Amoxicillin,34,1 Gy,B4A,25,Not reported,NA,95.23,5,K90,J22,0
+Amoxicillin,34,1 Gy,B4B,25,Not reported,NA,95.03,5,L90,K22,0
+Amoxicillin,34,JSC,B1A,26,Not reported,NA,96.42,5,E91,D22,0
+Amoxicillin,34,JSC,B1B,26,Not reported,NA,93.83,5,F91,E22,0
+Amoxicillin,34,Travel,B2A,26,Not reported,NA,94.64,5,G91,F22,0
+Amoxicillin,34,Travel,B2B,26,Not reported,NA,94.25,5,H91,G22,0
+Amoxicillin,34,0.5 Gy,B3A,26,Not reported,NA,89.97,5,I91,H22,0
+Amoxicillin,34,0.5 Gy,B3B,26,Not reported,NA,95.26,5,J91,I22,0
+Amoxicillin,34,1 Gy,B4A,26,Not reported,NA,95.23,5,K91,J22,0
+Amoxicillin,34,1 Gy,B4B,26,Not reported,NA,95.03,5,L91,K22,0
+Amoxicillin,34,JSC,B1A,27,Not reported,NA,96.42,5,E92,D22,0
+Amoxicillin,34,JSC,B1B,27,Not reported,NA,93.83,5,F92,E22,0
+Amoxicillin,34,Travel,B2A,27,Not reported,NA,94.64,5,G92,F22,0
+Amoxicillin,34,Travel,B2B,27,Not reported,NA,94.25,5,H92,G22,0
+Amoxicillin,34,0.5 Gy,B3A,27,Not reported,NA,89.97,5,I92,H22,0
+Amoxicillin,34,0.5 Gy,B3B,27,Not reported,NA,95.26,5,J92,I22,0
+Amoxicillin,34,1 Gy,B4A,27,Not reported,NA,95.23,5,K92,J22,0
+Amoxicillin,34,1 Gy,B4B,27,Not reported,NA,95.03,5,L92,K22,0
+Amoxicillin,34,JSC,B1A,28,Dimer,0.15,96.42,5,E93,D22,0
+Amoxicillin,34,JSC,B1B,28,Dimer,0.12,93.83,5,F93,E22,0
+Amoxicillin,34,Travel,B2A,28,Dimer,0.14,94.64,5,G93,F22,0
+Amoxicillin,34,Travel,B2B,28,Dimer,0.1,94.25,5,H93,G22,0
+Amoxicillin,34,0.5 Gy,B3A,28,Dimer,0.11,89.97,5,I93,H22,0
+Amoxicillin,34,0.5 Gy,B3B,28,Dimer,0.11,95.26,5,J93,I22,0
+Amoxicillin,34,1 Gy,B4A,28,Dimer,0.13,95.23,5,K93,J22,0
+Amoxicillin,34,1 Gy,B4B,28,Dimer,0.12,95.03,5,L93,K22,0
+Amoxicillin,34,JSC,B1A,29,Not reported,NA,96.42,5,E94,D22,0
+Amoxicillin,34,JSC,B1B,29,Not reported,NA,93.83,5,F94,E22,0
+Amoxicillin,34,Travel,B2A,29,Not reported,NA,94.64,5,G94,F22,0
+Amoxicillin,34,Travel,B2B,29,Not reported,NA,94.25,5,H94,G22,0
+Amoxicillin,34,0.5 Gy,B3A,29,Not reported,NA,89.97,5,I94,H22,0
+Amoxicillin,34,0.5 Gy,B3B,29,Not reported,NA,95.26,5,J94,I22,0
+Amoxicillin,34,1 Gy,B4A,29,Not reported,NA,95.23,5,K94,J22,0
+Amoxicillin,34,1 Gy,B4B,29,Not reported,NA,95.03,5,L94,K22,0
+Amoxicillin,34,JSC,B1A,30,Not reported,NA,96.42,5,E95,D22,0
+Amoxicillin,34,JSC,B1B,30,Not reported,NA,93.83,5,F95,E22,0
+Amoxicillin,34,Travel,B2A,30,Not reported,NA,94.64,5,G95,F22,0
+Amoxicillin,34,Travel,B2B,30,Not reported,NA,94.25,5,H95,G22,0
+Amoxicillin,34,0.5 Gy,B3A,30,Not reported,NA,89.97,5,I95,H22,0
+Amoxicillin,34,0.5 Gy,B3B,30,Not reported,NA,95.26,5,J95,I22,0
+Amoxicillin,34,1 Gy,B4A,30,Not reported,NA,95.23,5,K95,J22,0
+Amoxicillin,34,1 Gy,B4B,30,Not reported,NA,95.03,5,L95,K22,0
+Amoxicillin,34,JSC,B1A,31,Not reported,NA,96.42,5,E96,D22,0
+Amoxicillin,34,JSC,B1B,31,Not reported,NA,93.83,5,F96,E22,0
+Amoxicillin,34,Travel,B2A,31,Not reported,NA,94.64,5,G96,F22,0
+Amoxicillin,34,Travel,B2B,31,Not reported,NA,94.25,5,H96,G22,0
+Amoxicillin,34,0.5 Gy,B3A,31,Not reported,NA,89.97,5,I96,H22,0
+Amoxicillin,34,0.5 Gy,B3B,31,Not reported,NA,95.26,5,J96,I22,0
+Amoxicillin,34,1 Gy,B4A,31,Not reported,NA,95.23,5,K96,J22,0
+Amoxicillin,34,1 Gy,B4B,31,Not reported,NA,95.03,5,L96,K22,0
+Promethazine,2,JSC,E1A,1,1,0.08,99.17,6,E2,D15,0
+Promethazine,2,JSC,E1B,1,1,0.03,104.66,6,F2,E15,0
+Promethazine,2,Travel,E2A,1,1,ND,107.32,6,G2,F15,0
+Promethazine,2,Travel,E2B,1,1,ND,104.33,6,H2,G15,0
+Promethazine,2,0.5 Gy,E3A,1,1,ND,103,6,I2,H15,0
+Promethazine,2,0.5 Gy,E3B,1,1,ND,109.53,6,J2,I15,0
+Promethazine,2,1 Gy,E4A,1,1,ND,108.33,6,K2,J15,0
+Promethazine,2,1 Gy,E4B,1,1,ND,107.3,6,L2,K15,0
+Promethazine,2,JSC,E1A,2,2,0.21,99.17,6,E3,D15,0
+Promethazine,2,JSC,E1B,2,2,0.19,104.66,6,F3,E15,0
+Promethazine,2,Travel,E2A,2,2,0.2,107.32,6,G3,F15,0
+Promethazine,2,Travel,E2B,2,2,0.18,104.33,6,H3,G15,0
+Promethazine,2,0.5 Gy,E3A,2,2,0.15,103,6,I3,H15,0
+Promethazine,2,0.5 Gy,E3B,2,2,0.15,109.53,6,J3,I15,0
+Promethazine,2,1 Gy,E4A,2,2,0.19,108.33,6,K3,J15,0
+Promethazine,2,1 Gy,E4B,2,2,0.22,107.3,6,L3,K15,0
+Promethazine,2,JSC,E1A,3,3,0.05,99.17,6,E4,D15,0
+Promethazine,2,JSC,E1B,3,3,0.05,104.66,6,F4,E15,0
+Promethazine,2,Travel,E2A,3,3,0.06,107.32,6,G4,F15,0
+Promethazine,2,Travel,E2B,3,3,0.05,104.33,6,H4,G15,0
+Promethazine,2,0.5 Gy,E3A,3,3,0.03,103,6,I4,H15,0
+Promethazine,2,0.5 Gy,E3B,3,3,0.06,109.53,6,J4,I15,0
+Promethazine,2,1 Gy,E4A,3,3,0.07,108.33,6,K4,J15,0
+Promethazine,2,1 Gy,E4B,3,3,0.05,107.3,6,L4,K15,0
+Promethazine,2,JSC,E1A,4,4,0.12,99.17,6,E5,D15,0
+Promethazine,2,JSC,E1B,4,4,0.03,104.66,6,F5,E15,0
+Promethazine,2,Travel,E2A,4,4,0.14,107.32,6,G5,F15,0
+Promethazine,2,Travel,E2B,4,4,0.03,104.33,6,H5,G15,0
+Promethazine,2,0.5 Gy,E3A,4,4,0.12,103,6,I5,H15,0
+Promethazine,2,0.5 Gy,E3B,4,4,0.16,109.53,6,J5,I15,0
+Promethazine,2,1 Gy,E4A,4,4,0.11,108.33,6,K5,J15,0
+Promethazine,2,1 Gy,E4B,4,4,0.19,107.3,6,L5,K15,0
+Promethazine,2,JSC,E1A,5,5,0.02,99.17,6,E6,D15,0
+Promethazine,2,JSC,E1B,5,5,0.12,104.66,6,F6,E15,0
+Promethazine,2,Travel,E2A,5,5,0.03,107.32,6,G6,F15,0
+Promethazine,2,Travel,E2B,5,5,0.13,104.33,6,H6,G15,0
+Promethazine,2,0.5 Gy,E3A,5,5,ND,103,6,I6,H15,0
+Promethazine,2,0.5 Gy,E3B,5,5,0.03,109.53,6,J6,I15,0
+Promethazine,2,1 Gy,E4A,5,5,0.06,108.33,6,K6,J15,0
+Promethazine,2,1 Gy,E4B,5,5,0.04,107.3,6,L6,K15,0
+Promethazine,2,JSC,E1A,6,6,0.04,99.17,6,E7,D15,0
+Promethazine,2,JSC,E1B,6,6,0.04,104.66,6,F7,E15,0
+Promethazine,2,Travel,E2A,6,6,0.04,107.32,6,G7,F15,0
+Promethazine,2,Travel,E2B,6,6,0.04,104.33,6,H7,G15,0
+Promethazine,2,0.5 Gy,E3A,6,6,0.06,103,6,I7,H15,0
+Promethazine,2,0.5 Gy,E3B,6,6,0.05,109.53,6,J7,I15,0
+Promethazine,2,1 Gy,E4A,6,6,0.05,108.33,6,K7,J15,0
+Promethazine,2,1 Gy,E4B,6,6,0.06,107.3,6,L7,K15,0
+Promethazine,2,JSC,E1A,7,7,0.11,99.17,6,E8,D15,0
+Promethazine,2,JSC,E1B,7,7,0.09,104.66,6,F8,E15,0
+Promethazine,2,Travel,E2A,7,7,0.09,107.32,6,G8,F15,0
+Promethazine,2,Travel,E2B,7,7,0.08,104.33,6,H8,G15,0
+Promethazine,2,0.5 Gy,E3A,7,7,0.07,103,6,I8,H15,0
+Promethazine,2,0.5 Gy,E3B,7,7,0.08,109.53,6,J8,I15,0
+Promethazine,2,1 Gy,E4A,7,7,0.2,108.33,6,K8,J15,0
+Promethazine,2,1 Gy,E4B,7,7,0.09,107.3,6,L8,K15,0
+Promethazine,2,JSC,E1A,8,8,0.1,99.17,6,E9,D15,0
+Promethazine,2,JSC,E1B,8,8,0.1,104.66,6,F9,E15,0
+Promethazine,2,Travel,E2A,8,8,0.1,107.32,6,G9,F15,0
+Promethazine,2,Travel,E2B,8,8,0.1,104.33,6,H9,G15,0
+Promethazine,2,0.5 Gy,E3A,8,8,0.1,103,6,I9,H15,0
+Promethazine,2,0.5 Gy,E3B,8,8,0.09,109.53,6,J9,I15,0
+Promethazine,2,1 Gy,E4A,8,8,0.11,108.33,6,K9,J15,0
+Promethazine,2,1 Gy,E4B,8,8,0.03,107.3,6,L9,K15,0
+Promethazine,2,JSC,E1A,10,Related B,0.21,99.17,6,E11,D15,0
+Promethazine,2,JSC,E1B,10,Related B,0.21,104.66,6,F11,E15,0
+Promethazine,2,Travel,E2A,10,Related B,0.2,107.32,6,G11,F15,0
+Promethazine,2,Travel,E2B,10,Related B,0.21,104.33,6,H11,G15,0
+Promethazine,2,0.5 Gy,E3A,10,Related B,0.2,103,6,I11,H15,0
+Promethazine,2,0.5 Gy,E3B,10,Related B,0.21,109.53,6,J11,I15,0
+Promethazine,2,1 Gy,E4A,10,Related B,0.21,108.33,6,K11,J15,0
+Promethazine,2,1 Gy,E4B,10,Related B,0.22,107.3,6,L11,K15,0
+Promethazine,2,JSC,E1A,11,11,0.18,99.17,6,E12,D15,0
+Promethazine,2,JSC,E1B,11,11,0.2,104.66,6,F12,E15,0
+Promethazine,2,Travel,E2A,11,11,0.2,107.32,6,G12,F15,0
+Promethazine,2,Travel,E2B,11,11,0.19,104.33,6,H12,G15,0
+Promethazine,2,0.5 Gy,E3A,11,11,0.18,103,6,I12,H15,0
+Promethazine,2,0.5 Gy,E3B,11,11,0.17,109.53,6,J12,I15,0
+Promethazine,2,1 Gy,E4A,11,11,0.21,108.33,6,K12,J15,0
+Promethazine,2,1 Gy,E4B,11,11,0.23,107.3,6,L12,K15,0
+Promethazine,2,JSC,E1A,12,12,0.02,99.17,6,E13,D15,0
+Promethazine,2,JSC,E1B,12,12,0.02,104.66,6,F13,E15,0
+Promethazine,2,Travel,E2A,12,12,ND,107.32,6,G13,F15,0
+Promethazine,2,Travel,E2B,12,12,0.03,104.33,6,H13,G15,0
+Promethazine,2,0.5 Gy,E3A,12,12,0.03,103,6,I13,H15,0
+Promethazine,2,0.5 Gy,E3B,12,12,ND,109.53,6,J13,I15,0
+Promethazine,2,1 Gy,E4A,12,12,ND,108.33,6,K13,J15,0
+Promethazine,2,1 Gy,E4B,12,12,ND,107.3,6,L13,K15,0
+Promethazine,2,JSC,E1A,13,ND,ND,99.17,6,E14,D15,0
+Promethazine,2,JSC,E1B,13,ND,ND,104.66,6,F14,E15,0
+Promethazine,2,Travel,E2A,13,ND,ND,107.32,6,G14,F15,0
+Promethazine,2,Travel,E2B,13,ND,ND,104.33,6,H14,G15,0
+Promethazine,2,0.5 Gy,E3A,13,ND,ND,103,6,I14,H15,0
+Promethazine,2,0.5 Gy,E3B,13,ND,ND,109.53,6,J14,I15,0
+Promethazine,2,1 Gy,E4A,13,ND,ND,108.33,6,K14,J15,0
+Promethazine,2,1 Gy,E4B,13,ND,ND,107.3,6,L14,K15,0
+Promethazine,18,JSC,E1A,1,ND,ND,100.2,6,E16,D16,0
+Promethazine,18,JSC,E1B,1,ND,ND,101.39,6,F16,E16,0
+Promethazine,18,Travel,E2A,1,ND,ND,100.09,6,G16,F16,0
+Promethazine,18,Travel,E2B,1,ND,ND,100.68,6,H16,G16,0
+Promethazine,18,0.5 Gy,E3A,1,ND,ND,104.02,6,I16,H16,0
+Promethazine,18,0.5 Gy,E3B,1,ND,ND,101,6,J16,I16,0
+Promethazine,18,1 Gy,E4A,1,ND,ND,102.3,6,K16,J16,0
+Promethazine,18,1 Gy,E4B,1,ND,ND,100.53,6,L16,K16,0
+Promethazine,18,JSC,E1A,2,ND,ND,100.2,6,E17,D16,0
+Promethazine,18,JSC,E1B,2,ND,ND,101.39,6,F17,E16,0
+Promethazine,18,Travel,E2A,2,ND,ND,100.09,6,G17,F16,0
+Promethazine,18,Travel,E2B,2,ND,ND,100.68,6,H17,G16,0
+Promethazine,18,0.5 Gy,E3A,2,ND,ND,104.02,6,I17,H16,0
+Promethazine,18,0.5 Gy,E3B,2,ND,ND,101,6,J17,I16,0
+Promethazine,18,1 Gy,E4A,2,ND,ND,102.3,6,K17,J16,0
+Promethazine,18,1 Gy,E4B,2,ND,ND,100.53,6,L17,K16,0
+Promethazine,18,JSC,E1A,3,3,0.02,100.2,6,E18,D16,0
+Promethazine,18,JSC,E1B,3,3,0.02,101.39,6,F18,E16,0
+Promethazine,18,Travel,E2A,3,3,0.02,100.09,6,G18,F16,0
+Promethazine,18,Travel,E2B,3,3,0.2,100.68,6,H18,G16,0
+Promethazine,18,0.5 Gy,E3A,3,3,0.02,104.02,6,I18,H16,0
+Promethazine,18,0.5 Gy,E3B,3,3,0.02,101,6,J18,I16,0
+Promethazine,18,1 Gy,E4A,3,3,0.04,102.3,6,K18,J16,0
+Promethazine,18,1 Gy,E4B,3,3,0.02,100.53,6,L18,K16,0
+Promethazine,18,JSC,E1A,4,4,0.03,100.2,6,E19,D16,0
+Promethazine,18,JSC,E1B,4,4,0.03,101.39,6,F19,E16,0
+Promethazine,18,Travel,E2A,4,4,0.03,100.09,6,G19,F16,0
+Promethazine,18,Travel,E2B,4,4,0.3,100.68,6,H19,G16,0
+Promethazine,18,0.5 Gy,E3A,4,4,0.03,104.02,6,I19,H16,0
+Promethazine,18,0.5 Gy,E3B,4,4,0.03,101,6,J19,I16,0
+Promethazine,18,1 Gy,E4A,4,4,0.1,102.3,6,K19,J16,0
+Promethazine,18,1 Gy,E4B,4,4,0.03,100.53,6,L19,K16,0
+Promethazine,18,JSC,E1A,5,5,0.02,100.2,6,E20,D16,0
+Promethazine,18,JSC,E1B,5,5,0.02,101.39,6,F20,E16,0
+Promethazine,18,Travel,E2A,5,5,0.02,100.09,6,G20,F16,0
+Promethazine,18,Travel,E2B,5,5,0.01,100.68,6,H20,G16,0
+Promethazine,18,0.5 Gy,E3A,5,5,0.02,104.02,6,I20,H16,0
+Promethazine,18,0.5 Gy,E3B,5,5,0.02,101,6,J20,I16,0
+Promethazine,18,1 Gy,E4A,5,5,0.03,102.3,6,K20,J16,0
+Promethazine,18,1 Gy,E4B,5,5,0.02,100.53,6,L20,K16,0
+Promethazine,18,JSC,E1A,6,6,0.03,100.2,6,E21,D16,0
+Promethazine,18,JSC,E1B,6,6,0.03,101.39,6,F21,E16,0
+Promethazine,18,Travel,E2A,6,6,0.02,100.09,6,G21,F16,0
+Promethazine,18,Travel,E2B,6,6,0.025,100.68,6,H21,G16,0
+Promethazine,18,0.5 Gy,E3A,6,6,0.02,104.02,6,I21,H16,0
+Promethazine,18,0.5 Gy,E3B,6,6,0.02,101,6,J21,I16,0
+Promethazine,18,1 Gy,E4A,6,6,0.16,102.3,6,K21,J16,0
+Promethazine,18,1 Gy,E4B,6,6,0.02,100.53,6,L21,K16,0
+Promethazine,18,JSC,E1A,7,7,0.12,100.2,6,E22,D16,0
+Promethazine,18,JSC,E1B,7,7,0.12,101.39,6,F22,E16,0
+Promethazine,18,Travel,E2A,7,7,0.11,100.09,6,G22,F16,0
+Promethazine,18,Travel,E2B,7,7,0.11,100.68,6,H22,G16,0
+Promethazine,18,0.5 Gy,E3A,7,7,0.11,104.02,6,I22,H16,0
+Promethazine,18,0.5 Gy,E3B,7,7,0.11,101,6,J22,I16,0
+Promethazine,18,1 Gy,E4A,7,7,0.236,102.3,6,K22,J16,0
+Promethazine,18,1 Gy,E4B,7,7,0.12,100.53,6,L22,K16,0
+Promethazine,18,JSC,E1A,8,8,0.33,100.2,6,E23,D16,0
+Promethazine,18,JSC,E1B,8,8,0.32,101.39,6,F23,E16,0
+Promethazine,18,Travel,E2A,8,8,0.33,100.09,6,G23,F16,0
+Promethazine,18,Travel,E2B,8,8,0.33,100.68,6,H23,G16,0
+Promethazine,18,0.5 Gy,E3A,8,8,0.33,104.02,6,I23,H16,0
+Promethazine,18,0.5 Gy,E3B,8,8,0.33,101,6,J23,I16,0
+Promethazine,18,1 Gy,E4A,8,8,0.566,102.3,6,K23,J16,0
+Promethazine,18,1 Gy,E4B,8,8,0.32,100.53,6,L23,K16,0
+Promethazine,18,JSC,E1A,10,Related B,0.45,100.2,6,E25,D16,0
+Promethazine,18,JSC,E1B,10,Related B,0.45,101.39,6,F25,E16,0
+Promethazine,18,Travel,E2A,10,Related B,0.45,100.09,6,G25,F16,0
+Promethazine,18,Travel,E2B,10,Related B,0.45,100.68,6,H25,G16,0
+Promethazine,18,0.5 Gy,E3A,10,Related B,0.45,104.02,6,I25,H16,0
+Promethazine,18,0.5 Gy,E3B,10,Related B,0.45,101,6,J25,I16,0
+Promethazine,18,1 Gy,E4A,10,Related B,0.48,102.3,6,K25,J16,0
+Promethazine,18,1 Gy,E4B,10,Related B,0.45,100.53,6,L25,K16,0
+Promethazine,18,JSC,E1A,11,ND,ND,100.2,6,E26,D16,0
+Promethazine,18,JSC,E1B,11,ND,ND,101.39,6,F26,E16,0
+Promethazine,18,Travel,E2A,11,ND,ND,100.09,6,G26,F16,0
+Promethazine,18,Travel,E2B,11,ND,ND,100.68,6,H26,G16,0
+Promethazine,18,0.5 Gy,E3A,11,ND,ND,104.02,6,I26,H16,0
+Promethazine,18,0.5 Gy,E3B,11,ND,ND,101,6,J26,I16,0
+Promethazine,18,1 Gy,E4A,11,ND,ND,102.3,6,K26,J16,0
+Promethazine,18,1 Gy,E4B,11,ND,ND,100.53,6,L26,K16,0
+Promethazine,18,JSC,E1A,12,ND,ND,100.2,6,E27,D16,0
+Promethazine,18,JSC,E1B,12,ND,ND,101.39,6,F27,E16,0
+Promethazine,18,Travel,E2A,12,ND,ND,100.09,6,G27,F16,0
+Promethazine,18,Travel,E2B,12,ND,ND,100.68,6,H27,G16,0
+Promethazine,18,0.5 Gy,E3A,12,ND,ND,104.02,6,I27,H16,0
+Promethazine,18,0.5 Gy,E3B,12,ND,ND,101,6,J27,I16,0
+Promethazine,18,1 Gy,E4A,12,ND,ND,102.3,6,K27,J16,0
+Promethazine,18,1 Gy,E4B,12,ND,ND,100.53,6,L27,K16,0
+Promethazine,18,JSC,E1A,13,ND,ND,100.2,6,E28,D16,0
+Promethazine,18,JSC,E1B,13,ND,ND,101.39,6,F28,E16,0
+Promethazine,18,Travel,E2A,13,ND,ND,100.09,6,G28,F16,0
+Promethazine,18,Travel,E2B,13,ND,ND,100.68,6,H28,G16,0
+Promethazine,18,0.5 Gy,E3A,13,ND,ND,104.02,6,I28,H16,0
+Promethazine,18,0.5 Gy,E3B,13,ND,ND,101,6,J28,I16,0
+Promethazine,18,1 Gy,E4A,13,ND,ND,102.3,6,K28,J16,0
+Promethazine,18,1 Gy,E4B,13,ND,ND,100.53,6,L28,K16,0
+Promethazine,34,JSC,E1A,1,ND,ND,88,6,E30,D17,1
+Promethazine,34,JSC,E1B,1,ND,ND,88.86,6,F30,E17,1
+Promethazine,34,Travel,E2A,1,ND,ND,88.13,6,G30,F17,1
+Promethazine,34,Travel,E2B,1,ND,ND,87.67,6,H30,G17,1
+Promethazine,34,0.5 Gy,E3A,1,ND,ND,87.23,6,I30,H17,1
+Promethazine,34,0.5 Gy,E3B,1,ND,ND,87.26,6,J30,I17,1
+Promethazine,34,1 Gy,E4A,1,ND,ND,87.37,6,K30,J17,1
+Promethazine,34,1 Gy,E4B,1,ND,ND,87.29,6,L30,K17,1
+Promethazine,34,JSC,E1A,2,2,0.03,88,6,E31,D17,1
+Promethazine,34,JSC,E1B,2,2,0.03,88.86,6,F31,E17,1
+Promethazine,34,Travel,E2A,2,2,0.03,88.13,6,G31,F17,1
+Promethazine,34,Travel,E2B,2,2,0.03,87.67,6,H31,G17,1
+Promethazine,34,0.5 Gy,E3A,2,2,0.03,87.23,6,I31,H17,1
+Promethazine,34,0.5 Gy,E3B,2,2,0.027,87.26,6,J31,I17,1
+Promethazine,34,1 Gy,E4A,2,2,0.03,87.37,6,K31,J17,1
+Promethazine,34,1 Gy,E4B,2,2,0.03,87.29,6,L31,K17,1
+Promethazine,34,JSC,E1A,3,3,0.11,88,6,E32,D17,1
+Promethazine,34,JSC,E1B,3,3,0.11,88.86,6,F32,E17,1
+Promethazine,34,Travel,E2A,3,3,0.11,88.13,6,G32,F17,1
+Promethazine,34,Travel,E2B,3,3,0.11,87.67,6,H32,G17,1
+Promethazine,34,0.5 Gy,E3A,3,3,0.11,87.23,6,I32,H17,1
+Promethazine,34,0.5 Gy,E3B,3,3,0.11,87.26,6,J32,I17,1
+Promethazine,34,1 Gy,E4A,3,3,0.11,87.37,6,K32,J17,1
+Promethazine,34,1 Gy,E4B,3,3,0.11,87.29,6,L32,K17,1
+Promethazine,34,JSC,E1A,4,D,ND,88,6,E33,D17,1
+Promethazine,34,JSC,E1B,4,D,ND,88.86,6,F33,E17,1
+Promethazine,34,Travel,E2A,4,D,ND,88.13,6,G33,F17,1
+Promethazine,34,Travel,E2B,4,D,ND,87.67,6,H33,G17,1
+Promethazine,34,0.5 Gy,E3A,4,D,ND,87.23,6,I33,H17,1
+Promethazine,34,0.5 Gy,E3B,4,D,ND,87.26,6,J33,I17,1
+Promethazine,34,1 Gy,E4A,4,D,ND,87.37,6,K33,J17,1
+Promethazine,34,1 Gy,E4B,4,D,ND,87.29,6,L33,K17,1
+Promethazine,34,JSC,E1A,5,ND,ND,88,6,E34,D17,1
+Promethazine,34,JSC,E1B,5,ND,ND,88.86,6,F34,E17,1
+Promethazine,34,Travel,E2A,5,ND,ND,88.13,6,G34,F17,1
+Promethazine,34,Travel,E2B,5,ND,ND,87.67,6,H34,G17,1
+Promethazine,34,0.5 Gy,E3A,5,ND,ND,87.23,6,I34,H17,1
+Promethazine,34,0.5 Gy,E3B,5,ND,ND,87.26,6,J34,I17,1
+Promethazine,34,1 Gy,E4A,5,ND,ND,87.37,6,K34,J17,1
+Promethazine,34,1 Gy,E4B,5,ND,ND,87.29,6,L34,K17,1
+Promethazine,34,JSC,E1A,6,ND,ND,88,6,E35,D17,1
+Promethazine,34,JSC,E1B,6,ND,ND,88.86,6,F35,E17,1
+Promethazine,34,Travel,E2A,6,ND,ND,88.13,6,G35,F17,1
+Promethazine,34,Travel,E2B,6,ND,ND,87.67,6,H35,G17,1
+Promethazine,34,0.5 Gy,E3A,6,ND,ND,87.23,6,I35,H17,1
+Promethazine,34,0.5 Gy,E3B,6,ND,ND,87.26,6,J35,I17,1
+Promethazine,34,1 Gy,E4A,6,ND,ND,87.37,6,K35,J17,1
+Promethazine,34,1 Gy,E4B,6,ND,ND,87.29,6,L35,K17,1
+Promethazine,34,JSC,E1A,7,ND,ND,88,6,E36,D17,1
+Promethazine,34,JSC,E1B,7,ND,ND,88.86,6,F36,E17,1
+Promethazine,34,Travel,E2A,7,ND,ND,88.13,6,G36,F17,1
+Promethazine,34,Travel,E2B,7,ND,ND,87.67,6,H36,G17,1
+Promethazine,34,0.5 Gy,E3A,7,ND,ND,87.23,6,I36,H17,1
+Promethazine,34,0.5 Gy,E3B,7,ND,ND,87.26,6,J36,I17,1
+Promethazine,34,1 Gy,E4A,7,ND,ND,87.37,6,K36,J17,1
+Promethazine,34,1 Gy,E4B,7,ND,ND,87.29,6,L36,K17,1
+Promethazine,34,JSC,E1A,8,ND,ND,88,6,E37,D17,1
+Promethazine,34,JSC,E1B,8,ND,ND,88.86,6,F37,E17,1
+Promethazine,34,Travel,E2A,8,ND,ND,88.13,6,G37,F17,1
+Promethazine,34,Travel,E2B,8,ND,ND,87.67,6,H37,G17,1
+Promethazine,34,0.5 Gy,E3A,8,ND,ND,87.23,6,I37,H17,1
+Promethazine,34,0.5 Gy,E3B,8,ND,ND,87.26,6,J37,I17,1
+Promethazine,34,1 Gy,E4A,8,ND,ND,87.37,6,K37,J17,1
+Promethazine,34,1 Gy,E4B,8,ND,ND,87.29,6,L37,K17,1
+Promethazine,34,JSC,E1A,10,Related B,0.03,88,6,E39,D17,1
+Promethazine,34,JSC,E1B,10,Related B,0.03,88.86,6,F39,E17,1
+Promethazine,34,Travel,E2A,10,Related B,0.03,88.13,6,G39,F17,1
+Promethazine,34,Travel,E2B,10,Related B,0.03,87.67,6,H39,G17,1
+Promethazine,34,0.5 Gy,E3A,10,Related B,0.03,87.23,6,I39,H17,1
+Promethazine,34,0.5 Gy,E3B,10,Related B,0.027,87.26,6,J39,I17,1
+Promethazine,34,1 Gy,E4A,10,Related B,0.03,87.37,6,K39,J17,1
+Promethazine,34,1 Gy,E4B,10,Related B,0.03,87.29,6,L39,K17,1
+Promethazine,34,JSC,E1A,11,ND,ND,88,6,E40,D17,1
+Promethazine,34,JSC,E1B,11,ND,ND,88.86,6,F40,E17,1
+Promethazine,34,Travel,E2A,11,ND,ND,88.13,6,G40,F17,1
+Promethazine,34,Travel,E2B,11,ND,ND,87.67,6,H40,G17,1
+Promethazine,34,0.5 Gy,E3A,11,ND,ND,87.23,6,I40,H17,1
+Promethazine,34,0.5 Gy,E3B,11,ND,ND,87.26,6,J40,I17,1
+Promethazine,34,1 Gy,E4A,11,ND,ND,87.37,6,K40,J17,1
+Promethazine,34,1 Gy,E4B,11,ND,ND,87.29,6,L40,K17,1
+Promethazine,34,JSC,E1A,12,12,0.03,88,6,E41,D17,1
+Promethazine,34,JSC,E1B,12,12,0.03,88.86,6,F41,E17,1
+Promethazine,34,Travel,E2A,12,12,0.03,88.13,6,G41,F17,1
+Promethazine,34,Travel,E2B,12,12,0.03,87.67,6,H41,G17,1
+Promethazine,34,0.5 Gy,E3A,12,12,0.03,87.23,6,I41,H17,1
+Promethazine,34,0.5 Gy,E3B,12,12,0.033,87.26,6,J41,I17,1
+Promethazine,34,1 Gy,E4A,12,12,0.04,87.37,6,K41,J17,1
+Promethazine,34,1 Gy,E4B,12,12,0.037,87.29,6,L41,K17,1
+Promethazine,34,JSC,E1A,13,13,0.01,88,6,E42,D17,1
+Promethazine,34,JSC,E1B,13,13,0.02,88.86,6,F42,E17,1
+Promethazine,34,Travel,E2A,13,13,0.01,88.13,6,G42,F17,1
+Promethazine,34,Travel,E2B,13,13,0.02,87.67,6,H42,G17,1
+Promethazine,34,0.5 Gy,E3A,13,13,0.02,87.23,6,I42,H17,1
+Promethazine,34,0.5 Gy,E3B,13,13,0.01,87.26,6,J42,I17,1
+Promethazine,34,1 Gy,E4A,13,13,0.02,87.37,6,K42,J17,1
+Promethazine,34,1 Gy,E4B,13,13,0.01,87.29,6,L42,K17,1
