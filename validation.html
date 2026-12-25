@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | External validation audit</title>
+<link rel="stylesheet" href="style.css">
+<style>select{background:#10263e;color:white;font:inherit;padding:5px}#status{color:#ffbf78}td{font-variant-numeric:tabular-nums}@media(max-width:500px){body{padding:12px}main{padding:12px}}</style></head>
+<body><header><strong>OrbitRx / Evidence</strong><a href="thermal.html">Arrhenius twin</a></header>
+<h1>Does the model hold below 40°C?</h1>
+<main><strong id="status">External accuracy unknown</strong>
+<p>No independent low-temperature series met the matching criteria in the sources reviewed. The predictions below remain unverified.</p>
+<a href="https://github.com/monanazari/OrbitRx/blob/main/VALIDATION.md">See search terms and eight screening decisions</a></main>
+<h2>Frozen model projections</h2>
+<p>Oxytocin 0.1 mg/mL · 50 mM phosphate · Type I glass · RP-HPLC main peak</p>
+<label for="ph">Buffer pH<select id="ph"><option>2.0</option><option selected>4.5</option><option>7.0</option><option>9.0</option></select></label>
+<table><caption>First-order rates per day · unverified extrapolations</caption>
+<thead><tr><th>°C</th><th>Projected</th><th>Observed</th><th>Error</th></tr></thead><tbody></tbody></table>
+<small>Missing observations are unavailable, never zero. No low-temperature measurements were used to adjust the model.</small>
+<section><h2>Internal check at 40°C</h2>
+<p>Fit only 55, 70 and 80°C. Compare with the withheld 40°C rate from the same study.</p>
+<p id="edge" aria-live="polite"></p>
+<p>This checks a 15°C extrapolation within one experiment. It cannot establish accuracy at room temperature or over three years.</p></section>
+<h2>Why other studies do not qualify</h2>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3085697/">Similar pH and concentration</a> can conceal a different buffer. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6661635/">Commercial ampoules at 30°C</a> contain different formulations. Neither provides the required matched observation.</p>
+<a href="external-audit.csv" download>Download the audit CSV</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2689356/">Calibration study</a>
+<script src="thermal-fit.js"></script><script>
+const selector = document.querySelector('select');
+function updateAudit() {
+  const model = thermalFits[selector.value];
+  const body = document.querySelector('tbody');
+  body.replaceChildren();
+  for (const t of [4,20,21,25,30,37]) {
+    const row = body.insertRow();
+    const k = Math.exp(model.lnA - 1000*model.ea/(8.314472*(t+273.15)));
+    for (const value of [t,k.toPrecision(4),'Unavailable','N/A']) row.insertCell().textContent=value;
+  }
+  const r = model.checks.find(c=>c.temp===40);
+  document.getElementById('edge').textContent =
+    'Observed '+r.observed+' per day · predicted '+r.held.toPrecision(4)+' per day · absolute relative error '+r.error_pct.toFixed(2)+'%';
+}
+selector.onchange=updateAudit;
+updateAudit();
+</script></body></html>
