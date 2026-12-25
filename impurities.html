@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Impurity explorer</title><link rel="stylesheet" href="style.css">
+<style>
+body{max-width:950px}select{font:inherit;background:#10263e;color:white;border:1px solid #487280;padding:8px;border-radius:8px}
+.actions label{gap:8px;align-items:center}strong{color:#65e8c4}#limits{color:#ffbf78}
+td{font-variant-numeric:tabular-nums}summary{cursor:pointer;color:#65e8c4}
+.scroll{overflow:auto}#detail{min-width:630px}#bars{display:flex;height:14px;border-radius:8px;overflow:hidden;margin:12px 0}
+@media(max-width:600px){body{padding:12px}main{padding:12px}table{font-size:13px}}
+</style></head>
+<body><header><strong>OrbitRx / Impurities</strong><a href="radiation.html">Beam study</a></header>
+<h1>Similar active content, different impurities?</h1>
+<p>Compare two irradiated packages with two traveling controls at the same visit. Each gap is the exposed mean minus the control mean.</p>
+<p id="limits">Higher signals occurred in some comparisons. The study did not demonstrate radiation-induced toxicity. No toxicity endpoint was measured.</p>
+<h2>Ibuprofen · Related compound C</h2>
+<p>4′-Isobutylacetophenone is a degradant of toxicological interest. The table shows both doses, including lower readings, at all three nominal follow-ups.</p>
+<div class="scroll"><table><thead><tr><th>Month</th><th>Dose</th><th>API gap</th><th>Travel %</th><th>Exposed %</th><th>C gap</th></tr></thead><tbody id="example"></tbody></table></div>
+<small>API gaps are percentage points of label strength. Impurity gaps are percentage points relative to the API standard solution. They are different scales.</small>
+<main><h2>Explore all reported peaks</h2>
+<div class="actions"><label>Product<select id="drug"><option>All</option><option>Ibuprofen</option><option>Acetaminophen</option><option>Amoxicillin</option><option>Promethazine</option></select></label>
+<label>Absolute API gap<select id="limit"><option value="0.5">≤ 0.5 pp</option><option selected value="1">≤ 1 pp</option><option value="2">≤ 2 pp</option><option value="99">All gaps</option></select></label></div>
+<p id="summary" aria-live="polite"></p><div id="bars"></div>
+<div id="legend"></div>
+<p>These windows are exploratory. Similar group means do not establish equivalence or stability over time. Multiple peaks share the same packages. Counts are descriptive, not independent trials or probabilities of harm.</p>
+</main>
+<details open><summary>Inspect package readings</summary>
+<p>Each pair lists packages A / B. ND means not detected. NA means unavailable. A missing value prevents calculation of that gap. Peak numbers are local to each visit.</p>
+<div class="scroll"><table id="detail"><thead><tr><th>Product</th><th>Mo.</th><th>Dose</th><th>Peak / label</th><th>API gap</th><th>Travel pair</th><th>Exposed pair</th><th>Gap</th></tr></thead><tbody id="data"></tbody></table></div></details>
+<section><h2>Evidence limits</h2>
+<p>Promethazine at month 34 is excluded because peak alignment was unreliable. The amoxicillin middle visit has conflicting dates. Unknown peaks have no assigned toxicity. Related substances may include process impurities. Full replicate variances were unavailable.</p>
+<a href="impurity-readings.csv" download>Source readings</a> · <a href="impurity-gaps.csv" download>Contrasts</a> · <a href="https://github.com/monanazari/OrbitRx/blob/main/IMPURITIES.md">Methods and hazard sources</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12085706/">Plante et al.</a></section>
+<script src="impurity-data.js"></script><script src="impurity-ui.js"></script></body></html>
