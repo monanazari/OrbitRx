@@ -51,3 +51,43 @@ def extract(book):
 
 if __name__ == '__main__' and len(sys.argv) > 1:
     save('impurity-readings.csv', extract(sys.argv[1]))
+
+
+def contrast(rows):
+    groups = {}
+    for r in rows:
+        if int(r['excluded']):
+            continue
+        key = (r['product'], int(r['month']), r['peak'], r['name'])
+        groups.setdefault(key, {}).setdefault(r['arm'], []).append(r)
+
+    def average(pair, key):
+        if len(pair) != 2 or {x['sample'][-1] for x in pair} != {'A','B'}:
+            raise ValueError('Expected packages A and B')
+        if any(x[key] in ('ND','NA','') for x in pair):
+            return None
+        return sum(Decimal(x[key]) for x in pair)/2
+
+    output = []
+    for (product, month, peak, name), arms in groups.items():
+        control = arms['Travel']
+        for dose in ('0.5 Gy','1 Gy'):
+            exposed = arms[dose]
+            a, b = [average(pair, 'reported_pct') for pair in (control, exposed)]
+            api = average(exposed, 'api_pct') - average(control, 'api_pct')
+            output.append(dict(product=product, month=month, peak=peak, name=name,
+                               arm=dose, api_gap=float(api),
+                               travel=float(a) if a is not None else None,
+                               exposed=float(b) if b is not None else None,
+                               gap=float(b-a) if None not in (a,b) else None,
+                               travel_pair=' / '.join(x['reported_pct'] for x in control),
+                               exposed_pair=' / '.join(x['reported_pct'] for x in exposed)))
+    return output
+
+
+if __name__ == '__main__':
+    with (ROOT / 'impurity-readings.csv').open() as f:
+        results = contrast(csv.DictReader(f))
+    save('impurity-gaps.csv', results)
+    (ROOT / 'impurity-data.js').write_text('const peaks = ' + json.dumps(
+        results, separators=(',', ':')) + ';\n', encoding='utf8')

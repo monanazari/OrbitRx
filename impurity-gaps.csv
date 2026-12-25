@@ -1,0 +1,361 @@
+product,month,peak,name,arm,api_gap,travel,exposed,gap,travel_pair,exposed_pair
+Acetaminophen,2,1,P-Aminophenol,0.5 Gy,0.94,,,,ND / ND,ND / ND
+Acetaminophen,2,1,P-Aminophenol,1 Gy,2.31,,,,ND / ND,ND / ND
+Acetaminophen,2,3,ND,0.5 Gy,0.94,,,,ND / ND,ND / ND
+Acetaminophen,2,3,ND,1 Gy,2.31,,,,ND / ND,ND / ND
+Acetaminophen,2,4,Unk3,0.5 Gy,0.94,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,4,Unk3,1 Gy,2.31,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,5,Unk4,0.5 Gy,0.94,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,5,Unk4,1 Gy,2.31,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,6,Unk5,0.5 Gy,0.94,0.13,0.115,-0.015,0.15 / 0.11,0.11 / 0.12
+Acetaminophen,2,6,Unk5,1 Gy,2.31,0.13,0.115,-0.015,0.15 / 0.11,0.1 / 0.13
+Acetaminophen,2,7,Unk6,0.5 Gy,0.94,0.035,0.03,-0.005,0.04 / 0.03,0.03 / 0.03
+Acetaminophen,2,7,Unk6,1 Gy,2.31,0.035,0.035,0.0,0.04 / 0.03,0.03 / 0.04
+Acetaminophen,2,8,Unk7,0.5 Gy,0.94,,,,ND / ND,ND / 0.01
+Acetaminophen,2,8,Unk7,1 Gy,2.31,,,,ND / ND,ND / 0.01
+Acetaminophen,2,9,Unk8,0.5 Gy,0.94,0.02,0.025,0.005,0.02 / 0.02,0.02 / 0.03
+Acetaminophen,2,9,Unk8,1 Gy,2.31,0.02,0.025,0.005,0.02 / 0.02,0.02 / 0.03
+Acetaminophen,2,10,ND,0.5 Gy,0.94,,,,ND / ND,ND / ND
+Acetaminophen,2,10,ND,1 Gy,2.31,,,,ND / ND,ND / ND
+Acetaminophen,2,11,Unk9,0.5 Gy,0.94,0.15,0.145,-0.005,0.15 / 0.15,0.14 / 0.15
+Acetaminophen,2,11,Unk9,1 Gy,2.31,0.15,0.14,-0.01,0.15 / 0.15,0.15 / 0.13
+Acetaminophen,2,12,Unk10,0.5 Gy,0.94,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,2,12,Unk10,1 Gy,2.31,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,2,13,Unk11,0.5 Gy,0.94,0.07,0.07,0.0,0.07 / 0.07,0.07 / 0.07
+Acetaminophen,2,13,Unk11,1 Gy,2.31,0.07,0.07,0.0,0.07 / 0.07,0.07 / 0.07
+Acetaminophen,2,14,Unk12,0.5 Gy,0.94,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,2,14,Unk12,1 Gy,2.31,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,2,15,Unk13,0.5 Gy,0.94,,,,0.01 / ND,0.01 / ND
+Acetaminophen,2,15,Unk13,1 Gy,2.31,,,,0.01 / ND,ND / 0.01
+Acetaminophen,2,16,Unk14,0.5 Gy,0.94,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,16,Unk14,1 Gy,2.31,0.01,0.01,0.0,0.01 / 0.01,0.01 / 0.01
+Acetaminophen,2,17,ND,0.5 Gy,0.94,,,,ND / ND,ND / ND
+Acetaminophen,2,17,ND,1 Gy,2.31,,,,ND / ND,ND / ND
+Acetaminophen,18,1,P-Aminophenol,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,1,P-Aminophenol,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,3,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,3,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,4,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,4,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,5,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,5,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,6,Unk2,0.5 Gy,-1.34,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,18,6,Unk2,1 Gy,-1.635,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,18,7,Unk3,0.5 Gy,-1.34,0.0275,0.02,-0.0075,0.03 / 0.025,0.02 / 0.02
+Acetaminophen,18,7,Unk3,1 Gy,-1.635,0.0275,0.02,-0.0075,0.03 / 0.025,0.02 / 0.02
+Acetaminophen,18,8,Unk4,0.5 Gy,-1.34,,,,ND / ND,ND / 0.01
+Acetaminophen,18,8,Unk4,1 Gy,-1.635,,,,ND / ND,ND / 0.01
+Acetaminophen,18,9,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,9,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,10,Unk5,0.5 Gy,-1.34,0.1645,0.1645,0.0,0.166 / 0.163,0.166 / 0.163
+Acetaminophen,18,10,Unk5,1 Gy,-1.635,0.1645,0.1615,-0.003,0.166 / 0.163,0.16 / 0.163
+Acetaminophen,18,11,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,11,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,12,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,12,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,13,Unk6,0.5 Gy,-1.34,0.02,0.023,0.003,0.02 / 0.02,0.023 / 0.023
+Acetaminophen,18,13,Unk6,1 Gy,-1.635,0.02,0.02,0.0,0.02 / 0.02,0.02 / 0.02
+Acetaminophen,18,14,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,14,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,15,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,15,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,16,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,16,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,18,17,ND,0.5 Gy,-1.34,,,,ND / ND,ND / ND
+Acetaminophen,18,17,ND,1 Gy,-1.635,,,,ND / ND,ND / ND
+Acetaminophen,34,1,P-Aminophenol,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,1,P-Aminophenol,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,3,Unk2,0.5 Gy,1.32,0.03,,,0.03 / 0.03,0.03 / ND
+Acetaminophen,34,3,Unk2,1 Gy,1.505,0.03,0.04,0.01,0.03 / 0.03,0.05 / 0.03
+Acetaminophen,34,4,Unk3,0.5 Gy,1.32,0.023,,,0.023 / 0.023,0.023 / ND
+Acetaminophen,34,4,Unk3,1 Gy,1.505,0.023,0.025,0.002,0.023 / 0.023,0.023 / 0.027
+Acetaminophen,34,5,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,5,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,6,Unk4,0.5 Gy,1.32,0.1,0.095,-0.005,0.1 / 0.1,0.1 / 0.09
+Acetaminophen,34,6,Unk4,1 Gy,1.505,0.1,0.1,0.0,0.1 / 0.1,0.1 / 0.1
+Acetaminophen,34,7,Unk5,0.5 Gy,1.32,0.05,0.05,0.0,0.05 / 0.05,0.05 / 0.05
+Acetaminophen,34,7,Unk5,1 Gy,1.505,0.05,0.0515,0.0015,0.05 / 0.05,0.053 / 0.05
+Acetaminophen,34,8,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,8,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,9,Unk6,0.5 Gy,1.32,0.12,0.13,0.01,0.12 / 0.12,0.13 / 0.13
+Acetaminophen,34,9,Unk6,1 Gy,1.505,0.12,0.1215,0.0015,0.12 / 0.12,0.12 / 0.123
+Acetaminophen,34,10,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,10,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,11,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,11,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,12,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,12,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,13,Unk7,0.5 Gy,1.32,0.027,0.0335,0.0065,0.027 / 0.027,0.03 / 0.037
+Acetaminophen,34,13,Unk7,1 Gy,1.505,0.027,0.027,0.0,0.027 / 0.027,0.027 / 0.027
+Acetaminophen,34,14,Unk8,0.5 Gy,1.32,0.027,0.0285,0.0015,0.027 / 0.027,0.027 / 0.03
+Acetaminophen,34,14,Unk8,1 Gy,1.505,0.027,0.027,0.0,0.027 / 0.027,0.027 / 0.027
+Acetaminophen,34,15,Unk9,0.5 Gy,1.32,0.015,,,0.01 / 0.02,0.02 / ND
+Acetaminophen,34,15,Unk9,1 Gy,1.505,0.015,0.01,-0.005,0.01 / 0.02,0.01 / 0.01
+Acetaminophen,34,16,ND,0.5 Gy,1.32,,,,ND / ND,ND / ND
+Acetaminophen,34,16,ND,1 Gy,1.505,,,,ND / ND,ND / ND
+Acetaminophen,34,17,1Unk0,0.5 Gy,1.32,0.03,0.0315,0.0015,0.03 / 0.03,0.033 / 0.03
+Acetaminophen,34,17,1Unk0,1 Gy,1.505,0.03,0.03,0.0,0.03 / 0.03,0.03 / 0.03
+Ibuprofen,2,1,Unknown1,0.5 Gy,1.375,,,,ND / 0.86,ND / ND
+Ibuprofen,2,1,Unknown1,1 Gy,-1.175,,,,ND / 0.86,ND / ND
+Ibuprofen,2,2,Related J,0.5 Gy,1.375,1.54,1.57,0.03,1.57 / 1.51,1.57 / 1.57
+Ibuprofen,2,2,Related J,1 Gy,-1.175,1.54,1.56,0.02,1.57 / 1.51,1.55 / 1.57
+Ibuprofen,2,3,ND,0.5 Gy,1.375,,,,ND / ND,ND / ND
+Ibuprofen,2,3,ND,1 Gy,-1.175,,,,ND / ND,ND / ND
+Ibuprofen,2,4,ND,0.5 Gy,1.375,,,,ND / ND,ND / ND
+Ibuprofen,2,4,ND,1 Gy,-1.175,,,,ND / ND,ND / ND
+Ibuprofen,2,5,Unknown3,0.5 Gy,1.375,0.14,0.19,0.05,0.16 / 0.12,0.15 / 0.23
+Ibuprofen,2,5,Unknown3,1 Gy,-1.175,0.14,0.155,0.015,0.16 / 0.12,0.14 / 0.17
+Ibuprofen,2,7,Related C,0.5 Gy,1.375,0.26,0.265,0.005,0.25 / 0.27,0.26 / 0.27
+Ibuprofen,2,7,Related C,1 Gy,-1.175,0.26,0.255,-0.005,0.25 / 0.27,0.26 / 0.25
+Ibuprofen,18,1,ND,0.5 Gy,-2.32,,,,ND / ND,ND / ND
+Ibuprofen,18,1,ND,1 Gy,-4.03,,,,ND / ND,ND / ND
+Ibuprofen,18,2,Related J,0.5 Gy,-2.32,1.8,1.74,-0.06,1.82 / 1.78,1.71 / 1.77
+Ibuprofen,18,2,Related J,1 Gy,-4.03,1.8,1.785,-0.015,1.82 / 1.78,1.81 / 1.76
+Ibuprofen,18,3,ND,0.5 Gy,-2.32,,,,ND / ND,ND / ND
+Ibuprofen,18,3,ND,1 Gy,-4.03,,,,ND / ND,ND / ND
+Ibuprofen,18,4,Unknown,0.5 Gy,-2.32,0.1225,0.11,-0.0125,0.125 / 0.12,0.11 / 0.11
+Ibuprofen,18,4,Unknown,1 Gy,-4.03,0.1225,0.12,-0.0025,0.125 / 0.12,0.12 / 0.12
+Ibuprofen,18,5,Unknown3,0.5 Gy,-2.32,,,,ND / ND,ND / ND
+Ibuprofen,18,5,Unknown3,1 Gy,-4.03,,,,ND / ND,ND / ND
+Ibuprofen,18,7,Related C,0.5 Gy,-2.32,0.35,0.33,-0.02,0.35 / 0.35,0.33 / 0.33
+Ibuprofen,18,7,Related C,1 Gy,-4.03,0.35,0.335,-0.015,0.35 / 0.35,0.34 / 0.33
+Ibuprofen,34,1,,0.5 Gy,0.22,,,,ND / ND,ND / ND
+Ibuprofen,34,1,,1 Gy,0.46,,,,ND / ND,ND / ND
+Ibuprofen,34,2,Related J,0.5 Gy,0.22,0.12,0.13,0.01,0.12 / 0.12,0.13 / 0.13
+Ibuprofen,34,2,Related J,1 Gy,0.46,0.12,0.115,-0.005,0.12 / 0.12,0.11 / 0.12
+Ibuprofen,34,3,Unknown2,0.5 Gy,0.22,0.445,0.485,0.04,0.42 / 0.47,0.51 / 0.46
+Ibuprofen,34,3,Unknown2,1 Gy,0.46,0.445,0.44,-0.005,0.42 / 0.47,0.39 / 0.49
+Ibuprofen,34,4,Unknown1,0.5 Gy,0.22,0.1225,0.11,-0.0125,0.125 / 0.12,0.11 / 0.11
+Ibuprofen,34,4,Unknown1,1 Gy,0.46,0.1225,0.12,-0.0025,0.125 / 0.12,0.12 / 0.12
+Ibuprofen,34,5,Unknown3,0.5 Gy,0.22,1.885,1.935,0.05,1.87 / 1.9,1.98 / 1.89
+Ibuprofen,34,5,Unknown3,1 Gy,0.46,1.885,1.895,0.01,1.87 / 1.9,1.82 / 1.97
+Ibuprofen,34,7,Related C,0.5 Gy,0.22,0.38,0.39,0.01,0.38 / 0.38,0.39 / 0.39
+Ibuprofen,34,7,Related C,1 Gy,0.46,0.38,0.345,-0.035,0.38 / 0.38,0.36 / 0.33
+Amoxicillin,2,1,Related I,0.5 Gy,-0.06,0.49,0.465,-0.025,0.49 / 0.49,0.46 / 0.47
+Amoxicillin,2,1,Related I,1 Gy,0.08,0.49,0.435,-0.055,0.49 / 0.49,0.42 / 0.45
+Amoxicillin,2,2,2,0.5 Gy,-0.06,0.05,0.05,0.0,0.05 / 0.05,0.05 / 0.05
+Amoxicillin,2,2,2,1 Gy,0.08,0.05,0.05,0.0,0.05 / 0.05,0.05 / 0.05
+Amoxicillin,2,3,3,0.5 Gy,-0.06,0.115,0.13,0.015,0.11 / 0.12,0.13 / 0.13
+Amoxicillin,2,3,3,1 Gy,0.08,0.115,0.145,0.03,0.11 / 0.12,0.16 / 0.13
+Amoxicillin,2,4,4,0.5 Gy,-0.06,0.05,0.05,0.0,0.05 / 0.05,0.05 / 0.05
+Amoxicillin,2,4,4,1 Gy,0.08,0.05,,,0.05 / 0.05,ND / 0.04
+Amoxicillin,2,5,Related D,0.5 Gy,-0.06,0.225,0.25,0.025,0.22 / 0.23,0.26 / 0.24
+Amoxicillin,2,5,Related D,1 Gy,0.08,0.225,0.3,0.075,0.22 / 0.23,0.34 / 0.26
+Amoxicillin,2,6,Related A,0.5 Gy,-0.06,0.445,0.48,0.035,0.44 / 0.45,0.49 / 0.47
+Amoxicillin,2,6,Related A,1 Gy,0.08,0.445,0.545,0.1,0.44 / 0.45,0.61 / 0.48
+Amoxicillin,2,7,Related B,0.5 Gy,-0.06,,,,ND / ND,ND / ND
+Amoxicillin,2,7,Related B,1 Gy,0.08,,,,ND / ND,ND / ND
+Amoxicillin,2,9,9,0.5 Gy,-0.06,0.04,0.04,0.0,0.04 / 0.04,0.04 / 0.04
+Amoxicillin,2,9,9,1 Gy,0.08,0.04,0.06,0.02,0.04 / 0.04,0.05 / 0.07
+Amoxicillin,2,10,10,0.5 Gy,-0.06,0.04,0.04,0.0,0.04 / 0.04,0.04 / 0.04
+Amoxicillin,2,10,10,1 Gy,0.08,0.04,,,0.04 / 0.04,ND / ND
+Amoxicillin,2,11,11,0.5 Gy,-0.06,0.36,0.35,-0.01,0.36 / 0.36,0.34 / 0.36
+Amoxicillin,2,11,11,1 Gy,0.08,0.36,0.32,-0.04,0.36 / 0.36,0.31 / 0.33
+Amoxicillin,2,12,12,0.5 Gy,-0.06,0.04,0.05,0.01,0.04 / 0.04,0.05 / 0.05
+Amoxicillin,2,12,12,1 Gy,0.08,0.04,0.045,0.005,0.04 / 0.04,0.05 / 0.04
+Amoxicillin,2,13,13,0.5 Gy,-0.06,0.4,0.43,0.03,0.4 / 0.4,0.44 / 0.42
+Amoxicillin,2,13,13,1 Gy,0.08,0.4,0.485,0.085,0.4 / 0.4,0.54 / 0.43
+Amoxicillin,2,14,14,0.5 Gy,-0.06,0.05,0.05,0.0,0.05 / 0.05,0.05 / 0.05
+Amoxicillin,2,14,14,1 Gy,0.08,0.05,,,0.05 / 0.05,ND / 0.04
+Amoxicillin,2,15,15,0.5 Gy,-0.06,0.03,0.04,0.01,0.03 / 0.03,0.04 / 0.04
+Amoxicillin,2,15,15,1 Gy,0.08,0.03,,,0.03 / 0.03,0.05 / ND
+Amoxicillin,2,16,Related E,0.5 Gy,-0.06,0.48,0.5,0.02,0.48 / 0.48,0.51 / 0.49
+Amoxicillin,2,16,Related E,1 Gy,0.08,0.48,0.545,0.065,0.48 / 0.48,0.6 / 0.49
+Amoxicillin,2,17,Related G,0.5 Gy,-0.06,0.115,0.13,0.015,0.12 / 0.11,0.13 / 0.13
+Amoxicillin,2,17,Related G,1 Gy,0.08,0.115,0.15,0.035,0.12 / 0.11,0.17 / 0.13
+Amoxicillin,2,18,18,0.5 Gy,-0.06,0.06,0.06,0.0,0.06 / 0.06,0.06 / 0.06
+Amoxicillin,2,18,18,1 Gy,0.08,0.06,0.065,0.005,0.06 / 0.06,0.07 / 0.06
+Amoxicillin,2,19,Related C,0.5 Gy,-0.06,0.04,0.05,0.01,0.04 / 0.04,0.05 / 0.05
+Amoxicillin,2,19,Related C,1 Gy,0.08,0.04,0.065,0.025,0.04 / 0.04,0.08 / 0.05
+Amoxicillin,2,20,20,0.5 Gy,-0.06,0.06,0.08,0.02,0.06 / 0.06,0.08 / 0.08
+Amoxicillin,2,20,20,1 Gy,0.08,0.06,0.095,0.035,0.06 / 0.06,0.11 / 0.08
+Amoxicillin,2,21,21,0.5 Gy,-0.06,,,,ND / ND,ND / ND
+Amoxicillin,2,21,21,1 Gy,0.08,,,,ND / ND,ND / ND
+Amoxicillin,2,22,22,0.5 Gy,-0.06,0.04,0.04,0.0,0.04 / 0.04,0.04 / 0.04
+Amoxicillin,2,22,22,1 Gy,0.08,0.04,,,0.04 / 0.04,ND / 0.04
+Amoxicillin,2,23,Related H,0.5 Gy,-0.06,0.695,0.74,0.045,0.7 / 0.69,0.76 / 0.72
+Amoxicillin,2,23,Related H,1 Gy,0.08,0.695,0.85,0.155,0.7 / 0.69,0.98 / 0.72
+Amoxicillin,2,24,24,0.5 Gy,-0.06,0.125,0.135,0.01,0.13 / 0.12,0.14 / 0.13
+Amoxicillin,2,24,24,1 Gy,0.08,0.125,0.165,0.04,0.13 / 0.12,0.19 / 0.14
+Amoxicillin,2,25,25,0.5 Gy,-0.06,0.105,0.12,0.015,0.11 / 0.1,0.12 / 0.12
+Amoxicillin,2,25,25,1 Gy,0.08,0.105,0.145,0.04,0.11 / 0.1,0.17 / 0.12
+Amoxicillin,2,26,26,0.5 Gy,-0.06,,,,0.03 / ND,ND / ND
+Amoxicillin,2,26,26,1 Gy,0.08,,,,0.03 / ND,ND / ND
+Amoxicillin,2,27,27,0.5 Gy,-0.06,0.045,0.05,0.005,0.05 / 0.04,0.05 / 0.05
+Amoxicillin,2,27,27,1 Gy,0.08,0.045,0.06,0.015,0.05 / 0.04,0.07 / 0.05
+Amoxicillin,2,28,Dimer,0.5 Gy,-0.06,0.07,0.085,0.015,0.06 / 0.08,0.09 / 0.08
+Amoxicillin,2,28,Dimer,1 Gy,0.08,0.07,0.105,0.035,0.06 / 0.08,0.12 / 0.09
+Amoxicillin,2,29,29,0.5 Gy,-0.06,,0.04,,ND / 0.04,0.04 / 0.04
+Amoxicillin,2,29,29,1 Gy,0.08,,,,ND / 0.04,0.06 / ND
+Amoxicillin,2,30,30,0.5 Gy,-0.06,,0.04,,ND / 0.05,0.04 / 0.04
+Amoxicillin,2,30,30,1 Gy,0.08,,,,ND / 0.05,ND / 0.04
+Amoxicillin,2,31,31,0.5 Gy,-0.06,0.035,0.045,0.01,0.03 / 0.04,0.05 / 0.04
+Amoxicillin,2,31,31,1 Gy,0.08,0.035,0.055,0.02,0.03 / 0.04,0.06 / 0.05
+Amoxicillin,18,1,Related I,0.5 Gy,-2.37,0.46,0.465,0.005,0.46 / 0.46,0.46 / 0.47
+Amoxicillin,18,1,Related I,1 Gy,-4.42,0.46,0.51,0.05,0.46 / 0.46,0.51 / 0.51
+Amoxicillin,18,2,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,2,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,3,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,3,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,4,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,4,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,5,Related D,0.5 Gy,-2.37,0.29,0.28,-0.01,0.29 / 0.29,0.28 / 0.28
+Amoxicillin,18,5,Related D,1 Gy,-4.42,0.29,,,0.29 / 0.29,ND / ND
+Amoxicillin,18,6,Related A,0.5 Gy,-2.37,0.42,0.42,0.0,0.42 / 0.42,0.41 / 0.43
+Amoxicillin,18,6,Related A,1 Gy,-4.42,0.42,0.405,-0.015,0.42 / 0.42,0.38 / 0.43
+Amoxicillin,18,7,Related B,0.5 Gy,-2.37,,,,ND / ND,ND / ND
+Amoxicillin,18,7,Related B,1 Gy,-4.42,,,,ND / ND,ND / ND
+Amoxicillin,18,9,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,9,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,10,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,10,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,11,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,11,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,12,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,12,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,13,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,13,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,14,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,14,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,15,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,15,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,16,Related E,0.5 Gy,-2.37,0.595,0.59,-0.005,0.6 / 0.59,0.59 / 0.59
+Amoxicillin,18,16,Related E,1 Gy,-4.42,0.595,0.72,0.125,0.6 / 0.59,0.72 / 0.72
+Amoxicillin,18,17,Related G,0.5 Gy,-2.37,,,,ND / ND,ND / ND
+Amoxicillin,18,17,Related G,1 Gy,-4.42,,,,ND / ND,ND / ND
+Amoxicillin,18,18,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,18,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,19,Related C,0.5 Gy,-2.37,,,,ND / ND,ND / ND
+Amoxicillin,18,19,Related C,1 Gy,-4.42,,,,ND / ND,ND / ND
+Amoxicillin,18,20,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,20,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,21,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,21,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,22,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,22,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,23,Related H,0.5 Gy,-2.37,0.61,0.625,0.015,0.61 / 0.61,0.63 / 0.62
+Amoxicillin,18,23,Related H,1 Gy,-4.42,0.61,0.685,0.075,0.61 / 0.61,0.69 / 0.68
+Amoxicillin,18,24,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,24,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,25,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,25,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,26,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,26,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,27,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,27,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,28,Dimer,0.5 Gy,-2.37,,,,ND / ND,ND / ND
+Amoxicillin,18,28,Dimer,1 Gy,-4.42,,,,ND / ND,ND / ND
+Amoxicillin,18,29,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,29,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,30,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,30,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,18,31,Not reported,0.5 Gy,-2.37,,,,NA / NA,NA / NA
+Amoxicillin,18,31,Not reported,1 Gy,-4.42,,,,NA / NA,NA / NA
+Amoxicillin,34,1,Related I,0.5 Gy,-1.83,0.505,0.52,0.015,0.5 / 0.51,0.54 / 0.5
+Amoxicillin,34,1,Related I,1 Gy,0.685,0.505,0.525,0.02,0.5 / 0.51,0.52 / 0.53
+Amoxicillin,34,2,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,2,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,3,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,3,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,4,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,4,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,5,Related D,0.5 Gy,-1.83,0.37,0.35,-0.02,0.37 / 0.37,0.32 / 0.38
+Amoxicillin,34,5,Related D,1 Gy,0.685,0.37,0.36,-0.01,0.37 / 0.37,0.36 / 0.36
+Amoxicillin,34,6,Related A,0.5 Gy,-1.83,0.455,0.475,0.02,0.47 / 0.44,0.47 / 0.48
+Amoxicillin,34,6,Related A,1 Gy,0.685,0.455,0.5,0.045,0.47 / 0.44,0.5 / 0.5
+Amoxicillin,34,7,Related B,0.5 Gy,-1.83,,,,ND / ND,ND / ND
+Amoxicillin,34,7,Related B,1 Gy,0.685,,,,ND / ND,ND / ND
+Amoxicillin,34,9,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,9,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,10,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,10,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,11,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,11,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,12,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,12,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,13,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,13,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,14,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,14,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,15,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,15,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,16,Related E,0.5 Gy,-1.83,1.065,1.025,-0.04,1.08 / 1.05,0.98 / 1.07
+Amoxicillin,34,16,Related E,1 Gy,0.685,1.065,1.025,-0.04,1.08 / 1.05,1.03 / 1.02
+Amoxicillin,34,17,Related G,0.5 Gy,-1.83,0.19,0.185,-0.005,0.19 / 0.19,0.17 / 0.2
+Amoxicillin,34,17,Related G,1 Gy,0.685,0.19,0.2,0.01,0.19 / 0.19,0.2 / 0.2
+Amoxicillin,34,18,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,18,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,19,Related C,0.5 Gy,-1.83,,,,ND / ND,ND / ND
+Amoxicillin,34,19,Related C,1 Gy,0.685,,,,ND / ND,ND / ND
+Amoxicillin,34,20,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,20,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,21,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,21,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,22,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,22,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,23,Related H,0.5 Gy,-1.83,0.615,0.595,-0.02,0.63 / 0.6,0.55 / 0.64
+Amoxicillin,34,23,Related H,1 Gy,0.685,0.615,0.585,-0.03,0.63 / 0.6,0.59 / 0.58
+Amoxicillin,34,24,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,24,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,25,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,25,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,26,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,26,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,27,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,27,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,28,Dimer,0.5 Gy,-1.83,0.12,0.11,-0.01,0.14 / 0.1,0.11 / 0.11
+Amoxicillin,34,28,Dimer,1 Gy,0.685,0.12,0.125,0.005,0.14 / 0.1,0.13 / 0.12
+Amoxicillin,34,29,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,29,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,30,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,30,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Amoxicillin,34,31,Not reported,0.5 Gy,-1.83,,,,NA / NA,NA / NA
+Amoxicillin,34,31,Not reported,1 Gy,0.685,,,,NA / NA,NA / NA
+Promethazine,2,1,1,0.5 Gy,0.44,,,,ND / ND,ND / ND
+Promethazine,2,1,1,1 Gy,1.99,,,,ND / ND,ND / ND
+Promethazine,2,2,2,0.5 Gy,0.44,0.19,0.15,-0.04,0.2 / 0.18,0.15 / 0.15
+Promethazine,2,2,2,1 Gy,1.99,0.19,0.205,0.015,0.2 / 0.18,0.19 / 0.22
+Promethazine,2,3,3,0.5 Gy,0.44,0.055,0.045,-0.01,0.06 / 0.05,0.03 / 0.06
+Promethazine,2,3,3,1 Gy,1.99,0.055,0.06,0.005,0.06 / 0.05,0.07 / 0.05
+Promethazine,2,4,4,0.5 Gy,0.44,0.085,0.14,0.055,0.14 / 0.03,0.12 / 0.16
+Promethazine,2,4,4,1 Gy,1.99,0.085,0.15,0.065,0.14 / 0.03,0.11 / 0.19
+Promethazine,2,5,5,0.5 Gy,0.44,0.08,,,0.03 / 0.13,ND / 0.03
+Promethazine,2,5,5,1 Gy,1.99,0.08,0.05,-0.03,0.03 / 0.13,0.06 / 0.04
+Promethazine,2,6,6,0.5 Gy,0.44,0.04,0.055,0.015,0.04 / 0.04,0.06 / 0.05
+Promethazine,2,6,6,1 Gy,1.99,0.04,0.055,0.015,0.04 / 0.04,0.05 / 0.06
+Promethazine,2,7,7,0.5 Gy,0.44,0.085,0.075,-0.01,0.09 / 0.08,0.07 / 0.08
+Promethazine,2,7,7,1 Gy,1.99,0.085,0.145,0.06,0.09 / 0.08,0.2 / 0.09
+Promethazine,2,8,8,0.5 Gy,0.44,0.1,0.095,-0.005,0.1 / 0.1,0.1 / 0.09
+Promethazine,2,8,8,1 Gy,1.99,0.1,0.07,-0.03,0.1 / 0.1,0.11 / 0.03
+Promethazine,2,10,Related B,0.5 Gy,0.44,0.205,0.205,0.0,0.2 / 0.21,0.2 / 0.21
+Promethazine,2,10,Related B,1 Gy,1.99,0.205,0.215,0.01,0.2 / 0.21,0.21 / 0.22
+Promethazine,2,11,11,0.5 Gy,0.44,0.195,0.175,-0.02,0.2 / 0.19,0.18 / 0.17
+Promethazine,2,11,11,1 Gy,1.99,0.195,0.22,0.025,0.2 / 0.19,0.21 / 0.23
+Promethazine,2,12,12,0.5 Gy,0.44,,,,ND / 0.03,0.03 / ND
+Promethazine,2,12,12,1 Gy,1.99,,,,ND / 0.03,ND / ND
+Promethazine,2,13,ND,0.5 Gy,0.44,,,,ND / ND,ND / ND
+Promethazine,2,13,ND,1 Gy,1.99,,,,ND / ND,ND / ND
+Promethazine,18,1,ND,0.5 Gy,2.125,,,,ND / ND,ND / ND
+Promethazine,18,1,ND,1 Gy,1.03,,,,ND / ND,ND / ND
+Promethazine,18,2,ND,0.5 Gy,2.125,,,,ND / ND,ND / ND
+Promethazine,18,2,ND,1 Gy,1.03,,,,ND / ND,ND / ND
+Promethazine,18,3,3,0.5 Gy,2.125,0.11,0.02,-0.09,0.02 / 0.2,0.02 / 0.02
+Promethazine,18,3,3,1 Gy,1.03,0.11,0.03,-0.08,0.02 / 0.2,0.04 / 0.02
+Promethazine,18,4,4,0.5 Gy,2.125,0.165,0.03,-0.135,0.03 / 0.3,0.03 / 0.03
+Promethazine,18,4,4,1 Gy,1.03,0.165,0.065,-0.1,0.03 / 0.3,0.1 / 0.03
+Promethazine,18,5,5,0.5 Gy,2.125,0.015,0.02,0.005,0.02 / 0.01,0.02 / 0.02
+Promethazine,18,5,5,1 Gy,1.03,0.015,0.025,0.01,0.02 / 0.01,0.03 / 0.02
+Promethazine,18,6,6,0.5 Gy,2.125,0.0225,0.02,-0.0025,0.02 / 0.025,0.02 / 0.02
+Promethazine,18,6,6,1 Gy,1.03,0.0225,0.09,0.0675,0.02 / 0.025,0.16 / 0.02
+Promethazine,18,7,7,0.5 Gy,2.125,0.11,0.11,0.0,0.11 / 0.11,0.11 / 0.11
+Promethazine,18,7,7,1 Gy,1.03,0.11,0.178,0.068,0.11 / 0.11,0.236 / 0.12
+Promethazine,18,8,8,0.5 Gy,2.125,0.33,0.33,0.0,0.33 / 0.33,0.33 / 0.33
+Promethazine,18,8,8,1 Gy,1.03,0.33,0.443,0.113,0.33 / 0.33,0.566 / 0.32
+Promethazine,18,10,Related B,0.5 Gy,2.125,0.45,0.45,0.0,0.45 / 0.45,0.45 / 0.45
+Promethazine,18,10,Related B,1 Gy,1.03,0.45,0.465,0.015,0.45 / 0.45,0.48 / 0.45
+Promethazine,18,11,ND,0.5 Gy,2.125,,,,ND / ND,ND / ND
+Promethazine,18,11,ND,1 Gy,1.03,,,,ND / ND,ND / ND
+Promethazine,18,12,ND,0.5 Gy,2.125,,,,ND / ND,ND / ND
+Promethazine,18,12,ND,1 Gy,1.03,,,,ND / ND,ND / ND
+Promethazine,18,13,ND,0.5 Gy,2.125,,,,ND / ND,ND / ND
+Promethazine,18,13,ND,1 Gy,1.03,,,,ND / ND,ND / ND
