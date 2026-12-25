@@ -20,11 +20,27 @@
     <input id="earth" type="range" min="0" max="100" value="94">
     <strong id="result" aria-live="polite"></strong>
   </main>
+  <section aria-labelledby="logTitle">
+    <h2 id="logTitle">Scenario log</h2>
+    <div class="actions">
+      <button id="record">Record scenario</button>
+      <button id="download" disabled>Export CSV</button>
+    </div>
+    <p id="status" role="status">Record a pair to compare it with your next scenario.</p>
+    <table hidden>
+      <caption>Remaining ingredient and excess flight loss</caption>
+      <thead><tr><th>Flight</th><th>Ground</th><th>Gap (pp)</th><th>View</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <small>Positive gaps mean greater loss in flight. One pp is one percentage point. Export before reloading to keep your synthetic scenarios.</small>
+  </section>
+
   <p>Try setting both sliders to 90%. Each sample has lost 10% of its initial amount, but the difference in loss is zero.</p>
   <small>This comparison cannot establish causation or determine whether a medication is safe to use.</small>
   <script src="compare.js"></script>
   <script src="vendor/three.min.js"></script>
   <script src="scene.js"></script>
   <script src="app.js"></script>
-</body>
+  <script src="log.js"></script></body>
 </html>
+
