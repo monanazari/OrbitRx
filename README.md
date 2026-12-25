@@ -100,3 +100,7 @@ Explore 32 paired observations across eight products and three separate flight-o
 The prototype uses a fictional formulation and three assumed phases (210, 675 and 210 days). Day zero is an initial condition. Each CSV row after day zero reports the inputs for that day and retention at the end of the day. The initial row lists outbound settings for context. Pinning copies the scenario to a separate reference. Reloading clears all changes.
 
 Run `node test-mars.js` to check the closed-form reference, boundaries, monotonicity and input range validation. No installation is required. The model uses a hypothetical exponential decay rate with a temperature multiplier, a package-dependent moisture term and an additive absorbed dose term. See mars-model.js for all coefficients. These choices illustrate sensitivity only. They are neither estimated from the project's measured datasets nor validated against a physical system. The model has no telemetry, pharmacological validation or uncertainty calibration. Do not use it to set expiry dates, choose packaging for real medicines or plan flight supplies.
+
+## [Temperature-only Arrhenius twin](https://monanazari.github.io/OrbitRx/thermal.html)
+
+[Study selection, equation and reproducibility](THERMAL.md) · [Published rate data](thermal-rates.csv). The thermal mode uses oxytocin research solutions and separates measured rates from extrapolated projections. The original four-control mode remains synthetic.

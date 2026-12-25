@@ -13,3 +13,11 @@ Searches of PubMed Central and journal articles focused on first-order rate tabl
 - [Accelerated predictive stability review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9693625/) provides context for choosing a model and considering moisture effects. The existing OrbitRx packaging contrasts vary temperature and humidity together, so they cannot identify a temperature-only coefficient.
 
 This review is targeted, not exhaustive. No evidence here establishes a Mars-specific rate.
+
+## Reproduction and limits
+
+Run `python -B thermal.py` to rebuild thermal-fit.js, then `python -B -m unittest test_thermal`. Fit ln(k) against 1/T in kelvin separately for each pH. The slope is −Ea/R, using R = 8.314472 J/(mol K). Each holdout excludes exactly one rate. No replicate-level observations are available in this extraction.
+
+At pH 4.5 the printed table gives 120.64 kJ/mol by ordinary least squares versus the authors' reported 116.3 kJ/mol. We cannot identify the cause. The alternative fixes Ea at 116.3 and estimates ln(A) as the mean of ln(k) + Ea/(RT). This is a sensitivity scenario, not an independent replication. The low-temperature and long-duration assumptions dominate interpretation.
+
+The CSV gives a daily temperature flag and labels every row as belonging to an unvalidated mission scenario. Day 0 includes the first temperature for context. A blank fixed-Ea field means no alternative fit is shown. Under the first-order model, only integrated exposure matters for final retention. No parameter transfers to the earlier generic formulation.
