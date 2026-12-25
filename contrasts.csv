@@ -1,0 +1,35 @@
+study,product,lot,temp_c,rh_pct,time_unit,time,denominator,reference,alternative,reference_pct,alternative_pct,gap_pp
+PMC4350494,Pradaxa 110 mg,205749,25,,day,1,initial,Original blister,Unit dose,98.1,97.0,1.1
+PMC4350494,Pradaxa 110 mg,205749,25,,day,1,initial,Original blister,Pharmacy blister,98.1,102.3,-4.2
+PMC4350494,Pradaxa 110 mg,205749,25,,day,2,initial,Original blister,Unit dose,96.5,97.9,-1.4
+PMC4350494,Pradaxa 110 mg,205749,25,,day,2,initial,Original blister,Pharmacy blister,96.5,99.9,-3.4
+PMC4350494,Pradaxa 110 mg,205749,25,,day,3,initial,Original blister,Unit dose,98.2,100.8,-2.6
+PMC4350494,Pradaxa 110 mg,205749,25,,day,3,initial,Original blister,Pharmacy blister,98.2,98.2,0.0
+PMC4350494,Pradaxa 110 mg,205749,25,,day,7,initial,Original blister,Unit dose,97.7,101.0,-3.3
+PMC4350494,Pradaxa 110 mg,205749,25,,day,7,initial,Original blister,Pharmacy blister,97.7,96.7,1.0
+PMC4350494,Pradaxa 110 mg,205749,25,,day,14,initial,Original blister,Unit dose,99.9,99.2,0.7
+PMC4350494,Pradaxa 110 mg,205749,25,,day,14,initial,Original blister,Pharmacy blister,99.9,99.5,0.4
+PMC4350494,Pradaxa 110 mg,205749,25,,day,21,initial,Original blister,Unit dose,97.4,99.9,-2.5
+PMC4350494,Pradaxa 110 mg,205749,25,,day,21,initial,Original blister,Pharmacy blister,97.4,98.7,-1.3
+PMC4350494,Pradaxa 110 mg,205749,25,,day,28,initial,Original blister,Unit dose,99.6,98.0,1.6
+PMC4350494,Pradaxa 110 mg,205749,25,,day,28,initial,Original blister,Pharmacy blister,99.6,98.7,0.9
+PMC4350494,Pradaxa 110 mg,205749,25,,day,42,initial,Original blister,Unit dose,98.8,102.5,-3.7
+PMC4350494,Pradaxa 110 mg,205749,25,,day,42,initial,Original blister,Pharmacy blister,98.8,101.2,-2.4
+PMC4350494,Pradaxa 110 mg,205749,25,,day,56,initial,Original blister,Unit dose,98.8,102.5,-3.7
+PMC4350494,Pradaxa 110 mg,205749,25,,day,56,initial,Original blister,Pharmacy blister,98.8,101.9,-3.1
+PMC4350494,Pradaxa 110 mg,205749,25,,day,84,initial,Original blister,Unit dose,100.4,98.7,1.7
+PMC4350494,Pradaxa 110 mg,205749,25,,day,84,initial,Original blister,Pharmacy blister,100.4,103.4,-3.0
+PMC4350494,Pradaxa 110 mg,205749,25,,day,98,initial,Original blister,Unit dose,99.4,102.0,-2.6
+PMC4350494,Pradaxa 110 mg,205749,25,,day,98,initial,Original blister,Pharmacy blister,99.4,98.0,1.4
+PMC4350494,Pradaxa 110 mg,205749,25,,day,120,initial,Original blister,Unit dose,100.6,100.5,0.1
+PMC4350494,Pradaxa 110 mg,205749,25,,day,120,initial,Original blister,Pharmacy blister,100.6,100.6,0.0
+PMC7467217,Kontrac 200,E0571,25,60,month,0,label,Intact blister,Damaged blister,100.7,100.7,0.0
+PMC7467217,Kontrac 200,E0571,25,60,month,1,label,Intact blister,Damaged blister,99.6,99.2,0.4
+PMC7467217,Kontrac 200,E0571,25,60,month,2,label,Intact blister,Damaged blister,95.2,95.5,-0.3
+PMC7467217,Kontrac 200,E0571,25,60,month,3,label,Intact blister,Damaged blister,97.1,93.4,3.7
+PMC7467217,Kontrac 200,E0571,25,60,month,6,label,Intact blister,Damaged blister,94.8,92.0,2.8
+PMC7467217,Kontrac 200,E0571,40,75,month,0,label,Intact blister,Damaged blister,100.7,100.7,0.0
+PMC7467217,Kontrac 200,E0571,40,75,month,1,label,Intact blister,Damaged blister,99.4,90.5,8.9
+PMC7467217,Kontrac 200,E0571,40,75,month,2,label,Intact blister,Damaged blister,96.2,77.8,18.4
+PMC7467217,Kontrac 200,E0571,40,75,month,3,label,Intact blister,Damaged blister,95.0,68.6,26.4
+PMC7467217,Kontrac 200,E0571,40,75,month,6,label,Intact blister,Damaged blister,86.2,48.2,38.0
