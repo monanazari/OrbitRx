@@ -94,8 +94,8 @@ td,th{font-variant-numeric:tabular-nums}td:nth-child(2){color:inherit}
     for label, records, key in [('Linear', fits[::2], 'abs_error_pp'),
                                 ('Exponential', fits[1::2], 'abs_error_pp'),
                                 ('Repeat last value', fits[::2], 'persistence_error_pp')]:
-        error = mean(r[key] for r in records)
-        parts.append(f'<label>{label}<strong>{error:.2f} pp</strong></label>')
+        error = mean(round(r[key], 9) for r in records)
+        parts.append(f'<label>{label}<strong>{error:.3f} pp</strong></label>')
     parts.append('''</main><p>One held-out day per series cannot establish which model generalizes better. Some series may favor the simpler benchmark.</p>
 <h2>Inspect the fits</h2><p>White dots show measurements. Solid teal shows a linear fit and dashed amber an exponential fit. Curves use all four points. The tables below use only the first three to estimate day 880.</p>''')
     for i in range(0, len(fits), 2):
@@ -148,5 +148,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-

@@ -49,3 +49,20 @@ The report lists control before flight. observations.js stores flight first, the
 ### What does 100% mean?
 
 Select **Day 13 in each group** to divide each reported central value by its own group's first observation and multiply by 100. For the acyclovir ground series, day 880 is 100.1% of label strength and about 93.4% of day 13. Normalization hides initial differences. Day 13 is already in flight. No uncertainty propagation is assumed. The CSV always preserves the reported values.
+
+## Python analysis
+
+[Open the analysis report](https://monanazari.github.io/OrbitRx/analysis.html) · [Paired statistics](paired.csv) · [Model results](models.csv)
+
+From the repository root, use Python 3.10+ with the standard library only.
+
+```sh
+python -B -m unittest -v test_analysis
+python -B analyze.py
+```
+
+The script parses the JSON data inside observations.js and regenerates both CSVs and analysis.html. Inputs are published central values. We use unweighted regression because individual measurements and covariance are unavailable. Means and medians give each sampled day equal weight, regardless of spacing.
+
+For t = days since day 13, linear regression fits C = intercept + slope × t in percentage points of label strength. Exponential regression fits ln(C) = intercept + slope × t, with slope in inverse days. Both intercepts are estimated. Full-fit RMSE and held-out absolute errors use the original percentage-point scale. Holdout predictions are refit from the first three dates. The persistence error is repeated on each model row for convenience.
+
+The four selected products are a descriptive subset. Repeated study days and matched groups are not independent replications. No significance tests, causal estimates, safety thresholds or shelf-life projections are inferred.
