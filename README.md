@@ -109,3 +109,7 @@ Run `node test-mars.js` to check the closed-form reference, boundaries, monotoni
 ## [Monte Carlo mission uncertainty](https://monanazari.github.io/OrbitRx/monte-carlo.html)
 
 [Reproduction and assumptions](MONTE_CARLO.md) · [Summary CSV](mc-summary.csv). Four separate pH fits, three hypothetical temperature ranges and two random seeds. All mission projections remain unverified extrapolations.
+
+## [Radiation chemistry and mission dose](https://monanazari.github.io/OrbitRx/radiation.html)
+
+[Evidence audit](RADIATION.md) · [Package measurements](irradiation.csv). The Mars simulator transfers phase dose rates for comparison with nominal beam doses. The measured oral product results remain independent of scenario settings.
