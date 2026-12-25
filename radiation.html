@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Radiation evidence</title><link rel="stylesheet" href="style.css">
+<style>
+body{max-width:980px}select{font:inherit;background:#10263e;color:white;border:1px solid #487280;padding:9px;border-radius:8px;width:100%}
+.grid{display:grid;grid-template-columns:1fr 1.4fr;gap:14px}main{padding:18px;min-width:0}svg{width:100%;display:block}
+#total{font-size:30px;color:#65e8c4}#limits{color:#ffbf78}td{font-variant-numeric:tabular-nums}
+@media(max-width:740px){body{padding:12px}.grid{grid-template-columns:1fr;gap:0}main{margin-bottom:0}table{font-size:13px}}
+</style></head>
+<body><header><strong>OrbitRx / Radiation</strong><a href="mars.html">Mission twin</a></header>
+<h1>Mission dose and experimental evidence</h1>
+<p id="limits">No radiation correction is applied to the thermal model. A short mixed-ion exposure and chronic mission exposure are different even when their absorbed doses match.</p>
+<div class="grid"><main><h2>Mission dose budget</h2>
+<p>Assumed absorbed dose rate at the product, in mGy/day.</p>
+<div id="rates"></div>
+<strong id="total" aria-live="polite"></strong>
+<p id="context"></p>
+<small>Integrated over 1,095 days. These scenario inputs are hypothetical and do not estimate crew exposure or drug retention.</small>
+</main><main><h2>Ground experiment · NASA NSRL</h2>
+<label for="drug">Study product</label>
+<select id="drug">
+<option value="Ibuprofen">Ibuprofen · 400 mg tablet</option>
+<option value="Acetaminophen">Acetaminophen · 500 mg tablet</option>
+<option value="Promethazine">Promethazine · 25 mg tablet</option>
+<option value="Amoxicillin">Amoxicillin · 500 mg capsule</option>
+</select>
+<p>Content difference vs traveling control (pp)</p>
+<div class="legend"><span>■ 0.5 Gy</span><span>■ 1 Gy</span></div>
+<svg viewBox="0 0 450 246" role="img" aria-label="Irradiated minus traveling control, by nominal follow-up month. See table below."></svg>
+<small>Nominal doses delivered on day zero. Negative bars indicate lower measured content in the irradiated group. Changing mission inputs cannot change these observations.</small></main></div>
+<h2>Assay means · % of label strength</h2>
+<table><thead><tr><th>Month</th><th>JSC</th><th>Travel</th><th>0.5 Gy</th><th>1 Gy</th></tr></thead><tbody id="means"></tbody></table>
+<table><caption>Differences from traveling controls in percentage points</caption><thead><tr><th>Month</th><th>0.5 Gy − travel</th><th>1 Gy − travel</th></tr></thead><tbody id="gaps"></tbody></table>
+<p id="flag"></p>
+<small>Two package values per mean. JSC stayed at Johnson Space Center. Traveling controls followed the shipping route without beam exposure. The first assay was after exposure. Positive gaps do not imply protection.</small>
+<section><h2>What did actual flight studies find?</h2>
+<p><a href="https://pubmed.ncbi.nlm.nih.gov/39444063/">An ISS study of 19 ibuprofen formulations</a> reported differences between tablet compositions. Outside the station, temperature swings and ultraviolet light complicate radiation attribution. These observations are separate from the ground experiment.</p>
+<p><a href="https://doi.org/10.1038/s41526-025-00469-w">Plante et al. (2025)</a> found no consistent dose-dependent loss across these four products. The study does not settle chronic effects, changes in individual impurities or the behavior of liquid oxytocin.</p>
+<a href="irradiation.csv" download>96 assay values</a> · <a href="beam-summary.csv" download>Means and differences</a> · <a href="https://github.com/monanazari/OrbitRx/blob/main/RADIATION.md">Methods and sources</a></section>
+<script src="mars-model.js"></script><script src="beam-data.js"></script><script src="radiation-ui.js"></script>
+</body></html>
