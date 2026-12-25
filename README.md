@@ -113,3 +113,7 @@ Run `node test-mars.js` to check the closed-form reference, boundaries, monotoni
 ## [Radiation chemistry and mission dose](https://monanazari.github.io/OrbitRx/radiation.html)
 
 [Evidence audit](RADIATION.md) · [Package measurements](irradiation.csv). The Mars simulator transfers phase dose rates for comparison with nominal beam doses. The measured oral product results remain independent of scenario settings.
+
+## [Impurity explorer](https://monanazari.github.io/OrbitRx/impurities.html)
+
+[Methods and limitations](IMPURITIES.md) · [Package readings](impurity-readings.csv) · [Matched differences](impurity-gaps.csv). Compare API and impurity measurements without inferring toxicity from peak size.
