@@ -88,3 +88,7 @@ python -B -m unittest test_analysis test_structure
 ## [Packaging, duration and 3D molecular viewer](https://monanazari.github.io/OrbitRx/evidence.html)
 
 Explore 32 paired observations across eight products and three separate flight-only snapshots. Drag to rotate a reference molecule or use the arrow keys. [Study selection and limitations](EVIDENCE.md) · [Data](evidence.csv) · [Medians](duration.csv). This expanded panel is separate from the original four-product timeline, regression and descriptor analyses.
+
+## [Same-lot packaging comparisons](https://monanazari.github.io/OrbitRx/packaging.html)
+
+[Evidence audit](PACKAGING.md) · [Arm values](matched.csv) · [Computed contrasts](contrasts.csv). Two terrestrial studies compare different packages or package integrity within a batch. We keep them separate from the ISS data.
