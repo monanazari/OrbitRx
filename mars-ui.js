@@ -34,6 +34,9 @@ function update() {
   const diff=active.at(-1)-ref.at(-1);
   get('value').textContent=pct(active.at(-1));
   get('gap').textContent=(diff>0?'+':'')+diff.toFixed(2)+' percentage points vs reference';
+  const dose=settings.reduce((total,s,i)=>total+s.dose*Mars.durations[i],0);
+  get("beam").textContent="Explore radiation evidence · "+dose.toFixed(1)+" mGy simulated total";
+  get("beam").href="radiation.html?"+settings.map((s,i)=>"rate"+i+"="+s.dose).join("&");
   chart(active,ref);
   document.querySelector('tbody').innerHTML=[210,885,1095].map((t,i)=>
     `<tr><td>${Mars.phases[i]}</td><td>${t}</td><td>${pct(active[t])}</td><td>${pct(ref[t])}</td></tr>`).join('');
