@@ -36,7 +36,7 @@ function draw() {
     svg += `<path d="M${cx} ${y(low)} V${y(high)}" stroke="#ffbf78" stroke-width="4"/>
       <circle cx="${cx}" cy="${cy}" r="5" fill="#65e8c4"/>` + label(cx+16, cy+5, i+1);
     return `<article><img src="cid-${mol.cid}.svg" alt="${mol.name} structure">
-      <strong>${i+1}. ${row.formulation}</strong><br>
+      <a href="evidence.html?cid=${mol.cid}#viewer">Rotate in 3D</a><br><strong>${i+1}. ${row.formulation}</strong><br>
       <a href="https://pubchem.ncbi.nlm.nih.gov/compound/${mol.cid}">${mol.name} · CID ${mol.cid}</a>
       <p>${get('feature').selectedOptions[0].text}: ${fmt(mol[key])}</p>
       ${get('outcome').selectedOptions[0].text}: ${fmt(row[outcome])} pp<br>

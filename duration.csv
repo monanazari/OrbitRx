@@ -1,0 +1,9 @@
+package,day,n,flight,ground,excess
+Original,13,3,0.0,0.0,0.0
+Original,353,3,4.5,2.0,3.3
+Original,596,3,6.2,3.6,3.0
+Original,880,3,12.1,5.4,2.9
+Repacked,13,5,0.0,0.0,0.0
+Repacked,353,5,3.2,1.6,0.5
+Repacked,596,5,9.5,4.9,2.9
+Repacked,880,5,13.8,10.8,3.0
