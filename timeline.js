@@ -26,6 +26,13 @@ document.querySelector('#exportSeries').onclick = () => {
 function drawTimeline() {
   const series = observations[selector.value];
   document.querySelector('#source').hidden = !series;
+  document.querySelector('#basis').hidden = !series;
+  if (series && document.querySelector('#reference').value === 'day13') {
+    document.querySelector('#mode').textContent = 'Calculated · % of each group’s day 13 measurement';
+    document.querySelector('#note').textContent = 'Each value is divided by its own group’s day 13 value and multiplied by 100. Both lines start at 100% by definition. Day 13 is not a preflight baseline. No uncertainty estimates were calculated. Lines only connect observations.';
+    plot(relativeToDay13(series), 80, 110);
+    return;
+  }
   if (series) {
     document.querySelector('#mode').textContent = 'NASA report · Active ingredient (% of label strength)';
     document.querySelector('#note').textContent = 'Axis range: 80–110%. Values can exceed 100% of the labeled amount. Lines connect four reported time points only. No day-zero value was assumed.';
@@ -64,7 +71,7 @@ function plot(rows, low, high) {
   body.replaceChildren();
   for (const [day, flight, ground, fSpread, gSpread] of rows) {
     const row = body.insertRow();
-    const format = (v, spread) => spread == null ? v : v + ' ± ' + spread;
+    const format = (v, spread) => spread == null ? Number(v.toFixed(1)) : v + ' ± ' + spread;
     const gap = (ground - flight).toFixed(1);
     for (const cell of [day, format(flight, fSpread), format(ground, gSpread), gap]) {
       row.insertCell().textContent = cell;
@@ -72,5 +79,6 @@ function plot(rows, low, high) {
   }
 }
 
+document.querySelector('#reference').addEventListener('change', drawTimeline);
 selector.addEventListener('change', drawTimeline);
 drawTimeline();

@@ -45,3 +45,7 @@ The simulator link draws a straight line from 100% to each user-selected endpoin
 **Source.** [NASA NTRS 20230018496, Table 3, printed page 39 (PDF page 45)](https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf#page=45), summarizing [Du et al. (2011)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3085701/). These are published summaries, not raw assay records. The subset includes four single-ingredient formulations with complete paired values on this page. No missing observations were imputed.
 
 The report lists control before flight. observations.js stores flight first, then control, followed by their corresponding ± terms. The export preserves the source identifier, formulation and reported terms without assuming a confidence level. The gap compares content relative to label strength, not change from a measured preflight baseline. Results cannot establish a spaceflight effect or guide clinical use.
+
+### What does 100% mean?
+
+Select **Day 13 in each group** to divide each reported central value by its own group's first observation and multiply by 100. For the acyclovir ground series, day 880 is 100.1% of label strength and about 93.4% of day 13. Normalization hides initial differences. Day 13 is already in flight. No uncertainty propagation is assumed. The CSV always preserves the reported values.
