@@ -22,6 +22,7 @@ function update() {
   document.getElementById('result').textContent = difference === 0
     ? 'Both samples lost the same percentage.'
     : `Loss was ${magnitude} ${unit} ${direction} in flight than on Earth.`;
+  document.getElementById("timeline").href = "timeline.html?flight=" + flight + "&ground=" + ground;
   render(flight, ground);
 }
 
