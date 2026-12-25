@@ -21,3 +21,4 @@ table { width: 100%; font-size: clamp(13px, 3vw, 16px); font-variant-numeric: ta
 caption { text-align: left; color: #b6ccdf; }
 th, td { padding: 8px 1px; border-bottom: 1px solid #33516c; text-align: left; }
 td button { padding: 5px 8px; }
+button[aria-pressed="true"] { background: #196055; border-color:#65e8c4; }
