@@ -19,6 +19,13 @@
   <h1>Mission timeline</h1>
   <label for="series">Select a series</label>
   <select id="series"><option value="demo">Synthetic · One-year simulation</option></select>
+  <div id="basis">
+    <label for="reference">What does 100% mean?</label>
+    <select id="reference">
+      <option value="label">Label strength · reported</option>
+      <option value="day13">Day 13 in each group · calculated</option>
+    </select>
+  </div>
   <p id="mode"></p>
   <div id="plot">
     <div class="legend"><span>● Flight</span><span>◆ Ground</span></div>
@@ -32,10 +39,11 @@
   </table>
   <div id="source" hidden>
     <a href="https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf#page=45">NASA evidence report · Table 3, p. 39</a>
-    <p>Du et al. (2011). The table preserves the reported ± terms. Differences do not establish causation or medication safety.</p>
-    <button id="exportSeries">Export selected NASA series</button>
+    <p>Du et al. (2011). The CSV always contains the original label-based values and reported ± terms. Differences do not establish causation or medication safety.</p>
+    <button id="exportSeries">Export reported values (CSV)</button>
   </div>
   <script src="observations.js"></script>
+  <script src="reference.js"></script>
   <script src="timeline.js"></script>
 </body>
 </html>
