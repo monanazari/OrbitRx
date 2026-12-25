@@ -1,0 +1,27 @@
+[
+  {
+    "CID": 4927,
+    "SMILES": "CC(CN1C2=CC=CC=C2SC3=CC=CC=C31)N(C)C",
+    "Title": "Promethazine"
+  },
+  {
+    "CID": 31307,
+    "SMILES": "C[C@]12C[C@@H]([C@]3([C@H]([C@@H]1C[C@H]([C@@]2(C(=O)CO)O)O)CCC4=CC(=O)C=C[C@@]43C)F)O",
+    "Title": "Triamcinolone"
+  },
+  {
+    "CID": 135398513,
+    "SMILES": "C1=NC2=C(N1COCCO)N=C(NC2=O)N",
+    "Title": "Acyclovir"
+  },
+  {
+    "CID": 2764,
+    "SMILES": "C1CC1N2C=C(C(=O)C3=CC(=C(C=C32)N4CCNCC4)F)C(=O)O",
+    "Title": "Ciprofloxacin"
+  },
+  {
+    "CID": 6436,
+    "SMILES": "C[C@]12C[C@@H]([C@]3([C@H]([C@@H]1C[C@@H]4[C@]2(OC(O4)(C)C)C(=O)CO)CCC5=CC(=O)C=C[C@@]53C)F)O",
+    "Title": "Triamcinolone Acetonide"
+  }
+]
