@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Arrhenius mission model</title><link rel="stylesheet" href="style.css">
+<style>
+body{max-width:980px}select{font:inherit;background:#07192c;color:white;border:1px solid #417380;padding:8px;border-radius:8px}
+.grid{display:grid;grid-template-columns:1fr 1.5fr;gap:24px}svg{width:100%;display:block}
+output,strong{color:#65e8c4}#end{font-size:36px}#warning{border-left:3px solid #ffbf78;padding-left:12px;color:#ffcf99}
+#compare{color:#ffbf78}td,th{font-variant-numeric:tabular-nums}summary{cursor:pointer;color:#65e8c4}
+@media(max-width:720px){.grid{grid-template-columns:1fr}body{padding:12px}main{padding:14px}table{font-size:13px}}
+</style></head>
+<body><header><strong>OrbitRx / Mars</strong><a href="mars.html">Synthetic controls</a></header>
+<h1>Temperature and the three-year mission</h1>
+<p>Experimental oxytocin solution · 0.1 mg/mL · 50 mM phosphate · Type I glass vial</p>
+<p>Temperature only. The study did not calibrate humidity, packaging or radiation effects. This projection cannot establish shelf life, clinical usability or performance in space.</p>
+<main class="grid"><div>
+<h2>Mission temperatures</h2>
+<p><label for="ph">Buffer pH <select id="ph"><option>2.0</option><option selected>4.5</option><option>7.0</option><option>9.0</option></select></label></p>
+<label for="t0">Outbound · 210 days <output></output></label><input id="t0" type="range" min="5" max="40" value="20">
+<label for="t1">Surface · 675 days <output></output></label><input id="t1" type="range" min="5" max="40" value="28">
+<label for="t2">Return · 210 days <output></output></label><input id="t2" type="range" min="5" max="40" value="20">
+<div class="actions"><button id="edge">All at 40°C</button><button id="reset">Reset</button></div>
+</div><div>
+<small>Modeled main peak remaining · day 1,095</small>
+<div aria-live="polite"><strong id="end"></strong><div id="compare"></div></div>
+<svg viewBox="0 0 480 242" role="img" aria-label="Projected percentage by mission day. See phase table below."></svg>
+</div></main>
+<p id="warning"></p>
+<table><thead><tr><th>End day</th><th>Temp.</th><th>k / day</th><th>Remaining</th></tr></thead><tbody id="phases"></tbody></table>
+<button id="save">Export daily projection</button>
+<section><h2>Check the calibration</h2>
+<p id="params"></p>
+<p>Each holdout rate comes from fitting the other three temperatures. Error is absolute relative error. A high R² on log rates does not validate the mission projection.</p>
+<table><caption>First-order rates per day</caption><thead><tr><th>°C</th><th>Reported</th><th>Fit</th><th>Holdout</th><th>Error</th></tr></thead><tbody id="checks"></tbody></table>
+<p id="audit"></p>
+<details><summary>Equation and assumptions</summary>
+<pre>ln k = ln A − Ea / (R × T)
+T = °C + 273.15
+R = 8.314472 J/(mol K)
+C(day + 1) = C(day) × exp(−k)</pre>
+<p>We fit each pH separately by unweighted least squares on log rates. We assume fixed formulation, instantaneous temperature changes, a single first-order mechanism and no recovery. The pH 4.5 sensitivity curve fixes the published activation energy and re-estimates the intercept from the four rates. It is not a confidence bound.</p></details>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2689356/">Hawe et al. · Table I</a> · <a href="thermal-rates.csv">Source rates</a> · <a href="https://github.com/monanazari/OrbitRx/blob/main/THERMAL.md">Research notes</a></p></section>
+<script src="thermal-fit.js"></script><script src="thermal-model.js"></script><script src="thermal-ui.js"></script>
+</body></html>
