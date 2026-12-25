@@ -1,0 +1,36 @@
+study,product,package,days,flight,ground,flight_pm,ground_pm,source
+Du 2011,Promethazine suppository,Original,13,97.7,99.3,0.16,0.15,NASA 20230018496 Table 3 p. 39
+Du 2011,Promethazine suppository,Original,353,92.4,97.3,0.1,0.4,NASA 20230018496 Table 3 p. 39
+Du 2011,Promethazine suppository,Original,596,89.7,95.7,0.41,0.62,NASA 20230018496 Table 3 p. 39
+Du 2011,Promethazine suppository,Original,880,84.0,93.9,0.76,0.54,NASA 20230018496 Table 3 p. 39
+Du 2011,Triamcinolone cream,Original,13,98.3,98.6,0.54,0.59,NASA 20230018496 Table 3 p. 39
+Du 2011,Triamcinolone cream,Original,353,93.8,97.9,0.94,1.12,NASA 20230018496 Table 3 p. 39
+Du 2011,Triamcinolone cream,Original,596,93.1,96.4,0.02,0.83,NASA 20230018496 Table 3 p. 39
+Du 2011,Triamcinolone cream,Original,880,92.3,94.8,0.36,0.31,NASA 20230018496 Table 3 p. 39
+Du 2011,Acyclovir tablet,Repacked,13,104.7,107.2,0.06,0.31,NASA 20230018496 Table 3 p. 39
+Du 2011,Acyclovir tablet,Repacked,353,101.5,106.0,0.1,0.29,NASA 20230018496 Table 3 p. 39
+Du 2011,Acyclovir tablet,Repacked,596,96.9,102.3,0.44,0.44,NASA 20230018496 Table 3 p. 39
+Du 2011,Acyclovir tablet,Repacked,880,92.4,100.1,0.94,0.53,NASA 20230018496 Table 3 p. 39
+Du 2011,Ciprofloxacin tablet,Repacked,13,101.5,104.8,0.31,0.87,NASA 20230018496 Table 3 p. 39
+Du 2011,Ciprofloxacin tablet,Repacked,353,92.1,92.9,1.19,0.15,NASA 20230018496 Table 3 p. 39
+Du 2011,Ciprofloxacin tablet,Repacked,596,90.6,91.5,0.34,0.03,NASA 20230018496 Table 3 p. 39
+Du 2011,Ciprofloxacin tablet,Repacked,880,84.4,90.9,0.49,0.3,NASA 20230018496 Table 3 p. 39
+Du 2011,Dextroamphetamine tablet,Repacked,13,98.3,98.1,0.6,0.83,NASA 20230018496 Table 3 p. 40
+Du 2011,Dextroamphetamine tablet,Repacked,353,89.5,98.3,1.09,1.07,NASA 20230018496 Table 3 p. 40
+Du 2011,Dextroamphetamine tablet,Repacked,596,88.8,97.5,1.46,0.14,NASA 20230018496 Table 3 p. 40
+Du 2011,Dextroamphetamine tablet,Repacked,880,84.5,87.3,0.34,0.03,NASA 20230018496 Table 3 p. 40
+Du 2011,Levothyroxine tablet,Repacked,13,88.6,92.3,0.51,0.66,NASA 20230018496 Table 3 p. 40
+Du 2011,Levothyroxine tablet,Repacked,353,86.5,90.7,0.13,0.8,NASA 20230018496 Table 3 p. 40
+Du 2011,Levothyroxine tablet,Repacked,596,75.4,83.7,0.29,0.78,NASA 20230018496 Table 3 p. 40
+Du 2011,Levothyroxine tablet,Repacked,880,72.3,75.3,0.3,0.14,NASA 20230018496 Table 3 p. 40
+Du 2011,Metronidazole tablet,Repacked,13,96.0,97.5,0.28,0.42,NASA 20230018496 Table 3 p. 40
+Du 2011,Metronidazole tablet,Repacked,353,94.4,95.6,0.46,0.31,NASA 20230018496 Table 3 p. 40
+Du 2011,Metronidazole tablet,Repacked,596,92.0,93.9,0.46,0.22,NASA 20230018496 Table 3 p. 40
+Du 2011,Metronidazole tablet,Repacked,880,90.0,93.3,0.85,0.49,NASA 20230018496 Table 3 p. 40
+Du 2011,Silver sulfadiazine cream,Original,13,96.0,97.5,1.0,1.33,NASA 20230018496 Table 3 p. 40
+Du 2011,Silver sulfadiazine cream,Original,353,92.6,93.5,0.51,0.28,NASA 20230018496 Table 3 p. 40
+Du 2011,Silver sulfadiazine cream,Original,596,89.8,90.5,0.61,0.36,NASA 20230018496 Table 3 p. 40
+Du 2011,Silver sulfadiazine cream,Original,880,83.9,88.3,0.05,0.15,NASA 20230018496 Table 3 p. 40
+Wotring,Aspirin tablet,Repacked,550,96.5,,,,PMID 26546565 Table I
+Wotring,Acetaminophen tablet,Repacked,550,97.0,,,,PMID 26546565 Table I
+Wotring,Ibuprofen tablet,Repacked,550,99.9,,,,PMID 26546565 Table I
