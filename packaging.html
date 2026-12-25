@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Same-lot packaging comparisons</title>
+<link rel="stylesheet" href="style.css">
+<style>
+select{width:100%;padding:12px;background:#102c42;color:white;font:inherit;border:1px solid #417380;border-radius:8px}
+svg{display:block;width:100%}#headline{color:#65e8c4;font-size:1.3em}td:last-child{color:#ffbf78}
+@media(max-width:500px){body{padding:12px}main{padding:10px}table{font-size:13px}}
+</style></head>
+<body>
+<header><strong>OrbitRx / Packaging</strong><a href="evidence.html">Flight data</a></header>
+<h1>Same product, different packaging</h1>
+<p>Two terrestrial studies. Each line compares packages from the same lot at the same time and reported storage conditions. These measurements do not estimate spaceflight effects.</p>
+<label for="drug">Study and product</label>
+<select id="drug"><option value="PMC7467217">Misoprostol · Kontrac 200</option><option value="PMC4350494">Dabigatran etexilate · Pradaxa 110 mg</option></select>
+<p id="design"></p>
+<main>
+<strong id="headline" aria-live="polite"></strong>
+<p id="unit"></p>
+<div id="legend"></div>
+<svg viewBox="0 0 480 260" role="img" aria-label="Reference minus alternative in percentage points over time. Exact values follow."></svg>
+<small>Positive values mean the reference retained more. Each marker is a published time point. Lines are visual guides.</small>
+</main>
+<p id="finding"></p>
+<a id="source">Open the primary source</a>
+<h2>Check the numbers</h2>
+<label for="arm">Comparison table</label><select id="arm"></select>
+<table><caption id="caption"></caption><thead><tr><th id="time"></th><th id="ref"></th><th id="alt"></th><th>Gap (pp)</th></tr></thead><tbody></tbody></table>
+<p id="limits"></p>
+<p><a href="matched.csv" download>Source data</a> · <a href="contrasts.csv" download>Computed gaps</a> · <a href="https://github.com/monanazari/OrbitRx/blob/main/PACKAGING.md">Evidence audit</a></p>
+<script src="contrasts.js"></script><script src="matched.js"></script>
+</body></html>
