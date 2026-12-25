@@ -4,6 +4,37 @@ import json
 from pathlib import Path
 from statistics import mean, median
 
+from math import exp, log, sqrt
+from statistics import linear_regression
+
+
+def fit(days, values, model):
+    response = list(map(log, values)) if model == "Exponential" else values
+    return linear_regression([d - 13 for d in days], response)
+
+
+def predict(params, day, model):
+    slope, intercept = params
+    value = intercept + slope * (day - 13)
+    return exp(value) if model == "Exponential" else value
+
+
+def evaluate(name, rows, column, model):
+    days = [r[0] for r in rows]
+    values = [r[column] for r in rows]
+    full = fit(days, values, model)
+    errors = [predict(full, d, model) - v for d, v in zip(days, values)]
+    early = fit(days[:-1], values[:-1], model)
+    estimate = predict(early, days[-1], model)
+    return dict(formulation=name, group="Flight" if column == 1 else "Ground",
+                model=model, slope=full.slope, intercept=full.intercept,
+                fit_rmse_pp=sqrt(mean(e**2 for e in errors)),
+                observed_880=values[-1], holdout_prediction=estimate,
+                abs_error_pp=abs(estimate - values[-1]),
+                persistence_error_pp=abs(values[-2] - values[-1]))
+
+
+
 ROOT = Path(__file__).resolve().parent
 
 
@@ -41,7 +72,12 @@ def main():
     data = read_data()
     summaries = [summarize(name, rows) for name, rows in data.items()]
     export("paired.csv", summaries)
+    fits = [evaluate(name, rows, column, model)
+            for name, rows in data.items() for column in (1, 2)
+            for model in ("Linear", "Exponential")]
+    export("models.csv", fits)
 
 
 if __name__ == "__main__":
     main()
+
