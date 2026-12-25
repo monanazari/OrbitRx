@@ -33,3 +33,7 @@ Start with [NASA NTRS 20080014099](https://ntrs.nasa.gov/citations/20080014099).
 - [Nowadly et al. (2026)](https://pubmed.ncbi.nlm.nih.gov/42550782/) used lot-matched controls. Delayed testing after expiration matters for interpretation.
 
 **Proposed sensitivity analysis.** How much does the estimated flight–ground difference change when we require matching lot, packaging, duration and assay denominator? Display each exclusion with a reason and a source row. Separate unknown from mismatched metadata. Report the number of eligible pairs before and after each filter. If no comparable pairs remain, show insufficient evidence. Avoid treating repeated timepoints as independent experiments. This is a proposed workflow, not a claim of novelty.
+
+## Scenario log
+
+Choose **Record scenario** after adjusting the sliders. Use **Load** to restore a pair without modifying recorded rows. Records exist only in the current page until a reload. **Export CSV** saves the synthetic values locally. The signed gap is ground retention minus flight retention in percentage points. Repeated entries are scenarios, not independent observations.
