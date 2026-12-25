@@ -30,7 +30,12 @@
     <thead><tr><th>Day</th><th>Flight %</th><th>Ground %</th><th>Gap</th></tr></thead>
     <tbody></tbody>
   </table>
-  <p id="source"></p>
+  <div id="source" hidden>
+    <a href="https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf#page=45">NASA evidence report · Table 3, p. 39</a>
+    <p>Du et al. (2011). The table preserves the reported ± terms. Differences do not establish causation or medication safety.</p>
+    <button id="exportSeries">Export selected NASA series</button>
+  </div>
+  <script src="observations.js"></script>
   <script src="timeline.js"></script>
 </body>
 </html>

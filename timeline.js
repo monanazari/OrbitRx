@@ -7,7 +7,31 @@ function endpoint(key, fallback) {
   return query.get(key) && value >= 0 && value <= 100 ? value : fallback;
 }
 
+for (const name of Object.keys(observations)) {
+  selector.add(new Option('NASA · ' + name, name));
+}
+if (!query.has('flight')) selector.selectedIndex = 1;
+
+document.querySelector('#exportSeries').onclick = () => {
+  const name = selector.value;
+  const lines = ['ntrs_id,table,formulation,day,flight_pct_label,ground_pct_label,flight_plus_minus,ground_plus_minus'];
+  for (const row of observations[name]) lines.push([20230018496, 3, name, ...row].join(','));
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([lines.join('\r\n')], {type:'text/csv'}));
+  link.download = 'NASA-20230018496-' + name.replaceAll(' ', '-') + '.csv';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href), 10000);
+};
+
 function drawTimeline() {
+  const series = observations[selector.value];
+  document.querySelector('#source').hidden = !series;
+  if (series) {
+    document.querySelector('#mode').textContent = 'NASA report · Active ingredient (% of label strength)';
+    document.querySelector('#note').textContent = 'Axis range: 80–110%. Values can exceed 100% of the labeled amount. Lines connect four reported time points only. No day-zero value was assumed.';
+    plot(series, 80, 110);
+    return;
+  }
   const rows = [[0, 100, 100], [365, endpoint('flight', 90), endpoint('ground', 94)]];
   document.querySelector('#mode').textContent = 'Synthetic · % of starting amount';
   document.querySelector('#note').textContent = 'Straight lines assume uniform change between the starting values and your slider settings. This is an illustration, not a forecast.';
