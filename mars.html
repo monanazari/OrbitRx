@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Mars mission twin</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{max-width:1060px;background:radial-gradient(ellipse at 98% 0%,#482b32,transparent 36%),#07192c}
+header{align-items:center}header strong{letter-spacing:.1em}
+h1{font-size:clamp(28px,5vw,46px);margin:24px 0 8px}p{margin:8px 0 18px}
+main{display:grid;grid-template-columns: minmax(290px,2fr) minmax(0,3fr);gap:22px;background:none;padding:0}
+article,aside,details{background:#10263e;border:1px solid #28465c;border-radius:16px;padding:20px;min-width:0}
+aside{background:#0d2136} select{font:inherit;width:100%;padding:9px;color:white;background:#07192c;border-radius:8px;border:1px solid #43617b;margin:6px 0 16px}
+label,button{font-size:15px}output{color:#65e8c4;font-weight:600}
+input{display:block;margin:6px 0 13px}h2{font-size:18px}
+#value{font-size:clamp(36px,5vw,54px);color:#65e8c4;line-height:1.2}
+#gap{color:#ffbf78;display:block;margin:5px 0 10px}
+svg{display:block;width:100%}summary{cursor:pointer;color:#65e8c4}
+.tag{color:#ffbf78;font-size:14px;letter-spacing:.08em}#all{background:#65e8c4;color:#07192c;font-weight:bold}
+@media(max-width:780px){main{grid-template-columns:1fr}body{padding:12px}article,aside{padding:14px}}
+</style></head>
+<body>
+<header><strong>OrbitRx</strong><a href="index.html">Project home</a></header>
+<h1>Mars mission twin</h1>
+<div class="tag">PROTOTYPE 01 · 1,095 DAYS · SYNTHETIC</div>
+<p>Explore a hypothetical formulation. All effects are assumed. This simulator cannot predict shelf life, safety or mission readiness.</p>
+<main>
+<aside>
+<h2>Storage conditions</h2>
+<label for="phase">Edit mission phase</label>
+<select id="phase"><option>Outbound · 210 days</option><option selected>Surface · 675 days</option><option>Return · 210 days</option></select>
+<label for="temp">Temperature <output id="tempOut"></output></label>
+<input type="range" id="temp" min="5" max="40">
+<label for="rh">Relative humidity <output id="rhOut"></output></label>
+<input type="range" id="rh" min="0" max="100">
+<label for="dose">Absorbed dose rate <output id="doseOut"></output></label>
+<input type="range" id="dose" min="0" max="2" step="0.05">
+<label for="pack">Hypothetical packaging</label>
+<select id="pack"><option value="Blister">Blister · low moisture ingress</option><option value="Bottle">Bottle · medium ingress</option><option value="Pouch">Pouch · high ingress</option></select>
+<div class="actions"><button id="all">Apply to all phases</button><button id="reset">Reset</button></div>
+<small>Edits affect only the selected phase unless applied to all three.</small>
+</aside>
+<article>
+<small>Simulated active ingredient remaining · day 1,095</small>
+<div aria-live="polite"><strong id="value"></strong><span id="gap"></span></div>
+<div class="legend"><span>━ Scenario</span><span>┄ Reference</span></div>
+<svg viewBox="0 0 510 262" role="img" aria-label="Simulated percentage remaining by mission day. Endpoints in table below."></svg>
+<table><thead><tr><th>Phase end</th><th>Day</th><th>Scenario</th><th>Reference</th></tr></thead><tbody></tbody></table>
+<small id="refNote">Fixed reference: 20°C, 40% RH, 0.20 mGy/day and the hypothetical bottle in all phases.</small>
+</article>
+</main>
+<div class="actions"><button id="save">Export daily CSV</button><button id="pin">Use current scenario as reference</button></div>
+<p id="notice" role="status"></p>
+<details><summary>Model assumptions and limits</summary>
+<p>The initial amount is 100%. Each day multiplies the previous amount by exp(−k). The assumed daily rate is:</p>
+<pre>thermal = 0.00006 × 2^((°C − 20)/10)
+k = thermal × (1 + RH/100 × ingress)
+    + 0.00003 × dose in mGy/day</pre>
+<p>Ingress factors are invented for illustration: blister 0.2, bottle 0.5, pouch 0.8. Real barrier performance depends on material and seals. Packaging only changes the humidity term. No radiation shielding is inferred.</p>
+<p>The schedule, dose rates and coefficients are hypothetical. The model omits radiation type, transport delays, formulation differences and temperature cycles. It has no sensor feed or flight validation. Pin a reference, then change one input to compare scenarios. Reset restores the opening example and default reference.</p>
+<a href="packaging.html">Compare measured terrestrial data</a> · <a href="evidence.html">Explore flight observations</a>
+</details>
+<script src="mars-model.js"></script><script src="mars-ui.js"></script>
+</body></html>
