@@ -104,3 +104,4 @@ Run `node test-mars.js` to check the closed-form reference, boundaries, monotoni
 ## [Temperature-only Arrhenius twin](https://monanazari.github.io/OrbitRx/thermal.html)
 
 [Study selection, equation and reproducibility](THERMAL.md) · [Published rate data](thermal-rates.csv). The thermal mode uses oxytocin research solutions and separates measured rates from extrapolated projections. The original four-control mode remains synthetic.
+[External validation audit](https://monanazari.github.io/OrbitRx/validation.html) · [Search and exclusions](VALIDATION.md). External accuracy below 40°C remains unknown.
