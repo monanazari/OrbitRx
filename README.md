@@ -1,10 +1,10 @@
 # OrbitRx
 
-An offline Persian-language Three.js demo for comparing the percentage of active ingredient remaining in matched flight and ground samples.
+An offline Three.js demo for comparing the percentage of active ingredient remaining in matched flight and ground samples.
 
 **Synthetic teaching data only.** No NASA measurements, clinical guidance, or trained model are included.
 
-Open index.html in a modern browser. Adjust either slider with arrow keys. Move the pointer vertically over the vials to tilt the camera. Run node test.js to check the arithmetic.
+Open index.html in a modern browser. Adjust either slider with arrow keys. The teal vial on the left represents flight. The amber vial on the right represents ground. Move the pointer vertically over the vials to tilt the camera. Run node test.js to check the arithmetic.
 
 ![OrbitRx demo](preview.png)
 
@@ -23,7 +23,7 @@ Start with [NASA NTRS 20080014099](https://ntrs.nasa.gov/citations/20080014099).
 
 ## Explore
 
-[Live demo](https://monanazari.github.io/OrbitRx/) · [Persian code walkthrough](https://monanazari.github.io/OrbitRx/learn.html)
+[Live demo](https://monanazari.github.io/OrbitRx/) · [Code walkthrough](https://monanazari.github.io/OrbitRx/learn.html)
 
 ## Prior work and research question
 
