@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Molecular structure and uncertainty</title>
+<link rel="stylesheet" href="style.css">
+<style>
+select{width:100%;padding:10px;font:inherit;color:white;background:#102c42;border:1px solid #417380;border-radius:8px;margin:4px 0 12px}
+svg{width:100%;display:block} #cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+img{width:100%;border-radius:8px;background:white}article{padding:10px;background:#102c42;border-radius:12px}
+@media(max-width:500px){body{padding:12px}main{padding:10px}}
+</style></head>
+<body>
+<header><strong>OrbitRx / RDKit</strong><a href="analysis.html">Model results</a></header>
+<h1>Structure and loss in flight</h1>
+<p>Four formulations, days 13–880. Switch the reference molecule or subtract the ground loss to see how the apparent relationship changes.</p>
+<label for="outcome">Loss in percentage points of label strength</label>
+<select id="outcome"><option value="flight">Flight loss</option><option value="excess">Flight loss minus ground loss</option></select>
+<label for="cream">Cream structure assumption</label>
+<select id="cream"><option value="31307">Triamcinolone · name in report</option><option value="6436">Triamcinolone acetonide · hypothetical</option></select>
+<label for="feature">Horizontal axis</label>
+<select id="feature">
+<option value="clogp">Calculated logP · lipophilicity</option>
+<option value="mw">Molecular weight · g/mol</option>
+<option value="tpsa">Topological polar surface area · Å²</option>
+<option value="hbd">Hydrogen bond donors</option>
+<option value="hba">Hydrogen bond acceptors</option>
+</select>
+<main>
+<strong id="score" aria-live="polite"></strong>
+<svg viewBox="0 0 460 288" role="img" aria-label="Loss versus molecular descriptor. Numbers identify the cards below."></svg>
+<small id="range"></small>
+</main>
+<p>Vertical bars show extreme shifts if every endpoint moves within one reported ± term. These scenarios are not confidence intervals. Blue numbers identify the structures below.</p>
+<div id="cards"></div>
+<h2>How much can we infer?</h2>
+<p>Spearman ρ compares ranks. A positive value means larger descriptor values tend to accompany greater losses. The omission range recalculates ρ after dropping one formulation at a time. It uses central values only.</p>
+<p>These are four selected products, with different dosage forms and packaging. Reference molecules omit excipients, salts and formulation effects. The cream derivative is unresolved. Neither causation nor a useful predictive rule follows from these comparisons.</p>
+<p><a href="https://ntrs.nasa.gov/citations/20230018496">NASA report · Table 3</a> · <a href="sensitivity.csv">Endpoint bounds</a> · <a href="descriptors.csv">Descriptors</a> · <a href="ranks.csv">Rank results</a></p>
+<script src="structure-data.js"></script>
+<script src="structure.js"></script>
+</body></html>

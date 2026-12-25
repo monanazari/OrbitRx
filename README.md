@@ -66,3 +66,21 @@ The script parses the JSON data inside observations.js and regenerates both CSVs
 For t = days since day 13, linear regression fits C = intercept + slope × t in percentage points of label strength. Exponential regression fits ln(C) = intercept + slope × t, with slope in inverse days. Both intercepts are estimated. Full-fit RMSE and held-out absolute errors use the original percentage-point scale. Holdout predictions are refit from the first three dates. The persistence error is repeated on each model row for convenience.
 
 The four selected products are a descriptive subset. Repeated study days and matched groups are not independent replications. No significance tests, causal estimates, safety thresholds or shelf-life projections are inferred.
+
+## [Structure and uncertainty](https://monanazari.github.io/OrbitRx/structure.html)
+
+Use Python 3.13 in a virtual environment. The earlier analysis remains dependency-free.
+
+```sh
+python -m pip install -r requirements-chem.txt
+python -B sensitivity.py
+python -B chemistry.py
+python -B associations.py
+python -B -m unittest test_analysis test_structure
+```
+
+**Sensitivity.** Each endpoint can move up or down by its reported ± term. The worst-case radius adds the two endpoint terms for flight loss and all four terms for excess loss. This deterministic exercise gives no coverage probability. It ignores unmeasured systematic errors and does not infer a sampling distribution.
+
+**Reference structures.** [PubChem PUG REST](https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/4927,31307,135398513,2764,6436/property/SMILES,Title/JSON) supplied the SMILES in compounds.json. RDKit calculates average molecular weight, Crippen logP, TPSA and hydrogen bond donor and acceptor counts for these exact reference representations. The alternate cream is a sensitivity scenario only. No product identity has been confirmed from lot records.
+
+**Rank analysis.** Each comparison uses four formulations once each. Ties use mean ranks. The 20 rows cross five descriptors, two outcomes and two cream assumptions. Omission checks remove one product at a time. These checks do not propagate measurement uncertainty into the ranks. They do not support generalization to other products.
