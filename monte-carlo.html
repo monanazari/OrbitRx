@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OrbitRx | Monte Carlo uncertainty</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{max-width:1020px}select{font:inherit;background:#10263e;color:white;border:1px solid #487280;padding:7px;border-radius:8px}
+.grid{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}main{padding:18px;min-width:0}
+.actions label{gap:10px;align-items:center}svg{width:100%;display:block}
+#end{font-size:36px;color:#65e8c4}#limits,#alert{color:#ffbf78}
+.track{background:#233e56;border-radius:5px;height:7px;margin:6px 0 15px}
+.track div{height:100%;background:#65e8c4;border-radius:5px}
+.row{display:flex;justify-content:space-between;font-size:15px;gap:5px}
+summary{cursor:pointer;color:#65e8c4}td{font-variant-numeric:tabular-nums}
+@media(max-width:790px){body{padding:12px}.grid{grid-template-columns:1fr;gap:0}main{margin-bottom:0}table{font-size:13px}}
+</style></head>
+<body><header><strong>OrbitRx / Monte Carlo</strong><a href="thermal.html">Thermal twin</a></header>
+<h1>What drives uncertainty over three years?</h1>
+<p>Oxytocin research solution · 100,000 modeled missions per setting · Day 1,095</p>
+<p id="limits">All temperatures are below the experimental range. These are conditional simulations without independent low-temperature validation. They cannot establish shelf life or safety.</p>
+<div class="actions">
+<label>Buffer pH <select id="ph"><option>2.0</option><option selected>4.5</option><option>7.0</option><option>9.0</option></select></label>
+<label>Phase offset <select id="width"><option value="0.5">±0.5°C</option><option value="2" selected>±2°C</option><option value="5">±5°C</option></select></label></div>
+<div class="grid">
+<main><h2>Modeled main peak remaining</h2>
+<strong id="end"></strong> median
+<div id="interval"></div>
+<svg viewBox="0 0 480 260" role="img" aria-label="Median retention and pointwise fifth to ninety-fifth percentiles by day"></svg>
+<small>Teal line: median. Shading: pointwise 5th–95th percentiles. Values near zero are sensitive to model assumptions.</small>
+</main>
+<main><h2>Day 1,095 sensitivity</h2>
+<div id="bars"></div>
+<small>Total-effect indices include interactions. They can sum to more than one. Higher scores indicate more influence on variation in final retention.</small>
+</main></div>
+<p id="alert" role="status"></p>
+<table><caption>End of each phase · percent of initial main peak</caption>
+<thead><tr><th>Phase</th><th>Day</th><th>P05</th><th>Median</th><th>P95</th></tr></thead><tbody id="phases"></tbody></table>
+<details open><summary>Repeatability with a second seed</summary>
+<table><thead><tr><th>Input</th><th>Seed 1095</th><th>Seed 2026</th></tr></thead><tbody id="check"></tbody></table></details>
+<section><h2>Fixed design and assumptions</h2>
+<p>Outbound: 210 days at 20°C. Surface: 675 days at 28°C. Return: 210 days at 20°C. Each phase draws one independent uniform temperature offset, held for that phase. These presets do not inherit slider edits from the thermal twin.</p>
+<p id="params"></p>
+<p>Normal parameter draws use residual scatter from only four published rates per pH. They treat the residual variance as fixed. The bands omit model error, pH shifts, humidity, radiation, packaging and uncertainty in the assumed distributions. No probabilities of clinical outcomes are estimated.</p>
+<a href="mc-summary.csv" download>Download all scenarios</a> · <a href="https://github.com/monanazari/OrbitRx/blob/main/MONTE_CARLO.md">Methods</a> · <a href="validation.html">External audit</a>
+</section>
+<script src="mc-results.js"></script><script src="mc-repeat.js"></script><script src="mc-ui.js"></script>
+</body></html>
