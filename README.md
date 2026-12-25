@@ -20,3 +20,16 @@ Both samples start at 100%. Excess loss in percentage points equals ground remai
 ## Next research milestone
 
 Start with [NASA NTRS 20080014099](https://ntrs.nasa.gov/citations/20080014099). Locate a public table with paired measurements and verify reuse terms. Record source page, formulation, packaging, duration, storage, baseline, assay units and uncertainty. Compare only compatible pairs. Flag missing values and document confounders before interpreting any difference. A single pair cannot establish causation.
+
+## Explore
+
+[Live demo](https://monanazari.github.io/OrbitRx/) · [Persian code walkthrough](https://monanazari.github.io/OrbitRx/learn.html)
+
+## Prior work and research question
+
+- [Du et al. (2011)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3085701/) compared flight and matched ground kits. Use the paired observations as a candidate source, after checking data availability and rights.
+- [2023 reanalysis](https://www.nature.com/articles/s41526-023-00271-6) estimated degradation rates. Do not count this as an independent replication of the earlier dataset. A relative rate increase is different from the percentage-point gap shown here.
+- [NASA ExMC strategy (2024)](https://ntrs.nasa.gov/citations/20240001489) provides operational context.
+- [Nowadly et al. (2026)](https://pubmed.ncbi.nlm.nih.gov/42550782/) used lot-matched controls. Delayed testing after expiration matters for interpretation.
+
+**Proposed sensitivity analysis.** How much does the estimated flight–ground difference change when we require matching lot, packaging, duration and assay denominator? Display each exclusion with a reason and a source row. Separate unknown from mismatched metadata. Report the number of eligible pairs before and after each filter. If no comparable pairs remain, show insufficient evidence. Avoid treating repeated timepoints as independent experiments. This is a proposed workflow, not a claim of novelty.
