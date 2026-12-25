@@ -81,6 +81,7 @@ td,th{font-variant-numeric:tabular-nums}td:nth-child(2){color:inherit}
 @media(max-width:500px){body{padding:12px}table{font-size:12px}}
 </style></head><body>
 <header><strong>OrbitRx / Analysis</strong><a href="timeline.html">Mission timeline</a></header>
+<p><a href="structure.html">Explore molecular structure and uncertainty →</a></p>
 <h1>How did the flight–ground gap change?</h1>
 <p>Four formulations · 16 matched time points · Days 13–880</p>
 <p>Loss is the drop in active ingredient content from day 13 to day 880, in percentage points (pp) of labeled strength. The last column subtracts ground loss from flight loss.</p>
