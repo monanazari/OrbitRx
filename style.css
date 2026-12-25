@@ -1,0 +1,12 @@
+body { background: #07192c; color: #edf6ff; font: 17px/1.5 system-ui, sans-serif; max-width: 640px; margin: auto; padding: 24px; }
+header, label, .legend { display: flex; justify-content: space-between; }
+header, a, .legend, h2 { color: #65e8c4; }
+h1 { font-size: clamp(24px, 5vw, 32px); line-height: 1.15; }
+.legend { justify-content: space-around; font-weight: bold; }
+.legend span + span, #result { color: #ffbf78; }
+canvas { display: block; width: 100%; aspect-ratio: 1.55; height: auto; }
+main, pre { background: #122c45; padding: 20px; border-radius: 14px; margin: 16px 0; }
+input { width: 100%; margin: 8px 0 16px; accent-color: #34dbc1; }
+#earth { accent-color: #ffac54; }
+small { color: #b6ccdf; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; }

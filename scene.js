@@ -31,7 +31,7 @@ function makeScene(canvas) {
       fill.position.y=-1.25+1.15*value/100;
     };
   }
-  const flight=vial(1.35,0x34dbc1), ground=vial(-1.35,0xffac54);
+  const flight=vial(-1.35,0x34dbc1), ground=vial(1.35,0xffac54);
   function draw(){
     const w=canvas.clientWidth,h=canvas.clientHeight;
     if(!w||!h) return;
