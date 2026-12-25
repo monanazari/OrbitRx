@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OrbitRx | Mission timeline</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    select { width:100%; padding:12px; font:inherit; background:#102c42; color:white; border:1px solid #417380; border-radius:8px; margin:8px 0 }
+    svg { width:100%; display:block; margin:10px 0 }
+    #mode { color:#65e8c4; font-weight:bold }
+    #plot { background:#10263e; border-radius:16px; padding:10px }
+    td:nth-child(2) {color:#65e8c4} td:nth-child(3) {color:#ffbf78}
+    @media(max-width:500px){body{padding:12px} #plot{padding:4px} td{font-size:12px}}
+  </style>
+</head>
+<body>
+  <header><strong>OrbitRx</strong><a href="index.html">3D simulator</a></header>
+  <h1>Mission timeline</h1>
+  <label for="series">Select a series</label>
+  <select id="series"><option value="demo">Synthetic · One-year simulation</option></select>
+  <p id="mode"></p>
+  <div id="plot">
+    <div class="legend"><span>● Flight</span><span>◆ Ground</span></div>
+    <svg viewBox="0 0 480 262" role="img" aria-label="Flight and ground values by day. Exact values follow in the table."></svg>
+  </div>
+  <p id="note"></p>
+  <table>
+    <caption>Gap = ground − flight, in percentage points</caption>
+    <thead><tr><th>Day</th><th>Flight %</th><th>Ground %</th><th>Gap</th></tr></thead>
+    <tbody></tbody>
+  </table>
+  <div id="source" hidden>
+    <a href="https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf#page=45">NASA evidence report · Table 3, p. 39</a>
+    <p>Du et al. (2011). The table preserves the reported ± terms. Differences do not establish causation or medication safety.</p>
+    <button id="exportSeries">Export selected NASA series</button>
+  </div>
+  <script src="observations.js"></script>
+  <script src="timeline.js"></script>
+</body>
+</html>

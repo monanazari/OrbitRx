@@ -37,3 +37,11 @@ Start with [NASA NTRS 20080014099](https://ntrs.nasa.gov/citations/20080014099).
 ## Scenario log
 
 Choose **Record scenario** after adjusting the sliders. Use **Load** to restore a pair without modifying recorded rows. Records exist only in the current page until a reload. **Export CSV** saves the synthetic values locally. The signed gap is ground retention minus flight retention in percentage points. Repeated entries are scenarios, not independent observations.
+
+## [Mission timeline](https://monanazari.github.io/OrbitRx/timeline.html)
+
+The simulator link draws a straight line from 100% to each user-selected endpoint over 365 days. This is a synthetic illustration. The NASA view uses a separate 80–110% scale and actual day spacing. Only the markers correspond to reported values.
+
+**Source.** [NASA NTRS 20230018496, Table 3, printed page 39 (PDF page 45)](https://ntrs.nasa.gov/api/citations/20230018496/downloads/Pharm%20evidence%20report_12-20-23_FINAL.pdf#page=45), summarizing [Du et al. (2011)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3085701/). These are published summaries, not raw assay records. The subset includes four single-ingredient formulations with complete paired values on this page. No missing observations were imputed.
+
+The report lists control before flight. observations.js stores flight first, then control, followed by their corresponding ± terms. The export preserves the source identifier, formulation and reported terms without assuming a confidence level. The gap compares content relative to label strength, not change from a measured preflight baseline. Results cannot establish a spaceflight effect or guide clinical use.
