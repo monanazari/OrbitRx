@@ -1,0 +1,97 @@
+product,nominal_month,arm,package,sample,label_pct,source_cell
+Acetaminophen,2,JSC,D4,A1A,95.3,D5
+Acetaminophen,2,JSC,E4,A1B,100.4,E5
+Acetaminophen,2,Travel,F4,A2A,97.08,F5
+Acetaminophen,2,Travel,G4,A2B,97.73,G5
+Acetaminophen,2,0.5 Gy,H4,A3A,100.18,H5
+Acetaminophen,2,0.5 Gy,I4,A3B,96.51,I5
+Acetaminophen,2,1 Gy,J4,A4A,95.76,J5
+Acetaminophen,2,1 Gy,K4,A4B,103.67,K5
+Acetaminophen,18,JSC,D4,A1A,103.22,D6
+Acetaminophen,18,JSC,E4,A1B,101.85,E6
+Acetaminophen,18,Travel,F4,A2A,102.18,F6
+Acetaminophen,18,Travel,G4,A2B,102.81,G6
+Acetaminophen,18,0.5 Gy,H4,A3A,102.45,H6
+Acetaminophen,18,0.5 Gy,I4,A3B,99.86,I6
+Acetaminophen,18,1 Gy,J4,A4A,102.4,J6
+Acetaminophen,18,1 Gy,K4,A4B,99.32,K6
+Acetaminophen,34,JSC,D4,A1A,94.72,D7
+Acetaminophen,34,JSC,E4,A1B,96.17,E7
+Acetaminophen,34,Travel,F4,A2A,92.97,F7
+Acetaminophen,34,Travel,G4,A2B,93.24,G7
+Acetaminophen,34,0.5 Gy,H4,A3A,94.36,H7
+Acetaminophen,34,0.5 Gy,I4,A3B,94.49,I7
+Acetaminophen,34,1 Gy,J4,A4A,94.94,J7
+Acetaminophen,34,1 Gy,K4,A4B,94.28,K7
+Ibuprofen,2,JSC,D9,C1A,103.85,D10
+Ibuprofen,2,JSC,E9,C1B,106.6,E10
+Ibuprofen,2,Travel,F9,C2A,109.32,F10
+Ibuprofen,2,Travel,G9,C2B,103.84,G10
+Ibuprofen,2,0.5 Gy,H9,C3A,106.6,H10
+Ibuprofen,2,0.5 Gy,I9,C3B,109.31,I10
+Ibuprofen,2,1 Gy,J9,C4A,104.38,J10
+Ibuprofen,2,1 Gy,K9,C4B,106.43,K10
+Ibuprofen,18,JSC,D9,C1A,98.24,D11
+Ibuprofen,18,JSC,E9,C1B,102.94,E11
+Ibuprofen,18,Travel,F9,C2A,97.21,F11
+Ibuprofen,18,Travel,G9,C2B,101.37,G11
+Ibuprofen,18,0.5 Gy,H9,C3A,96.98,H11
+Ibuprofen,18,0.5 Gy,I9,C3B,96.96,I11
+Ibuprofen,18,1 Gy,J9,C4A,95.15,J11
+Ibuprofen,18,1 Gy,K9,C4B,95.37,K11
+Ibuprofen,34,JSC,D9,C1A,97.01,D12
+Ibuprofen,34,JSC,E9,C1B,96.81,E12
+Ibuprofen,34,Travel,F9,C2A,97.22,F12
+Ibuprofen,34,Travel,G9,C2B,97.55,G12
+Ibuprofen,34,0.5 Gy,H9,C3A,97.67,H12
+Ibuprofen,34,0.5 Gy,I9,C3B,97.54,I12
+Ibuprofen,34,1 Gy,J9,C4A,97.85,J12
+Ibuprofen,34,1 Gy,K9,C4B,97.84,K12
+Promethazine,2,JSC,D14,E1A,99.17,D15
+Promethazine,2,JSC,E14,E1B,104.66,E15
+Promethazine,2,Travel,F14,E2A,107.32,F15
+Promethazine,2,Travel,G14,E2B,104.33,G15
+Promethazine,2,0.5 Gy,H14,E3A,103,H15
+Promethazine,2,0.5 Gy,I14,E3B,109.53,I15
+Promethazine,2,1 Gy,J14,E4A,108.33,J15
+Promethazine,2,1 Gy,K14,E4B,107.3,K15
+Promethazine,18,JSC,D14,E1A,100.2,D16
+Promethazine,18,JSC,E14,E1B,101.39,E16
+Promethazine,18,Travel,F14,E2A,100.09,F16
+Promethazine,18,Travel,G14,E2B,100.68,G16
+Promethazine,18,0.5 Gy,H14,E3A,104.02,H16
+Promethazine,18,0.5 Gy,I14,E3B,101,I16
+Promethazine,18,1 Gy,J14,E4A,102.3,J16
+Promethazine,18,1 Gy,K14,E4B,100.53,K16
+Promethazine,34,JSC,D14,E1A,88,D17
+Promethazine,34,JSC,E14,E1B,88.86,E17
+Promethazine,34,Travel,F14,E2A,88.13,F17
+Promethazine,34,Travel,G14,E2B,87.67,G17
+Promethazine,34,0.5 Gy,H14,E3A,87.23,H17
+Promethazine,34,0.5 Gy,I14,E3B,87.26,I17
+Promethazine,34,1 Gy,J14,E4A,87.37,J17
+Promethazine,34,1 Gy,K14,E4B,87.29,K17
+Amoxicillin,2,JSC,D19,B1A,100.16,D20
+Amoxicillin,2,JSC,E19,B1B,97.44,E20
+Amoxicillin,2,Travel,F19,B2A,100.96,F20
+Amoxicillin,2,Travel,G19,B2B,100.04,G20
+Amoxicillin,2,0.5 Gy,H19,B3A,101.57,H20
+Amoxicillin,2,0.5 Gy,I19,B3B,99.31,I20
+Amoxicillin,2,1 Gy,J19,B4A,98.74,J20
+Amoxicillin,2,1 Gy,K19,B4B,102.42,K20
+Amoxicillin,18,JSC,D19,B1A,102.08,D21
+Amoxicillin,18,JSC,E19,B1B,98.58,E21
+Amoxicillin,18,Travel,F19,B2A,101.51,F21
+Amoxicillin,18,Travel,G19,B2B,100.02,G21
+Amoxicillin,18,0.5 Gy,H19,B3A,99.68,H21
+Amoxicillin,18,0.5 Gy,I19,B3B,97.11,I21
+Amoxicillin,18,1 Gy,J19,B4A,98.97,J21
+Amoxicillin,18,1 Gy,K19,B4B,93.72,K21
+Amoxicillin,34,JSC,D19,B1A,96.42,D22
+Amoxicillin,34,JSC,E19,B1B,93.83,E22
+Amoxicillin,34,Travel,F19,B2A,94.64,F22
+Amoxicillin,34,Travel,G19,B2B,94.25,G22
+Amoxicillin,34,0.5 Gy,H19,B3A,89.97,H22
+Amoxicillin,34,0.5 Gy,I19,B3B,95.26,I22
+Amoxicillin,34,1 Gy,J19,B4A,95.23,J22
+Amoxicillin,34,1 Gy,K19,B4B,95.03,K22
