@@ -71,3 +71,21 @@ function reset() {
 }
 get('reset').onclick=reset;
 reset();
+
+get('save').onclick=()=>{
+  const active=Mars.run(settings), ref=Mars.run(reference);
+  const fields=['temp_c','rh_pct','dose_mgy_per_day','pack','remaining_pct'];
+  const lines=[['model','day','phase',...fields,...fields.map(f=>'reference_'+f)].join(',')];
+  const values=(s,n)=>[s.temp,s.rh,s.dose,s.pack,n.toFixed(6)];
+  active.forEach((v,t)=>{
+    const i=t<=210?0:t<=885?1:2;
+    lines.push(['synthetic_v1',t,t===0?'Initial':Mars.phases[i],
+      ...values(settings[i],v),...values(reference[i],ref[t])].join(','));
+  });
+  const url=URL.createObjectURL(new Blob([lines.join('\r\n')],{type:'text/csv'}));
+  const link=document.createElement('a');
+  link.href=url;
+  link.download='orbitrx-mars-synthetic-v1.csv';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),10000);
+};
